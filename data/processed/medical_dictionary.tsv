@@ -1,0 +1,3738 @@
+entry	type	train_count	type_ratio	example_surface
+cocaine	CHEMICAL	158	1.0	cocaine
+seizures	DISEASE	142	1.0	seizures
+toxicity	DISEASE	141	1.0	toxicity
+pain	DISEASE	132	1.0	pain
+hypotension	DISEASE	127	1.0	hypotension
+morphine	CHEMICAL	113	1.0	morphine
+lithium	CHEMICAL	102	1.0	lithium
+dopamine	CHEMICAL	101	1.0	dopamine
+hypertension	DISEASE	94	1.0	hypertension
+haloperidol	CHEMICAL	86	1.0	haloperidol
+proteinuria	DISEASE	85	1.0	proteinuria
+nicotine	CHEMICAL	82	1.0	nicotine
+doxorubicin	CHEMICAL	81	1.0	doxorubicin
+seizure	DISEASE	73	1.0	seizure
+heparin	CHEMICAL	66	1.0	heparin
+creatinine	CHEMICAL	64	1.0	creatinine
+calcium	CHEMICAL	62	1.0	Calcium
+lidocaine	CHEMICAL	62	1.0	Lidocaine
+cyclophosphamide	CHEMICAL	59	1.0	cyclophosphamide
+ketamine	CHEMICAL	59	1.0	ketamine
+amphetamine	CHEMICAL	58	1.0	amphetamine
+nephrotoxicity	DISEASE	58	1.0	nephrotoxicity
+warfarin	CHEMICAL	58	1.0	Warfarin
+catalepsy	DISEASE	57	1.0	catalepsy
+levodopa	CHEMICAL	57	1.0	levodopa
+bradycardia	DISEASE	56	1.0	bradycardia
+dexamethasone	CHEMICAL	56	1.0	dexamethasone
+adriamycin	CHEMICAL	55	1.0	adriamycin
+parkinson ' s disease	DISEASE	55	1.0	Parkinson's disease
+tacrolimus	CHEMICAL	54	1.0	tacrolimus
+potassium	CHEMICAL	53	1.0	potassium
+ribavirin	CHEMICAL	53	1.0	ribavirin
+serotonin	CHEMICAL	53	1.0	serotonin
+sodium	CHEMICAL	52	1.0	sodium
+pilocarpine	CHEMICAL	50	1.0	pilocarpine
+cisplatin	CHEMICAL	49	1.0	Cisplatin
+clonidine	CHEMICAL	49	1.0	clonidine
+scopolamine	CHEMICAL	49	1.0	scopolamine
+amiodarone	CHEMICAL	48	1.0	amiodarone
+neurotoxicity	DISEASE	48	1.0	neurotoxicity
+hepatitis	DISEASE	46	1.0	hepatitis
+myocardial infarction	DISEASE	46	1.0	myocardial infarction
+bupivacaine	CHEMICAL	45	1.0	bupivacaine
+diazepam	CHEMICAL	45	1.0	diazepam
+gentamicin	CHEMICAL	45	1.0	gentamicin
+sirolimus	CHEMICAL	45	1.0	sirolimus
+anemia	DISEASE	44	1.0	anemia
+cardiotoxicity	DISEASE	44	1.0	cardiotoxicity
+hypertensive	DISEASE	43	1.0	hypertensive
+nmda	CHEMICAL	42	1.0	NMDA
+verapamil	CHEMICAL	42	1.0	verapamil
+caffeine	CHEMICAL	41	1.0	Caffeine
+carbamazepine	CHEMICAL	41	1.0	carbamazepine
+isoproterenol	CHEMICAL	41	1.0	isoproterenol
+paclitaxel	CHEMICAL	41	1.0	paclitaxel
+headache	DISEASE	40	1.0	headache
+acetaminophen	CHEMICAL	39	1.0	Acetaminophen
+apomorphine	CHEMICAL	39	1.0	apomorphine
+breast cancer	DISEASE	39	1.0	breast cancer
+convulsions	DISEASE	39	1.0	convulsions
+epinephrine	CHEMICAL	39	1.0	epinephrine
+glutamate	CHEMICAL	39	1.0	glutamate
+hepatotoxicity	DISEASE	39	1.0	hepatotoxicity
+paracetamol	CHEMICAL	39	1.0	paracetamol
+dyskinesias	DISEASE	38	1.0	dyskinesias
+nausea	DISEASE	38	1.0	nausea
+thrombocytopenia	DISEASE	38	1.0	thrombocytopenia
+methamphetamine	CHEMICAL	37	1.0	Methamphetamine
+risperidone	CHEMICAL	37	1.0	risperidone
+dox	CHEMICAL	36	1.0	DOX
+heart failure	DISEASE	36	1.0	heart failure
+metoprolol	CHEMICAL	36	1.0	metoprolol
+steroid	CHEMICAL	36	1.0	steroid
+cimetidine	CHEMICAL	35	1.0	cimetidine
+nephropathy	DISEASE	35	1.0	nephropathy
+tumor	DISEASE	35	1.0	tumor
+alcohol	CHEMICAL	34	1.0	ALCOHOL
+cardiomyopathy	DISEASE	34	1.0	cardiomyopathy
+ifosfamide	CHEMICAL	34	1.0	ifosfamide
+overdose	DISEASE	34	1.0	overdose
+stroke	DISEASE	34	1.0	stroke
+tamoxifen	CHEMICAL	34	1.0	tamoxifen
+azt	CHEMICAL	33	1.0	AZT
+mesna	CHEMICAL	33	1.0	mesna
+renal failure	DISEASE	33	1.0	renal failure
+testosterone	CHEMICAL	33	1.0	Testosterone
+tremor	DISEASE	33	1.0	tremor
+migraine	DISEASE	32	1.0	migraine
+dyskinesia	DISEASE	31	1.0	dyskinesia
+fk506	CHEMICAL	31	1.0	FK506
+oxygen	CHEMICAL	31	1.0	oxygen
+puromycin aminonucleoside	CHEMICAL	31	1.0	puromycin aminonucleoside
+depression	DISEASE	30	1.0	depression
+l - dopa	CHEMICAL	30	1.0	L-dopa
+lamivudine	CHEMICAL	30	1.0	lamivudine
+meth	CHEMICAL	30	1.0	METH
+propofol	CHEMICAL	30	1.0	propofol
+thrombosis	DISEASE	30	1.0	thrombosis
+5 - fu	CHEMICAL	29	1.0	5-FU
+captopril	CHEMICAL	29	1.0	Captopril
+desipramine	CHEMICAL	29	1.0	desipramine
+gaba	CHEMICAL	29	1.0	GABA
+propranolol	CHEMICAL	29	1.0	propranolol
+timolol	CHEMICAL	29	1.0	timolol
+vpa	CHEMICAL	29	1.0	VPA
+acute renal failure	DISEASE	28	1.0	acute renal failure
+amnesia	DISEASE	28	1.0	amnesia
+bupropion	CHEMICAL	28	1.0	Bupropion
+enalapril	CHEMICAL	28	1.0	enalapril
+encephalopathy	DISEASE	28	1.0	encephalopathy
+epileptic	DISEASE	28	1.0	epileptic
+hyperactivity	DISEASE	28	1.0	hyperactivity
+aspirin	CHEMICAL	27	1.0	aspirin
+cyclosporine	CHEMICAL	27	1.0	Cyclosporine
+norepinephrine	CHEMICAL	27	1.0	norepinephrine
+reserpine	CHEMICAL	27	1.0	reserpine
+5 - ht	CHEMICAL	26	1.0	5-HT
+acetylcholine	CHEMICAL	26	1.0	acetylcholine
+cancer	DISEASE	26	1.0	Cancer
+capsaicin	CHEMICAL	26	1.0	capsaicin
+clozapine	CHEMICAL	26	1.0	clozapine
+death	DISEASE	26	1.0	Death
+fluoxetine	CHEMICAL	26	1.0	fluoxetine
+hemolytic anemia	DISEASE	26	1.0	hemolytic anemia
+hyperalgesia	DISEASE	26	1.0	hyperalgesia
+hypotensive	DISEASE	26	1.0	hypotensive
+rigidity	DISEASE	26	1.0	rigidity
+srl	CHEMICAL	26	1.0	SRL
+status epilepticus	DISEASE	26	1.0	status epilepticus
+akathisia	DISEASE	25	1.0	akathisia
+carboplatin	CHEMICAL	25	1.0	carboplatin
+cholesterol	CHEMICAL	25	1.0	cholesterol
+dobutamine	CHEMICAL	25	1.0	dobutamine
+fentanyl	CHEMICAL	25	1.0	fentanyl
+myopathy	DISEASE	25	1.0	myopathy
+naloxone	CHEMICAL	25	1.0	Naloxone
+nephrotic syndrome	DISEASE	25	1.0	nephrotic syndrome
+psychosis	DISEASE	25	1.0	psychosis
+rheumatoid arthritis	DISEASE	25	1.0	rheumatoid arthritis
+dex	CHEMICAL	24	1.0	dex
+esrd	DISEASE	24	1.0	ESRD
+pan	CHEMICAL	24	1.0	PAN
+prazosin	CHEMICAL	24	1.0	Prazosin
+steroids	CHEMICAL	24	1.0	steroids
+succinylcholine	CHEMICAL	24	1.0	succinylcholine
+alf	DISEASE	23	0.913	ALF
+angiotensin	CHEMICAL	23	1.0	angiotensin
+arrhythmia	DISEASE	23	1.0	arrhythmia
+atropine	CHEMICAL	23	1.0	atropine
+cisapride	CHEMICAL	23	1.0	cisapride
+dipyridamole	CHEMICAL	23	1.0	dipyridamole
+adenosine	CHEMICAL	22	1.0	adenosine
+bromocriptine	CHEMICAL	22	1.0	bromocriptine
+csa	CHEMICAL	22	1.0	CsA
+d - penicillamine	CHEMICAL	22	1.0	D-penicillamine
+isoflurane	CHEMICAL	22	1.0	isoflurane
+nephrotoxic	DISEASE	22	1.0	nephrotoxic
+diltiazem	CHEMICAL	21	1.0	diltiazem
+estrogen	CHEMICAL	21	1.0	estrogen
+hearing loss	DISEASE	21	1.0	hearing loss
+hepatitis b	DISEASE	21	1.0	hepatitis B
+hyperprolactinemia	DISEASE	21	1.0	Hyperprolactinemia
+nitroglycerin	CHEMICAL	21	1.0	nitroglycerin
+ventricular tachycardia	DISEASE	21	1.0	ventricular tachycardia
+zidovudine	CHEMICAL	21	1.0	zidovudine
+adrenaline	CHEMICAL	20	1.0	adrenaline
+dexmedetomidine	CHEMICAL	20	1.0	dexmedetomidine
+hit	DISEASE	20	1.0	HIT
+lid	DISEASE	20	1.0	LID
+methylprednisolone	CHEMICAL	20	1.0	methylprednisolone
+oral contraceptives	CHEMICAL	20	1.0	Oral contraceptives
+parkinsonian	DISEASE	20	1.0	parkinsonian
+terbutaline	CHEMICAL	20	1.0	terbutaline
+angioedema	DISEASE	19	1.0	Angioedema
+atrial fibrillation	DISEASE	19	1.0	atrial fibrillation
+coronary artery disease	DISEASE	19	1.0	coronary artery disease
+cystitis	DISEASE	19	1.0	cystitis
+epilepsy	DISEASE	19	1.0	epilepsy
+halothane	CHEMICAL	19	1.0	halothane
+isoniazid	CHEMICAL	19	1.0	Isoniazid
+mdma	CHEMICAL	19	1.0	MDMA
+myalgia	DISEASE	19	1.0	myalgia
+nitric oxide	CHEMICAL	19	1.0	nitric oxide
+pg - 9	CHEMICAL	19	1.0	PG-9
+schizophrenia	DISEASE	19	1.0	schizophrenia
+tachycardia	DISEASE	19	1.0	tachycardia
+tdp	DISEASE	19	1.0	TDP
+adr	CHEMICAL	18	1.0	ADR
+amphotericin b	CHEMICAL	18	1.0	amphotericin B
+carbachol	CHEMICAL	18	1.0	carbachol
+cholestasis	DISEASE	18	1.0	cholestasis
+confusion	DISEASE	18	1.0	Confusion
+diabetes	DISEASE	18	1.0	diabetes
+diabetic	DISEASE	18	1.0	diabetic
+ecstasy	CHEMICAL	18	1.0	ecstasy
+ethambutol	CHEMICAL	18	1.0	ethambutol
+hemorrhagic cystitis	DISEASE	18	1.0	hemorrhagic cystitis
+ketoconazole	CHEMICAL	18	1.0	ketoconazole
+methotrexate	CHEMICAL	18	1.0	Methotrexate
+methylphenidate	CHEMICAL	18	1.0	methylphenidate
+myocardial ischemia	DISEASE	18	1.0	myocardial ischemia
+nitroprusside	CHEMICAL	18	1.0	nitroprusside
+phenytoin	CHEMICAL	18	1.0	phenytoin
+simvastatin	CHEMICAL	18	1.0	simvastatin
+tam	CHEMICAL	18	1.0	TAM
+toxicities	DISEASE	18	1.0	toxicities
+acute liver failure	DISEASE	17	1.0	acute liver failure
+amlodipine	CHEMICAL	17	1.0	amlodipine
+chest pain	DISEASE	17	1.0	chest pain
+delirium	DISEASE	17	1.0	delirium
+etoposide	CHEMICAL	17	1.0	Etoposide
+glomerulonephritis	DISEASE	17	1.0	glomerulonephritis
+hypokalemia	DISEASE	17	1.0	hypokalemia
+ischemia	DISEASE	17	1.0	ischemia
+levofloxacin	CHEMICAL	17	1.0	levofloxacin
+midazolam	CHEMICAL	17	1.0	midazolam
+mk - 801	CHEMICAL	17	1.0	MK-801
+myoclonus	DISEASE	17	1.0	myoclonus
+neuropathy	DISEASE	17	1.0	neuropathy
+tumors	DISEASE	17	1.0	tumors
+vte	DISEASE	17	1.0	VTE
+5 - fluorouracil	CHEMICAL	16	1.0	5-fluorouracil
+anxiety	DISEASE	16	1.0	anxiety
+cardiac arrest	DISEASE	16	1.0	cardiac arrest
+chf	DISEASE	16	1.0	CHF
+ciprofloxacin	CHEMICAL	16	1.0	ciprofloxacin
+creatine	CHEMICAL	16	1.0	creatine
+ephedrine	CHEMICAL	16	1.0	ephedrine
+flumazenil	CHEMICAL	16	1.0	Flumazenil
+hemolysis	DISEASE	16	1.0	hemolysis
+lovastatin	CHEMICAL	16	1.0	lovastatin
+muscle rigidity	DISEASE	16	1.0	muscle rigidity
+necrosis	DISEASE	16	1.0	necrosis
+phenobarbital	CHEMICAL	16	1.0	phenobarbital
+phenylephrine	CHEMICAL	16	1.0	Phenylephrine
+sevoflurane	CHEMICAL	16	1.0	sevoflurane
+sulindac	CHEMICAL	16	1.0	sulindac
+superoxide	CHEMICAL	16	1.0	superoxide
+thalidomide	CHEMICAL	16	1.0	Thalidomide
+thrombotic microangiopathy	DISEASE	16	1.0	thrombotic microangiopathy
+vomiting	DISEASE	16	1.0	vomiting
+yohimbine	CHEMICAL	16	1.0	yohimbine
+aids	DISEASE	15	1.0	AIDS
+alfentanil	CHEMICAL	15	1.0	alfentanil
+amb	CHEMICAL	15	1.0	AmB
+antidepressant	CHEMICAL	15	1.0	antidepressant
+aplastic anemia	DISEASE	15	1.0	aplastic anemia
+aspartate	CHEMICAL	15	1.0	aspartate
+cbz	CHEMICAL	15	1.0	CBZ
+estradiol	CHEMICAL	15	1.0	Estradiol
+hallucinations	DISEASE	15	1.0	hallucinations
+hypersensitivity	DISEASE	15	1.0	hypersensitivity
+iodixanol	CHEMICAL	15	1.0	iodixanol
+lindane	CHEMICAL	15	1.0	lindane
+metoclopramide	CHEMICAL	15	1.0	metoclopramide
+peripheral neuropathy	DISEASE	15	1.0	Peripheral neuropathy
+polyuria	DISEASE	15	1.0	polyuria
+renal insufficiency	DISEASE	15	1.0	renal insufficiency
+rizatriptan	CHEMICAL	15	1.0	rizatriptan
+alzheimer ' s disease	DISEASE	14	1.0	Alzheimer's disease
+artery calcification	DISEASE	14	1.0	artery calcification
+atp	CHEMICAL	14	1.0	ATP
+cardiovascular disease	DISEASE	14	1.0	cardiovascular disease
+congestive heart failure	DISEASE	14	1.0	congestive heart failure
+convulsive	DISEASE	14	1.0	convulsive
+corticosterone	CHEMICAL	14	1.0	corticosterone
+cpa	CHEMICAL	14	1.0	CPA
+dfp	CHEMICAL	14	1.0	DFP
+enflurane	CHEMICAL	14	1.0	enflurane
+fibrosis	DISEASE	14	1.0	fibrosis
+hiccups	DISEASE	14	1.0	hiccups
+hypoxia	DISEASE	14	1.0	hypoxia
+ich	DISEASE	14	1.0	ICH
+indomethacin	CHEMICAL	14	1.0	Indomethacin
+interstitial nephritis	DISEASE	14	1.0	interstitial nephritis
+iohexol	CHEMICAL	14	1.0	iohexol
+l - arginine	CHEMICAL	14	1.0	L-arginine
+magnesium	CHEMICAL	14	1.0	magnesium
+methadone	CHEMICAL	14	1.0	methadone
+neutropenia	DISEASE	14	1.0	neutropenia
+nifedipine	CHEMICAL	14	1.0	nifedipine
+noradrenaline	CHEMICAL	14	1.0	noradrenaline
+ouabain	CHEMICAL	14	1.0	ouabain
+parkinsonism	DISEASE	14	1.0	parkinsonism
+phenobarbitone	CHEMICAL	14	1.0	Phenobarbitone
+prostate cancer	DISEASE	14	1.0	prostate cancer
+psychiatric	DISEASE	14	1.0	psychiatric
+quetiapine	CHEMICAL	14	1.0	quetiapine
+remifentanil	CHEMICAL	14	1.0	Remifentanil
+spironolactone	CHEMICAL	14	1.0	Spironolactone
+theophylline	CHEMICAL	14	1.0	theophylline
+ticlopidine	CHEMICAL	14	1.0	Ticlopidine
+tobramycin	CHEMICAL	14	1.0	tobramycin
+valproate	CHEMICAL	14	1.0	valproate
+valproic acid	CHEMICAL	14	1.0	valproic acid
+venlafaxine	CHEMICAL	14	1.0	venlafaxine
+ventricular fibrillation	DISEASE	14	1.0	ventricular fibrillation
+vitamin c	CHEMICAL	14	1.0	Vitamin C
+ammonia	CHEMICAL	13	1.0	ammonia
+atherosclerosis	DISEASE	13	1.0	atherosclerosis
+calcium chloride	CHEMICAL	13	1.0	calcium chloride
+cholestatic hepatitis	DISEASE	13	1.0	cholestatic hepatitis
+coma	DISEASE	13	1.0	coma
+disulfiram	CHEMICAL	13	1.0	disulfiram
+edema	DISEASE	13	1.0	edema
+flestolol	CHEMICAL	13	1.0	Flestolol
+folic acid	CHEMICAL	13	1.0	folic acid
+furosemide	CHEMICAL	13	1.0	furosemide
+glutathione	CHEMICAL	13	1.0	glutathione
+glycine	CHEMICAL	13	1.0	glycine
+hemorrhage	DISEASE	13	1.0	hemorrhage
+ischemic	DISEASE	13	1.0	ischemic
+nephrosis	DISEASE	13	1.0	nephrosis
+neurotoxic	DISEASE	13	1.0	neurotoxic
+nsclc	DISEASE	13	1.0	NSCLC
+oxytocin	CHEMICAL	13	1.0	oxytocin
+raloxifene	CHEMICAL	13	1.0	raloxifene
+ranitidine	CHEMICAL	13	1.0	Ranitidine
+sulpiride	CHEMICAL	13	1.0	Sulpiride
+torsade de pointes	DISEASE	13	1.0	torsade de pointes
+vincristine	CHEMICAL	13	1.0	vincristine
+vitamin d	CHEMICAL	13	1.0	vitamin D
+aap	CHEMICAL	12	1.0	AAP
+adenovirus disease	DISEASE	12	1.0	adenovirus disease
+apnea	DISEASE	12	1.0	apnea
+azathioprine	CHEMICAL	12	1.0	azathioprine
+chronic renal failure	DISEASE	12	1.0	chronic renal failure
+cibenzoline	CHEMICAL	12	1.0	cibenzoline
+corticosteroids	CHEMICAL	12	1.0	corticosteroids
+ergotamine	CHEMICAL	12	1.0	ergotamine
+ethanol	CHEMICAL	12	1.0	ethanol
+hbsag	CHEMICAL	12	1.0	HBsAg
+hyperkalemia	DISEASE	12	1.0	hyperkalemia
+hyperthermia	DISEASE	12	1.0	hyperthermia
+iron	CHEMICAL	12	1.0	iron
+jaundice	DISEASE	12	1.0	jaundice
+myocarditis	DISEASE	12	1.0	myocarditis
+n - methyl - d - aspartate	CHEMICAL	12	1.0	N-methyl-D-aspartate
+nephrotic	DISEASE	12	1.0	nephrotic
+ntg	CHEMICAL	12	1.0	NTG
+oab	DISEASE	12	1.0	OAB
+octreotide	CHEMICAL	12	1.0	octreotide
+optic neuropathy	DISEASE	12	1.0	optic neuropathy
+ototoxicity	DISEASE	12	1.0	ototoxicity
+papaverine	CHEMICAL	12	1.0	papaverine
+snp	CHEMICAL	12	1.0	SNP
+streptozotocin	CHEMICAL	12	1.0	streptozotocin
+suxamethonium	CHEMICAL	12	1.0	Suxamethonium
+venous thromboembolism	DISEASE	12	1.0	venous thromboembolism
+vigabatrin	CHEMICAL	12	1.0	vigabatrin
+aldosterone	CHEMICAL	11	1.0	aldosterone
+amantadine	CHEMICAL	11	1.0	amantadine
+anthracycline	CHEMICAL	11	1.0	anthracycline
+anuria	DISEASE	11	1.0	anuria
+benzodiazepines	CHEMICAL	11	1.0	benzodiazepines
+bladder cancer	DISEASE	11	1.0	bladder cancer
+bradykinin	CHEMICAL	11	1.0	bradykinin
+cacl ( 2 )	CHEMICAL	11	1.0	CaCl(2)
+cardiac toxicity	DISEASE	11	1.0	cardiac toxicity
+cb 3717	CHEMICAL	11	1.0	CB 3717
+choline	CHEMICAL	11	1.0	choline
+diabetic nephropathy	DISEASE	11	1.0	diabetic nephropathy
+dilevalol	CHEMICAL	11	1.0	dilevalol
+fluvoxamine	CHEMICAL	11	1.0	fluvoxamine
+hypercalcemia	DISEASE	11	1.0	hypercalcemia
+infection	DISEASE	11	1.0	infection
+lignocaine	CHEMICAL	11	1.0	lignocaine
+liver disease	DISEASE	11	1.0	liver disease
+methyldopa	CHEMICAL	11	1.0	methyldopa
+nimodipine	CHEMICAL	11	1.0	nimodipine
+paralysis	DISEASE	11	1.0	paralysis
+ppa	CHEMICAL	11	1.0	PPA
+pregs	CHEMICAL	11	1.0	PREGS
+sexual dysfunction	DISEASE	11	1.0	Sexual dysfunction
+sulfasalazine	CHEMICAL	11	1.0	Sulfasalazine
+sulphasalazine	CHEMICAL	11	1.0	sulphasalazine
+suprofen	CHEMICAL	11	1.0	suprofen
+uveitis	DISEASE	11	1.0	uveitis
+vancomycin	CHEMICAL	11	1.0	vancomycin
+vasculitis	DISEASE	11	1.0	vasculitis
+vitamin d3	CHEMICAL	11	1.0	Vitamin D3
+vitamin e	CHEMICAL	11	1.0	vitamin E
+6 - ohda	CHEMICAL	10	1.0	6-OHDA
+ach	CHEMICAL	10	1.0	ACh
+alprazolam	CHEMICAL	10	1.0	alprazolam
+amikacin	CHEMICAL	10	1.0	amikacin
+amiloride	CHEMICAL	10	1.0	amiloride
+amisulpride	CHEMICAL	10	1.0	amisulpride
+arrhythmias	DISEASE	10	1.0	arrhythmias
+asenapine	CHEMICAL	10	1.0	asenapine
+catecholamine	CHEMICAL	10	1.0	catecholamine
+chloroquine	CHEMICAL	10	1.0	chloroquine
+coniine	CHEMICAL	10	1.0	coniine
+cyp	CHEMICAL	10	1.0	CYP
+daunorubicin	CHEMICAL	10	1.0	daunorubicin
+deferoxamine	CHEMICAL	10	1.0	deferoxamine
+dementia	DISEASE	10	1.0	dementia
+den	CHEMICAL	10	1.0	DEN
+depressed	DISEASE	10	1.0	depressed
+dexrazoxane	CHEMICAL	10	1.0	Dexrazoxane
+dfo	CHEMICAL	10	1.0	DFO
+endometrial cancer	DISEASE	10	1.0	endometrial cancer
+eps	DISEASE	10	1.0	EPS
+erectile dysfunction	DISEASE	10	1.0	erectile dysfunction
+ethinyl estradiol	CHEMICAL	10	1.0	ethinyl estradiol
+etoricoxib	CHEMICAL	10	1.0	etoricoxib
+extrapyramidal symptoms	DISEASE	10	1.0	extrapyramidal symptoms
+fk 506	CHEMICAL	10	1.0	FK 506
+fluconazole	CHEMICAL	10	1.0	Fluconazole
+folinic acid	CHEMICAL	10	1.0	folinic acid
+glyceryl trinitrate	CHEMICAL	10	1.0	Glyceryl trinitrate
+gspe	CHEMICAL	10	1.0	GSPE
+heart block	DISEASE	10	1.0	heart block
+hematoma	DISEASE	10	1.0	hematoma
+hydrocortisone	CHEMICAL	10	1.0	hydrocortisone
+hypothyroidism	DISEASE	10	1.0	hypothyroidism
+inflammation	DISEASE	10	1.0	inflammation
+intracerebral hemorrhage	DISEASE	10	1.0	intracerebral hemorrhage
+mannitol	CHEMICAL	10	1.0	mannitol
+mazindol	CHEMICAL	10	1.0	mazindol
+melatonin	CHEMICAL	10	1.0	melatonin
+metformin	CHEMICAL	10	1.0	Metformin
+metronidazole	CHEMICAL	10	1.0	metronidazole
+mptp	CHEMICAL	10	1.0	MPTP
+nephrolithiasis	DISEASE	10	1.0	nephrolithiasis
+neuroleptic malignant syndrome	DISEASE	10	1.0	neuroleptic malignant syndrome
+nra0160	CHEMICAL	10	1.0	NRA0160
+oct	CHEMICAL	10	1.0	OCT
+orthostatic hypotension	DISEASE	10	1.0	orthostatic hypotension
+penicillin	CHEMICAL	10	1.0	penicillin
+platelet aggregation	DISEASE	10	1.0	platelet aggregation
+prednisolone	CHEMICAL	10	1.0	prednisolone
+prilocaine	CHEMICAL	10	1.0	prilocaine
+rapamycin	CHEMICAL	10	1.0	rapamycin
+renal injury	DISEASE	10	1.0	renal injury
+rhabdomyolysis	DISEASE	10	1.0	rhabdomyolysis
+riha	DISEASE	10	1.0	RIHA
+ritonavir	CHEMICAL	10	1.0	ritonavir
+rubella	DISEASE	10	1.0	rubella
+schizophrenic	DISEASE	10	1.0	schizophrenic
+selegiline	CHEMICAL	10	1.0	Selegiline
+sertraline	CHEMICAL	10	1.0	sertraline
+stz	CHEMICAL	10	1.0	STZ
+tacrine	CHEMICAL	10	1.0	Tacrine
+thrombotic	DISEASE	10	1.0	thrombotic
+uric acid	CHEMICAL	10	1.0	uric acid
+urticaria	DISEASE	10	1.0	urticaria
+valsartan	CHEMICAL	10	1.0	Valsartan
+alpha - methyldopa	CHEMICAL	9	1.0	alpha-methyldopa
+amifostine	CHEMICAL	9	1.0	amifostine
+aminoglycoside	CHEMICAL	9	1.0	Aminoglycoside
+anaemia	DISEASE	9	1.0	anaemia
+asa	CHEMICAL	9	1.0	ASA
+asystole	DISEASE	9	1.0	asystole
+bilirubin	CHEMICAL	9	1.0	bilirubin
+bruising	DISEASE	9	1.0	bruising
+cardiac dysfunction	DISEASE	9	1.0	cardiac dysfunction
+chorea	DISEASE	9	1.0	chorea
+cin	DISEASE	9	1.0	CIN
+cinacalcet	CHEMICAL	9	1.0	cinacalcet
+cirrhosis	DISEASE	9	1.0	cirrhosis
+cis - ra	CHEMICAL	9	1.0	cis-RA
+d - med	CHEMICAL	9	1.0	D-MED
+des	CHEMICAL	9	1.0	DES
+diabetes mellitus	DISEASE	9	1.0	Diabetes mellitus
+diclofenac	CHEMICAL	9	1.0	diclofenac
+exencephalic	DISEASE	9	1.0	exencephalic
+fenoldopam	CHEMICAL	9	1.0	fenoldopam
+folate	CHEMICAL	9	1.0	folate
+gamma - hch	CHEMICAL	9	1.0	gamma-HCH
+gtn	CHEMICAL	9	1.0	GTN
+histamine	CHEMICAL	9	1.0	histamine
+indocyanine green	CHEMICAL	9	1.0	indocyanine green
+labetalol	CHEMICAL	9	1.0	labetalol
+lactate	CHEMICAL	9	1.0	lactate
+lead	CHEMICAL	9	1.0	lead
+lometrexol	CHEMICAL	9	1.0	lometrexol
+ly274614	CHEMICAL	9	1.0	LY274614
+malondialdehyde	CHEMICAL	9	1.0	malondialdehyde
+myelosuppression	DISEASE	9	1.0	myelosuppression
+myocardial injury	DISEASE	9	1.0	myocardial injury
+netilmicin	CHEMICAL	9	1.0	netilmicin
+nimo	CHEMICAL	9	1.0	NIMO
+nms	DISEASE	9	1.0	NMS
+pergolide	CHEMICAL	9	1.0	pergolide
+pge1	CHEMICAL	9	1.0	PGE1
+ptz	CHEMICAL	9	1.0	PTZ
+quinine	CHEMICAL	9	1.0	quinine
+renal damage	DISEASE	9	1.0	Renal damage
+renal dysfunction	DISEASE	9	1.0	renal dysfunction
+rg1	CHEMICAL	9	1.0	Rg1
+sm - 5887	CHEMICAL	9	1.0	SM-5887
+smoking	CHEMICAL	9	1.0	smoking
+tamca	CHEMICAL	9	1.0	tAMCA
+thp	CHEMICAL	9	1.0	THP
+tiapride	CHEMICAL	9	1.0	tiapride
+tma	DISEASE	9	1.0	TMA
+trihexyphenidyl	CHEMICAL	9	1.0	trihexyphenidyl
+u - ii	CHEMICAL	9	1.0	U-II
+ventricular arrhythmias	DISEASE	9	1.0	ventricular arrhythmias
+vnb	CHEMICAL	9	1.0	VNB
+wegener ' s granulomatosis	DISEASE	9	1.0	Wegener's granulomatosis
+abdominal pain	DISEASE	8	1.0	abdominal pain
+aggressiveness	DISEASE	8	1.0	aggressiveness
+alpha - lipoic acid	CHEMICAL	8	1.0	Alpha-lipoic acid
+angiotensin ii	CHEMICAL	8	1.0	angiotensin II
+appetite suppressants	CHEMICAL	8	1.0	appetite suppressants
+argatroban	CHEMICAL	8	1.0	argatroban
+ato	CHEMICAL	8	1.0	Ato
+bendrofluazide	CHEMICAL	8	1.0	bendrofluazide
+benzodiazepine	CHEMICAL	8	1.0	benzodiazepine
+birth defects	DISEASE	8	1.0	birth defects
+capecitabine	CHEMICAL	8	1.0	capecitabine
+carbimazole	CHEMICAL	8	1.0	carbimazole
+carcinoma	DISEASE	8	1.0	carcinoma
+cardiac arrhythmias	DISEASE	8	1.0	Cardiac arrhythmias
+cardiotoxic	DISEASE	8	1.0	cardiotoxic
+carteolol	CHEMICAL	8	1.0	carteolol
+catecholamines	CHEMICAL	8	1.0	catecholamines
+cefotetan	CHEMICAL	8	1.0	Cefotetan
+cerebral haemorrhage	DISEASE	8	1.0	cerebral haemorrhage
+cgrp	CHEMICAL	8	1.0	CGRP
+clomipramine	CHEMICAL	8	1.0	Clomipramine
+coenzyme q10	CHEMICAL	8	1.0	Coenzyme Q10
+crf	DISEASE	8	1.0	CRF
+curcumin	CHEMICAL	8	1.0	Curcumin
+decreased renal function	DISEASE	8	1.0	decreased renal function
+exencephaly	DISEASE	8	1.0	exencephaly
+fanft	CHEMICAL	8	1.0	FANFT
+fever	DISEASE	8	1.0	fever
+gabapentin	CHEMICAL	8	1.0	gabapentin
+gum arabic	CHEMICAL	8	1.0	gum Arabic
+hbeag	CHEMICAL	8	1.0	HBeAg
+iso	CHEMICAL	8	1.0	ISO
+kainic acid	CHEMICAL	8	1.0	kainic acid
+l - name	CHEMICAL	8	1.0	L-NAME
+leukopenia	DISEASE	8	1.0	leukopenia
+lipopolysaccharide	CHEMICAL	8	1.0	lipopolysaccharide
+liver injury	DISEASE	8	1.0	liver injury
+losartan	CHEMICAL	8	1.0	losartan
+maltolyl p - coumarate	CHEMICAL	8	1.0	maltolyl p-coumarate
+mitomycin c	CHEMICAL	8	1.0	Mitomycin C
+modafinil	CHEMICAL	8	1.0	modafinil
+neurotensin	CHEMICAL	8	1.0	neurotensin
+nh4ac	CHEMICAL	8	1.0	NH4Ac
+nimesulide	CHEMICAL	8	1.0	nimesulide
+paroxetine	CHEMICAL	8	1.0	paroxetine
+pdtc	CHEMICAL	8	1.0	PDTC
+pemoline	CHEMICAL	8	1.0	Pemoline
+pge2	CHEMICAL	8	1.0	PGE2
+phosphate	CHEMICAL	8	1.0	phosphate
+picrotoxin	CHEMICAL	8	1.0	picrotoxin
+pyridoxine	CHEMICAL	8	1.0	pyridoxine
+renal toxicity	DISEASE	8	1.0	renal toxicity
+respiratory failure	DISEASE	8	1.0	respiratory failure
+ritanserin	CHEMICAL	8	1.0	ritanserin
+ropivacaine	CHEMICAL	8	1.0	ropivacaine
+sah	DISEASE	8	1.0	SAH
+salbutamol	CHEMICAL	8	1.0	salbutamol
+sorafenib	CHEMICAL	8	1.0	sorafenib
+spasm	DISEASE	8	1.0	spasm
+startle	DISEASE	8	1.0	startle
+syncope	DISEASE	8	1.0	syncope
+tardive dyskinesia	DISEASE	8	1.0	tardive dyskinesia
+temporal lobe epilepsy	DISEASE	8	1.0	temporal lobe epilepsy
+thromboembolism	DISEASE	8	1.0	thromboembolism
+urea	CHEMICAL	8	1.0	urea
+valdecoxib	CHEMICAL	8	1.0	valdecoxib
+visual hallucinations	DISEASE	8	1.0	Visual hallucinations
+17beta - estradiol	CHEMICAL	7	1.0	17beta-estradiol
+agitation	DISEASE	7	1.0	agitation
+alanine	CHEMICAL	7	1.0	alanine
+albuminuria	DISEASE	7	1.0	albuminuria
+amino acid	CHEMICAL	7	1.0	amino acid
+ampicillin	CHEMICAL	7	1.0	ampicillin
+arthritis	DISEASE	7	1.0	arthritis
+azelastine	CHEMICAL	7	1.0	azelastine
+azidothymidine	CHEMICAL	7	1.0	azidothymidine
+azithromycin	CHEMICAL	7	1.0	azithromycin
+bicuculline	CHEMICAL	7	1.0	bicuculline
+bleeding	DISEASE	7	1.0	bleeding
+bn 52021	CHEMICAL	7	1.0	BN 52021
+bzds	CHEMICAL	7	1.0	BZDs
+cabergoline	CHEMICAL	7	1.0	cabergoline
+cacl2	CHEMICAL	7	1.0	CaCl2
+calcitonin	CHEMICAL	7	1.0	calcitonin
+carbon tetrachloride	CHEMICAL	7	1.0	carbon tetrachloride
+cbdca	CHEMICAL	7	1.0	CBDCA
+cerebral infarction	DISEASE	7	1.0	Cerebral infarction
+chronic hepatitis c	DISEASE	7	1.0	chronic hepatitis C
+cocs	CHEMICAL	7	1.0	COCs
+cognitive impairment	DISEASE	7	1.0	cognitive impairment
+constipation	DISEASE	7	1.0	constipation
+cortisol	CHEMICAL	7	1.0	cortisol
+crocin	CHEMICAL	7	1.0	crocin
+cyclosporin a	CHEMICAL	7	1.0	cyclosporin A
+dce	CHEMICAL	7	1.0	DCE
+dextran	CHEMICAL	7	1.0	dextran
+digitalis	CHEMICAL	7	1.0	digitalis
+docetaxel	CHEMICAL	7	1.0	docetaxel
+dyskinetic	DISEASE	7	1.0	dyskinetic
+dystonia	DISEASE	7	1.0	dystonia
+etodolac	CHEMICAL	7	1.0	etodolac
+fractures	DISEASE	7	1.0	fractures
+gemcitabine	CHEMICAL	7	1.0	Gemcitabine
+glaucoma	DISEASE	7	1.0	glaucoma
+glomerulosclerosis	DISEASE	7	1.0	glomerulosclerosis
+glucose	CHEMICAL	7	1.0	glucose
+gnc92h2	CHEMICAL	7	1.0	GNC92H2
+gsh	CHEMICAL	7	1.0	GSH
+hemolytic uremic syndrome	DISEASE	7	1.0	hemolytic uremic syndrome
+hyperemia	DISEASE	7	1.0	hyperemia
+hypocalcemia	DISEASE	7	1.0	hypocalcemia
+infections	DISEASE	7	1.0	infections
+iron dextran	CHEMICAL	7	1.0	iron dextran
+irritability	DISEASE	7	1.0	irritability
+kaposi ' s sarcoma	DISEASE	7	1.0	Kaposi's sarcoma
+ketoprofen	CHEMICAL	7	1.0	ketoprofen
+kf17837	CHEMICAL	7	1.0	KF17837
+leukoencephalopathy	DISEASE	7	1.0	leukoencephalopathy
+levobupivacaine	CHEMICAL	7	1.0	levobupivacaine
+liver failure	DISEASE	7	1.0	liver failure
+mexiletine	CHEMICAL	7	1.0	mexiletine
+migraine with aura	DISEASE	7	1.0	migraine with aura
+mtx	CHEMICAL	7	1.0	MTX
+myocardial damage	DISEASE	7	1.0	myocardial damage
+narcosis	DISEASE	7	1.0	narcosis
+nik - 247	CHEMICAL	7	1.0	NIK-247
+nitrendipine	CHEMICAL	7	1.0	nitrendipine
+omeprazole	CHEMICAL	7	1.0	omeprazole
+penicillamine	CHEMICAL	7	1.0	penicillamine
+pentobarbital	CHEMICAL	7	1.0	pentobarbital
+pethidine	CHEMICAL	7	1.0	Pethidine
+phenacetin	CHEMICAL	7	1.0	phenacetin
+piroxicam	CHEMICAL	7	1.0	piroxicam
+polymyositis	DISEASE	7	1.0	polymyositis
+postoperative myalgia	DISEASE	7	1.0	postoperative myalgia
+pravastatin	CHEMICAL	7	1.0	pravastatin
+procainamide	CHEMICAL	7	1.0	Procainamide
+prochlorperazine	CHEMICAL	7	1.0	prochlorperazine
+propylthiouracil	CHEMICAL	7	1.0	propylthiouracil
+pruritus	DISEASE	7	1.0	pruritus
+psoriasis	DISEASE	7	1.0	psoriasis
+renal papillary necrosis	DISEASE	7	1.0	renal papillary necrosis
+rifampin	CHEMICAL	7	1.0	rifampin
+ssr103800	CHEMICAL	7	1.0	SSR103800
+statins	CHEMICAL	7	1.0	Statins
+streptomycin	CHEMICAL	7	1.0	streptomycin
+telithromycin	CHEMICAL	7	1.0	telithromycin
+tetany	DISEASE	7	1.0	tetany
+thallium	CHEMICAL	7	1.0	thallium
+thiopental	CHEMICAL	7	1.0	thiopental
+thromboembolic	DISEASE	7	1.0	thromboembolic
+tmp	CHEMICAL	7	1.0	TMP
+tri	CHEMICAL	7	1.0	TRI
+tuberculosis	DISEASE	7	1.0	tuberculosis
+vasospasm	DISEASE	7	1.0	vasospasm
+wr242511	CHEMICAL	7	1.0	WR242511
+acetazolamide	CHEMICAL	6	1.0	Acetazolamide
+acetylsalicylic acid	CHEMICAL	6	1.0	acetylsalicylic acid
+acute pain	DISEASE	6	1.0	acute pain
+aggressive behavior	DISEASE	6	1.0	aggressive behavior
+allergic reaction	DISEASE	6	1.0	Allergic reaction
+allopurinol	CHEMICAL	6	1.0	allopurinol
+alpha - tc	CHEMICAL	6	1.0	alpha-TC
+ami	CHEMICAL	6	1.0	AMI
+aminophylline	CHEMICAL	6	1.0	aminophylline
+amn082	CHEMICAL	6	1.0	AMN082
+analgesia	DISEASE	6	1.0	analgesia
+anencephaly	DISEASE	6	1.0	anencephaly
+aneurysm	DISEASE	6	1.0	aneurysm
+aniracetam	CHEMICAL	6	1.0	aniracetam
+antidepressants	CHEMICAL	6	1.0	antidepressants
+arthralgia	DISEASE	6	1.0	arthralgia
+atorva	CHEMICAL	6	1.0	atorva
+atorvastatin	CHEMICAL	6	1.0	atorvastatin
+atra	CHEMICAL	6	1.0	ATRA
+atrophy	DISEASE	6	1.0	atrophy
+autonomic neuropathy	DISEASE	6	1.0	autonomic neuropathy
+baclofen	CHEMICAL	6	1.0	baclofen
+benzoylecgonine	CHEMICAL	6	1.0	benzoylecgonine
+bha	CHEMICAL	6	1.0	BHA
+calcification	DISEASE	6	1.0	calcification
+cannabis	CHEMICAL	6	1.0	cannabis
+cauda equina syndrome	DISEASE	6	1.0	Cauda equina syndrome
+ccnu	CHEMICAL	6	1.0	CCNU
+ceftriaxone	CHEMICAL	6	1.0	ceftriaxone
+chloramphenicol	CHEMICAL	6	1.0	chloramphenicol
+clarithromycin	CHEMICAL	6	1.0	Clarithromycin
+clonazepam	CHEMICAL	6	1.0	clonazepam
+clotiazepam	CHEMICAL	6	1.0	Clotiazepam
+contralateral rotation	DISEASE	6	1.0	contralateral rotation
+cytosine arabinoside	CHEMICAL	6	1.0	cytosine arabinoside
+cytotoxicity	DISEASE	6	1.0	cytotoxicity
+d - pen	CHEMICAL	6	1.0	D-pen
+daidzein	CHEMICAL	6	1.0	Daidzein
+dapsone	CHEMICAL	6	1.0	Dapsone
+deaths	DISEASE	6	1.0	deaths
+deoxycholic acid	CHEMICAL	6	1.0	deoxycholic acid
+dermatitis	DISEASE	6	1.0	dermatitis
+desferrioxamine	CHEMICAL	6	1.0	desferrioxamine
+dfmo	CHEMICAL	6	1.0	DFMO
+dfu	CHEMICAL	6	1.0	DFU
+didanosine	CHEMICAL	6	1.0	didanosine
+digoxin	CHEMICAL	6	1.0	digoxin
+dvp	CHEMICAL	6	1.0	DVP
+edaravone	CHEMICAL	6	1.0	edaravone
+eosinophilia	DISEASE	6	1.0	eosinophilia
+erythema nodosum	DISEASE	6	1.0	erythema nodosum
+eserine	CHEMICAL	6	1.0	eserine
+etomidate	CHEMICAL	6	1.0	etomidate
+fan	CHEMICAL	6	1.0	FAN
+fulminant hepatic failure	DISEASE	6	1.0	fulminant hepatic failure
+fusidic acid	CHEMICAL	6	1.0	fusidic acid
+gallbladder disease	DISEASE	6	1.0	gallbladder disease
+glioblastoma	DISEASE	6	1.0	Glioblastoma
+glycopyrrolate	CHEMICAL	6	1.0	glycopyrrolate
+gr 55562	CHEMICAL	6	1.0	GR 55562
+haemodilution	DISEASE	6	1.0	haemodilution
+hepatic injury	DISEASE	6	1.0	hepatic injury
+hexamethonium	CHEMICAL	6	1.0	hexamethonium
+hyperammonemia	DISEASE	6	1.0	hyperammonemia
+hypertrophy	DISEASE	6	1.0	hypertrophy
+hypothermia	DISEASE	6	1.0	hypothermia
+ibs	DISEASE	6	1.0	IBS
+ifs	CHEMICAL	6	1.0	IFS
+impotence	DISEASE	6	1.0	Impotence
+incontinence	DISEASE	6	1.0	incontinence
+iopamidol	CHEMICAL	6	1.0	iopamidol
+kanamycin	CHEMICAL	6	1.0	kanamycin
+ketanserin	CHEMICAL	6	1.0	Ketanserin
+lam	CHEMICAL	6	1.0	LAM
+lids	DISEASE	6	1.0	LIDs
+lmwh	CHEMICAL	6	1.0	LMWH
+locomotor hyperactivity	DISEASE	6	1.0	locomotor hyperactivity
+loreclezole	CHEMICAL	6	1.0	loreclezole
+malformations	DISEASE	6	1.0	malformations
+mangiferin	CHEMICAL	6	1.0	mangiferin
+manic	DISEASE	6	1.0	Manic
+methimazole	CHEMICAL	6	1.0	Methimazole
+mibg	CHEMICAL	6	1.0	MIBG
+migraine without aura	DISEASE	6	1.0	migraine without aura
+movement disorders	DISEASE	6	1.0	movement disorders
+mpep	CHEMICAL	6	1.0	MPEP
+muscimol	CHEMICAL	6	1.0	muscimol
+muscular rigidity	DISEASE	6	1.0	muscular rigidity
+myasthenia gravis	DISEASE	6	1.0	Myasthenia gravis
+myoclonic jerks	DISEASE	6	1.0	myoclonic jerks
+nephrogenic diabetes insipidus	DISEASE	6	1.0	nephrogenic diabetes insipidus
+neuropathic pain	DISEASE	6	1.0	neuropathic pain
+oral contraceptive	CHEMICAL	6	1.0	oral contraceptive
+oxycodone	CHEMICAL	6	1.0	oxycodone
+pcc	CHEMICAL	6	1.0	PCC
+pcpa	CHEMICAL	6	1.0	PCPA
+penile pain	DISEASE	6	1.0	penile pain
+pentoxifylline	CHEMICAL	6	1.0	Pentoxifylline
+pericarditis	DISEASE	6	1.0	pericarditis
+phenylpropanolamine	CHEMICAL	6	1.0	phenylpropanolamine
+piperacillin	CHEMICAL	6	1.0	piperacillin
+postoperative delirium	DISEASE	6	1.0	postoperative delirium
+postoperative nausea and vomiting	DISEASE	6	1.0	postoperative nausea and vomiting
+prolactinoma	DISEASE	6	1.0	prolactinoma
+prostigmine	CHEMICAL	6	1.0	prostigmine
+pseudolithiasis	DISEASE	6	1.0	pseudolithiasis
+quinidine	CHEMICAL	6	1.0	Quinidine
+ramh	CHEMICAL	6	1.0	RAMH
+rapa	CHEMICAL	6	1.0	RAPA
+rash	DISEASE	6	1.0	rash
+reye syndrome	DISEASE	6	1.0	Reye syndrome
+ro4368554	CHEMICAL	6	1.0	Ro4368554
+sensorineural hearing loss	DISEASE	6	1.0	sensorineural hearing loss
+sodium bicarbonate	CHEMICAL	6	1.0	Sodium bicarbonate
+subarachnoid hemorrhage	DISEASE	6	1.0	subarachnoid hemorrhage
+tac	CHEMICAL	6	1.0	TAC
+tcr	CHEMICAL	6	1.0	TCR
+tet	CHEMICAL	6	1.0	TET
+thiazide	CHEMICAL	6	1.0	thiazide
+thiopentone	CHEMICAL	6	1.0	Thiopentone
+tnss	DISEASE	6	1.0	TNSs
+topiramate	CHEMICAL	6	1.0	topiramate
+totp	CHEMICAL	6	1.0	TOTP
+tranexamic acid	CHEMICAL	6	1.0	tranexamic acid
+tropicamide	CHEMICAL	6	1.0	tropicamide
+tyrosine	CHEMICAL	6	1.0	tyrosine
+ulcer	DISEASE	6	1.0	ulcer
+vitamin b12	CHEMICAL	6	1.0	vitamin B12
+weakness	DISEASE	6	1.0	weakness
+ziprasidone	CHEMICAL	6	1.0	ziprasidone
+zonisamide	CHEMICAL	6	1.0	zonisamide
+2 - chloroprocaine - ce	CHEMICAL	5	1.0	2-chloroprocaine-CE
+4 - aminopyridine	CHEMICAL	5	1.0	4-aminopyridine
+5 - azc	CHEMICAL	5	1.0	5-AzC
+6 - hydroxydopamine	CHEMICAL	5	1.0	6-hydroxydopamine
+acidosis	DISEASE	5	1.0	acidosis
+acute myocardial infarction	DISEASE	5	1.0	acute myocardial infarction
+adenomyosis	DISEASE	5	1.0	adenomyosis
+aggression	DISEASE	5	1.0	aggression
+agoraphobia	DISEASE	5	1.0	agoraphobia
+akinetic	DISEASE	5	1.0	akinetic
+alkylating agents	CHEMICAL	5	1.0	alkylating agents
+amitriptyline	CHEMICAL	5	1.0	amitriptyline
+aneurysms	DISEASE	5	1.0	aneurysms
+apnoea	DISEASE	5	1.0	apnoea
+arag	CHEMICAL	5	1.0	AraG
+ascites	DISEASE	5	1.0	ascites
+atherosclerotic	DISEASE	5	1.0	atherosclerotic
+autism	DISEASE	5	1.0	autism
+avp	CHEMICAL	5	1.0	AVP
+bcnu	CHEMICAL	5	1.0	BCNU
+benztropine	CHEMICAL	5	1.0	benztropine
+blood coagulation	DISEASE	5	1.0	blood coagulation
+bortezomib	CHEMICAL	5	1.0	bortezomib
+brain edema	DISEASE	5	1.0	brain edema
+breast carcinoma	DISEASE	5	1.0	breast carcinoma
+bupropion hcl	CHEMICAL	5	1.0	bupropion HCl
+carcinogenesis	DISEASE	5	1.0	carcinogenesis
+cardiac disease	DISEASE	5	1.0	cardiac disease
+cataracts	DISEASE	5	1.0	cataracts
+cefazedone	CHEMICAL	5	1.0	cefazedone
+cefonicid	CHEMICAL	5	1.0	cefonicid
+cephalosporins	CHEMICAL	5	1.0	cephalosporins
+chlorthalidone	CHEMICAL	5	1.0	chlorthalidone
+cimd	DISEASE	5	1.0	CIMD
+clz	CHEMICAL	5	1.0	CLZ
+cognitive deficits	DISEASE	5	1.0	cognitive deficits
+coronary artery spasm	DISEASE	5	1.0	coronary artery spasm
+coronary spasm	DISEASE	5	1.0	coronary spasm
+coronary stenosis	DISEASE	5	1.0	coronary stenosis
+crohn ' s disease	DISEASE	5	1.0	Crohn's disease
+cycloheximide	CHEMICAL	5	1.0	cycloheximide
+diarrhoea	DISEASE	5	1.0	diarrhoea
+dizziness	DISEASE	5	1.0	Dizziness
+dmso	CHEMICAL	5	1.0	DMSO
+dothiepin	CHEMICAL	5	1.0	dothiepin
+dxr	CHEMICAL	5	1.0	DXR
+ebstein ' s anomaly	DISEASE	5	1.0	Ebstein's anomaly
+end - stage renal disease	DISEASE	5	1.0	end-stage renal disease
+epileptiform activity	DISEASE	5	1.0	epileptiform activity
+epsilon - aminocaproic acid	CHEMICAL	5	1.0	epsilon-aminocaproic acid
+erythromycin	CHEMICAL	5	1.0	erythromycin
+everolimus	CHEMICAL	5	1.0	everolimus
+fasciculation	DISEASE	5	1.0	fasciculation
+fenfluramine	CHEMICAL	5	1.0	fenfluramine
+glyburide	CHEMICAL	5	1.0	Glyburide
+glycosuria	DISEASE	5	1.0	glycosuria
+green tea	CHEMICAL	5	1.0	green tea
+h2o	CHEMICAL	5	1.0	H2O
+haemolytic - uraemic syndrome	DISEASE	5	1.0	Haemolytic-uraemic syndrome
+hematuria	DISEASE	5	1.0	hematuria
+heparan sulphate	CHEMICAL	5	1.0	heparan sulphate
+hepatic failure	DISEASE	5	1.0	hepatic failure
+heroin	CHEMICAL	5	1.0	heroin
+hus	DISEASE	5	1.0	HUS
+hypercholesterolemia	DISEASE	5	1.0	hypercholesterolemia
+hyperthyroidism	DISEASE	5	1.0	hyperthyroidism
+iopentol	CHEMICAL	5	1.0	iopentol
+licl	CHEMICAL	5	1.0	LiCl
+localized scleroderma	DISEASE	5	1.0	localized scleroderma
+low sexual desire	DISEASE	5	1.0	low sexual desire
+ltg	CHEMICAL	5	1.0	LTG
+macrolide	CHEMICAL	5	1.0	macrolide
+maha	DISEASE	5	1.0	MAHA
+mania	DISEASE	5	1.0	mania
+mcao	DISEASE	5	1.0	MCAO
+mefloquine	CHEMICAL	5	1.0	mefloquine
+metamizol	CHEMICAL	5	1.0	Metamizol
+metastases	DISEASE	5	1.0	metastases
+meth mouth	DISEASE	5	1.0	meth mouth
+metrizoate	CHEMICAL	5	1.0	metrizoate
+milk - alkali syndrome	DISEASE	5	1.0	milk-alkali syndrome
+milk fever	DISEASE	5	1.0	milk fever
+mipafox	CHEMICAL	5	1.0	mipafox
+mitoxantrone	CHEMICAL	5	1.0	mitoxantrone
+myocardial hypertrophy	DISEASE	5	1.0	myocardial hypertrophy
+neuroblastoma	DISEASE	5	1.0	neuroblastoma
+norfloxacin	CHEMICAL	5	1.0	norfloxacin
+nsaid	CHEMICAL	5	1.0	NSAID
+ocd	DISEASE	5	1.0	OCD
+olanzapine	CHEMICAL	5	1.0	olanzapine
+ovarian cancer	DISEASE	5	1.0	ovarian cancer
+oxprenolol	CHEMICAL	5	1.0	oxprenolol
+pac	CHEMICAL	5	1.0	PAC
+paramethasone	CHEMICAL	5	1.0	paramethasone
+pentamidine	CHEMICAL	5	1.0	pentamidine
+pgs	CHEMICAL	5	1.0	PGs
+pheochromocytoma	DISEASE	5	1.0	Pheochromocytoma
+poisoning	DISEASE	5	1.0	poisoning
+polyneuropathy	DISEASE	5	1.0	polyneuropathy
+prednisone	CHEMICAL	5	1.0	prednisone
+primary pulmonary hypertension	DISEASE	5	1.0	primary pulmonary hypertension
+prostaglandin e1	CHEMICAL	5	1.0	prostaglandin E1
+prostaglandin e2	CHEMICAL	5	1.0	Prostaglandin E2
+ptld	DISEASE	5	1.0	PTLD
+pulmonary edema	DISEASE	5	1.0	pulmonary edema
+pyrazinamide	CHEMICAL	5	1.0	pyrazinamide
+reduction in glomerular number	DISEASE	5	1.0	reduction in glomerular number
+renal impairment	DISEASE	5	1.0	renal impairment
+respiratory paralysis	DISEASE	5	1.0	respiratory paralysis
+retinal vein occlusion	DISEASE	5	1.0	retinal vein occlusion
+ro15 - 1788	CHEMICAL	5	1.0	Ro15-1788
+rpn	DISEASE	5	1.0	RPN
+salt	CHEMICAL	5	1.0	salt
+salvianolic acid a	CHEMICAL	5	1.0	salvianolic acid A
+saralasin	CHEMICAL	5	1.0	saralasin
+sexual side effects	DISEASE	5	1.0	sexual side effects
+siat	DISEASE	5	1.0	SIAT
+sm 21	CHEMICAL	5	1.0	SM 21
+sodium chloride	CHEMICAL	5	1.0	Sodium chloride
+sodium nitroprusside	CHEMICAL	5	1.0	sodium nitroprusside
+sparteine	CHEMICAL	5	1.0	sparteine
+spinal cord injury	DISEASE	5	1.0	spinal cord injury
+telangiectasia	DISEASE	5	1.0	telangiectasia
+terfenadine	CHEMICAL	5	1.0	terfenadine
+terodiline	CHEMICAL	5	1.0	terodiline
+thrombophlebitis	DISEASE	5	1.0	thrombophlebitis
+thyroxine	CHEMICAL	5	1.0	Thyroxine
+tic - like symptoms	DISEASE	5	1.0	tic-like symptoms
+tinnitus	DISEASE	5	1.0	tinnitus
+trifluoroacetyl	CHEMICAL	5	1.0	trifluoroacetyl
+umb24	CHEMICAL	5	1.0	UMB24
+urd	CHEMICAL	5	1.0	Urd
+valvular heart disease	DISEASE	5	1.0	Valvular heart disease
+variant angina	DISEASE	5	1.0	variant angina
+venous complications	DISEASE	5	1.0	Venous complications
+visual disturbances	DISEASE	5	1.0	visual disturbances
+visual loss	DISEASE	5	1.0	visual loss
+vpu	CHEMICAL	5	1.0	VPU
+weight gain	DISEASE	5	1.0	weight gain
+weight loss	DISEASE	5	1.0	weight loss
+wernicke ' s encephalopathy	DISEASE	5	1.0	Wernicke's encephalopathy
+15 - f ( 2t ) - isop	CHEMICAL	4	1.0	15-F(2t)-IsoP
+3 , 4 - dihydroxyphenylacetic acid	CHEMICAL	4	1.0	3,4-dihydroxyphenylacetic acid
+3ma	CHEMICAL	4	1.0	3MA
+4 - damp	CHEMICAL	4	1.0	4-DAMP
+a - 86929	CHEMICAL	4	1.0	A-86929
+absence seizures	DISEASE	4	1.0	absence seizures
+acitretin	CHEMICAL	4	1.0	acitretin
+acrolein	CHEMICAL	4	1.0	acrolein
+acromegalic	DISEASE	4	1.0	acromegalic
+acute lymphoblastic leukemia	DISEASE	4	1.0	acute lymphoblastic leukemia
+adenoma	DISEASE	4	1.0	adenoma
+all	DISEASE	4	1.0	ALL
+allergic	DISEASE	4	1.0	allergic
+allergic reactions	DISEASE	4	1.0	allergic reactions
+allopregnanolone	CHEMICAL	4	1.0	Allopregnanolone
+amines	CHEMICAL	4	1.0	amines
+aminoglycosides	CHEMICAL	4	1.0	aminoglycosides
+amoxicillin	CHEMICAL	4	1.0	amoxicillin
+androgens	CHEMICAL	4	1.0	androgens
+angina	DISEASE	4	1.0	Angina
+anthracyclines	CHEMICAL	4	1.0	Anthracyclines
+apraclonidine	CHEMICAL	4	1.0	apraclonidine
+ataxia	DISEASE	4	1.0	ataxia
+atazanavir	CHEMICAL	4	1.0	atazanavir
+atenolol	CHEMICAL	4	1.0	atenolol
+atrial flutter	DISEASE	4	1.0	atrial flutter
+autoimmune hemolytic anemia	DISEASE	4	1.0	autoimmune hemolytic anemia
+barbiturate	CHEMICAL	4	1.0	barbiturate
+bau	CHEMICAL	4	1.0	BAU
+beta - lactam	CHEMICAL	4	1.0	beta-lactam
+bipolar	DISEASE	4	1.0	bipolar
+bipolar disorder	DISEASE	4	1.0	bipolar disorder
+bone marrow suppression	DISEASE	4	1.0	bone marrow suppression
+bpo	CHEMICAL	4	1.0	BPO
+bpt	CHEMICAL	4	1.0	BPT
+busulfan	CHEMICAL	4	1.0	Busulfan
+caa	CHEMICAL	4	1.0	CAA
+calcification of the artery	DISEASE	4	1.0	calcification of the artery
+calcium carbonate	CHEMICAL	4	1.0	Calcium carbonate
+cancers	DISEASE	4	1.0	cancers
+capillary leak syndrome	DISEASE	4	1.0	capillary leak syndrome
+carmofur	CHEMICAL	4	1.0	Carmofur
+catatonia	DISEASE	4	1.0	catatonia
+ccl4	CHEMICAL	4	1.0	CCl4
+cephalosporin	CHEMICAL	4	1.0	cephalosporin
+cerebral edema	DISEASE	4	1.0	cerebral edema
+cerebral vasculitis	DISEASE	4	1.0	cerebral vasculitis
+chc	DISEASE	4	1.0	CHC
+cholestatic jaundice	DISEASE	4	1.0	Cholestatic jaundice
+cidofovir	CHEMICAL	4	1.0	cidofovir
+citalopram	CHEMICAL	4	1.0	citalopram
+citrate	CHEMICAL	4	1.0	citrate
+clioquinol	CHEMICAL	4	1.0	clioquinol
+cluster headache	DISEASE	4	1.0	cluster headache
+co - trimoxazole	CHEMICAL	4	1.0	co-trimoxazole
+cocaine abuse	DISEASE	4	1.0	cocaine abuse
+cocaine overdose	DISEASE	4	1.0	cocaine overdose
+corticosteroid	CHEMICAL	4	1.0	corticosteroid
+cp 93129	CHEMICAL	4	1.0	CP 93129
+crocins	CHEMICAL	4	1.0	crocins
+cyanosis	DISEASE	4	1.0	cyanosis
+cyclooxygenase inhibitors	CHEMICAL	4	1.0	cyclooxygenase inhibitors
+cyproterone acetate	CHEMICAL	4	1.0	cyproterone acetate
+d - amphetamine	CHEMICAL	4	1.0	d-amphetamine
+debrisoquine	CHEMICAL	4	1.0	debrisoquine
+dexfenfluramine	CHEMICAL	4	1.0	dexfenfluramine
+dextromethorphan	CHEMICAL	4	1.0	dextromethorphan
+diabetes insipidus	DISEASE	4	1.0	diabetes insipidus
+diarrhea	DISEASE	4	1.0	diarrhea
+diclofenac sodium	CHEMICAL	4	1.0	diclofenac sodium
+diethylstilbestrol	CHEMICAL	4	1.0	diethylstilbestrol
+dilated cardiomyopathy	DISEASE	4	1.0	dilated cardiomyopathy
+diuretic	CHEMICAL	4	1.0	diuretic
+divalproex sodium	CHEMICAL	4	1.0	divalproex sodium
+dph	CHEMICAL	4	1.0	DPH
+drowsiness	DISEASE	4	1.0	Drowsiness
+dry mouth	DISEASE	4	1.0	dry mouth
+duchenne dystrophy	DISEASE	4	1.0	Duchenne dystrophy
+edds	DISEASE	4	1.0	EDDs
+edrophonium	CHEMICAL	4	1.0	edrophonium
+emb	CHEMICAL	4	1.0	EMB
+endometrial carcinoma	DISEASE	4	1.0	endometrial carcinoma
+epileptic seizures	DISEASE	4	1.0	Epileptic seizures
+erythema multiforme	DISEASE	4	1.0	Erythema multiforme
+ethopropazine	CHEMICAL	4	1.0	Ethopropazine
+fibrous myopathy	DISEASE	4	1.0	fibrous myopathy
+fluphenazine	CHEMICAL	4	1.0	fluphenazine
+focal nodular hyperplasia	DISEASE	4	1.0	focal nodular hyperplasia
+fracture	DISEASE	4	1.0	fracture
+fucoidan	CHEMICAL	4	1.0	fucoidan
+galactosamine	CHEMICAL	4	1.0	galactosamine
+gall stones	DISEASE	4	1.0	gall stones
+gallstones	DISEASE	4	1.0	gallstones
+gamma - aminobutyric acid	CHEMICAL	4	1.0	gamma-aminobutyric acid
+gem	CHEMICAL	4	1.0	GEM
+glycopyrronium	CHEMICAL	4	1.0	Glycopyrronium
+gvg	CHEMICAL	4	1.0	GVG
+gvhd	DISEASE	4	1.0	GVHD
+hbv - hiv co - infected	DISEASE	4	1.0	HBV-HIV co-infected
+hearing impairment	DISEASE	4	1.0	hearing impairment
+heart disease	DISEASE	4	1.0	heart disease
+hem	DISEASE	4	1.0	HEM
+hemolytic - uremic syndrome	DISEASE	4	1.0	hemolytic-uremic syndrome
+hepatic dysfunction	DISEASE	4	1.0	hepatic dysfunction
+hepatitis b surface antigen	CHEMICAL	4	1.0	hepatitis B surface antigen
+hepatotoxic	DISEASE	4	1.0	hepatotoxic
+hibiscus rosa sinensis	CHEMICAL	4	1.0	Hibiscus rosa sinensis
+hiv - infected	DISEASE	4	1.0	HIV-infected
+hydrogen cyanamide	CHEMICAL	4	1.0	hydrogen cyanamide
+hydrogen peroxide	CHEMICAL	4	1.0	hydrogen peroxide
+hypertrophic cardiomyopathy	DISEASE	4	1.0	hypertrophic cardiomyopathy
+hypothyroid	DISEASE	4	1.0	hypothyroid
+ibuprofen	CHEMICAL	4	1.0	ibuprofen
+idiopathic parkinson ' s disease	DISEASE	4	1.0	idiopathic Parkinson's disease
+immunodeficiency	DISEASE	4	1.0	immunodeficiency
+increase in locomotor activity	DISEASE	4	1.0	increase in locomotor activity
+infarction	DISEASE	4	1.0	infarction
+ipratropium	CHEMICAL	4	1.0	ipratropium
+isph	CHEMICAL	4	1.0	ISPH
+juvenile rheumatoid arthritis	DISEASE	4	1.0	juvenile rheumatoid arthritis
+leucovorin	CHEMICAL	4	1.0	leucovorin
+lr132	CHEMICAL	4	1.0	LR132
+luminal	CHEMICAL	4	1.0	luminal
+major depression	DISEASE	4	1.0	major depression
+masseter muscle rigidity	DISEASE	4	1.0	masseter muscle rigidity
+mda	CHEMICAL	4	1.0	MDA
+mds	DISEASE	4	1.0	MDS
+memory impairment	DISEASE	4	1.0	memory impairment
+mepivacaine	CHEMICAL	4	1.0	mepivacaine
+metabolic acidosis	DISEASE	4	1.0	metabolic acidosis
+methylergonovine	CHEMICAL	4	1.0	methylergonovine
+microangiopathic hemolytic anemia	DISEASE	4	1.0	microangiopathic hemolytic anemia
+milrinone	CHEMICAL	4	1.0	milrinone
+misoprostol	CHEMICAL	4	1.0	misoprostol
+mitral regurgitation	DISEASE	4	1.0	mitral regurgitation
+mmc	CHEMICAL	4	1.0	MMC
+mood disorder	DISEASE	4	1.0	mood disorder
+movement disorder	DISEASE	4	1.0	movement disorder
+mucositis	DISEASE	4	1.0	mucositis
+muscle weakness	DISEASE	4	1.0	muscle weakness
+mydriasis	DISEASE	4	1.0	mydriasis
+myxedema coma	DISEASE	4	1.0	myxedema coma
+naa	CHEMICAL	4	1.0	NAA
+nacl	CHEMICAL	4	1.0	NaCl
+nad	CHEMICAL	4	1.0	NAD
+naloxazone	CHEMICAL	4	1.0	Naloxazone
+naproxen	CHEMICAL	4	1.0	naproxen
+neuronal damage	DISEASE	4	1.0	neuronal damage
+neuronal loss	DISEASE	4	1.0	neuronal loss
+nin	DISEASE	4	1.0	NIN
+nitrite	CHEMICAL	4	1.0	nitrite
+non - small cell lung cancer	DISEASE	4	1.0	non-small cell lung cancer
+nonketotic hyperglycinemia	DISEASE	4	1.0	nonketotic hyperglycinemia
+nonsmall cell lung carcinoma	DISEASE	4	1.0	nonsmall cell lung carcinoma
+nucleosides	CHEMICAL	4	1.0	nucleosides
+obese	DISEASE	4	1.0	obese
+ocular hypertension	DISEASE	4	1.0	ocular hypertension
+orofacial dyskinesia	DISEASE	4	1.0	orofacial dyskinesia
+osteoarthritis	DISEASE	4	1.0	osteoarthritis
+osteoporosis	DISEASE	4	1.0	osteoporosis
+oxacillin	CHEMICAL	4	1.0	oxacillin
+oxypurines	CHEMICAL	4	1.0	oxypurines
+panic disorder	DISEASE	4	1.0	panic disorder
+penicillins	CHEMICAL	4	1.0	penicillins
+pentazocine	CHEMICAL	4	1.0	pentazocine
+peripheral neurotoxicity	DISEASE	4	1.0	peripheral neurotoxicity
+physostigmine	CHEMICAL	4	1.0	physostigmine
+pilo	CHEMICAL	4	1.0	PILO
+pirenzepine	CHEMICAL	4	1.0	pirenzepine
+pituitary tumors	DISEASE	4	1.0	Pituitary tumors
+pj34	CHEMICAL	4	1.0	PJ34
+pneumonitis	DISEASE	4	1.0	pneumonitis
+preterm labor	DISEASE	4	1.0	preterm labor
+progesterone	CHEMICAL	4	1.0	progesterone
+propafenone	CHEMICAL	4	1.0	propafenone
+prostacyclin	CHEMICAL	4	1.0	prostacyclin
+prostaglandin d2	CHEMICAL	4	1.0	Prostaglandin D2
+prostaglandins	CHEMICAL	4	1.0	prostaglandins
+pseudoacromegaly	DISEASE	4	1.0	Pseudoacromegaly
+psychotic symptoms	DISEASE	4	1.0	psychotic symptoms
+pulmonary hypertension	DISEASE	4	1.0	pulmonary hypertension
+quinpirole	CHEMICAL	4	1.0	quinpirole
+rabbit syndrome	DISEASE	4	1.0	Rabbit syndrome
+rauwolscine	CHEMICAL	4	1.0	rauwolscine
+remd	DISEASE	4	1.0	REMD
+renal cell carcinoma	DISEASE	4	1.0	renal cell carcinoma
+respiratory depression	DISEASE	4	1.0	respiratory depression
+ritodrine	CHEMICAL	4	1.0	ritodrine
+sc - 48334	CHEMICAL	4	1.0	SC-48334
+sch 23390	CHEMICAL	4	1.0	SCH 23390
+sepsis	DISEASE	4	1.0	sepsis
+simvastatin - ezetimibe	CHEMICAL	4	1.0	Simvastatin-ezetimibe
+sle	DISEASE	4	1.0	SLE
+sodium valproate	CHEMICAL	4	1.0	sodium valproate
+somnolence	DISEASE	4	1.0	somnolence
+spasticity	DISEASE	4	1.0	spasticity
+sphincter of oddi spasm	DISEASE	4	1.0	sphincter of Oddi spasm
+spiperone	CHEMICAL	4	1.0	spiperone
+ssris	CHEMICAL	4	1.0	SSRIs
+sucrose	CHEMICAL	4	1.0	sucrose
+sudden death	DISEASE	4	1.0	sudden death
+systemic lupus erythematosus	DISEASE	4	1.0	systemic lupus erythematosus
+tachykinins	CHEMICAL	4	1.0	tachykinins
+tenofovir	CHEMICAL	4	1.0	tenofovir
+tetanic	DISEASE	4	1.0	tetanic
+tolterodine	CHEMICAL	4	1.0	tolterodine
+torsades de pointes	DISEASE	4	1.0	Torsades de pointes
+toxic hepatitis	DISEASE	4	1.0	Toxic hepatitis
+triamterene	CHEMICAL	4	1.0	Triamterene
+troleandomycin	CHEMICAL	4	1.0	troleandomycin
+tubular necrosis	DISEASE	4	1.0	tubular necrosis
+txa	CHEMICAL	4	1.0	TXA
+type b hepatitis	DISEASE	4	1.0	Type B hepatitis
+ufh	CHEMICAL	4	1.0	UFH
+vasopressin	CHEMICAL	4	1.0	vasopressin
+venous thrombo - embolism	DISEASE	4	1.0	venous thrombo-embolism
+vinorelbine	CHEMICAL	4	1.0	vinorelbine
+visual deficits	DISEASE	4	1.0	visual deficits
+visual field constriction	DISEASE	4	1.0	visual field constriction
+vsd	DISEASE	4	1.0	VSD
+water intoxication	DISEASE	4	1.0	Water intoxication
+wilms tumor	DISEASE	4	1.0	Wilms tumor
+zdv	CHEMICAL	4	1.0	ZDV
+2pam	CHEMICAL	3	1.0	2PAM
+5 , 7 - dht	CHEMICAL	3	1.0	5,7-DHT
+5 - azacytidine	CHEMICAL	3	1.0	5-azacytidine
+5 - hiaa	CHEMICAL	3	1.0	5-HIAA
+5 - hydroxytryptamine	CHEMICAL	3	1.0	5-hydroxytryptamine
+5 - hydroxytryptophan	CHEMICAL	3	1.0	5-hydroxytryptophan
+6 - thioguanine	CHEMICAL	3	1.0	6-thioguanine
+99mtc - glucarate	CHEMICAL	3	1.0	99mTc-glucarate
+[ 3h ] - l - arginine	CHEMICAL	3	1.0	[3H]-l-arginine
+abnormal movements	DISEASE	3	1.0	Abnormal movements
+abs	DISEASE	3	1.0	ABS
+absence epilepsy	DISEASE	3	1.0	absence epilepsy
+absence seizure	DISEASE	3	1.0	absence seizure
+acetic acid	CHEMICAL	3	1.0	acetic acid
+acne	DISEASE	3	1.0	acne
+aconitine	CHEMICAL	3	1.0	aconitine
+acromegaly	DISEASE	3	1.0	Acromegaly
+acute myeloid leukemia	DISEASE	3	1.0	acute myeloid leukemia
+acute stroke	DISEASE	3	1.0	acute stroke
+adhd	DISEASE	3	1.0	ADHD
+adp	CHEMICAL	3	1.0	ADP
+adverse drug reactions	DISEASE	3	1.0	adverse drug reactions
+ahf	DISEASE	3	1.0	AHF
+akinesia	DISEASE	3	1.0	akinesia
+allergy	DISEASE	3	1.0	allergy
+alpha - tocopherol	CHEMICAL	3	1.0	alpha-tocopherol
+amine	CHEMICAL	3	1.0	amine
+amnesic	DISEASE	3	1.0	amnesic
+amyloid beta peptide ( 1 - 42 )	CHEMICAL	3	1.0	amyloid beta peptide(1-42)
+androgen	CHEMICAL	3	1.0	androgen
+antithymocyte globulin	CHEMICAL	3	1.0	Antithymocyte globulin
+aortic regurgitation	DISEASE	3	1.0	aortic regurgitation
+apical ballooning syndrome	DISEASE	3	1.0	apical ballooning syndrome
+arginine vasopressin	CHEMICAL	3	1.0	arginine vasopressin
+arteritis	DISEASE	3	1.0	arteritis
+arthrogryposis	DISEASE	3	1.0	arthrogryposis
+asterixis	DISEASE	3	1.0	asterixis
+atracurium	CHEMICAL	3	1.0	atracurium
+atrial tachyarrhythmia	DISEASE	3	1.0	atrial tachyarrhythmia
+atrial tachycardia	DISEASE	3	1.0	atrial tachycardia
+autoimmune disease	DISEASE	3	1.0	autoimmune disease
+axonal damage	DISEASE	3	1.0	axonal damage
+bd1018	CHEMICAL	3	1.0	BD1018
+bd1063	CHEMICAL	3	1.0	BD1063
+bea	CHEMICAL	3	1.0	BEA
+beta - adrenergic blocking drugs	CHEMICAL	3	1.0	beta-adrenergic blocking drugs
+biperiden	CHEMICAL	3	1.0	biperiden
+bipolar mania	DISEASE	3	1.0	bipolar mania
+blood urea nitrogen	CHEMICAL	3	1.0	blood urea nitrogen
+bradyarrhythmias	DISEASE	3	1.0	bradyarrhythmias
+bradykinesia	DISEASE	3	1.0	bradykinesia
+brain damage	DISEASE	3	1.0	brain damage
+bun	CHEMICAL	3	1.0	BUN
+buprenorphine	CHEMICAL	3	1.0	buprenorphine
+camp	CHEMICAL	3	1.0	cAMP
+cardiac complications	DISEASE	3	1.0	cardiac complications
+cardiac failure	DISEASE	3	1.0	cardiac failure
+cardiac hypertrophy	DISEASE	3	1.0	cardiac hypertrophy
+cardiovascular alterations	DISEASE	3	1.0	Cardiovascular alterations
+cardiovascular complications	DISEASE	3	1.0	Cardiovascular complications
+cardiovascular malformations	DISEASE	3	1.0	cardiovascular malformations
+cardiovascular toxicity	DISEASE	3	1.0	cardiovascular toxicity
+cataleptic	DISEASE	3	1.0	cataleptic
+cataract	DISEASE	3	1.0	cataract
+cddp	CHEMICAL	3	1.0	CDDP
+cerebellar atrophy	DISEASE	3	1.0	cerebellar atrophy
+cerebral haemorrhages	DISEASE	3	1.0	cerebral haemorrhages
+cerebral ischemia	DISEASE	3	1.0	cerebral ischemia
+chloride	CHEMICAL	3	1.0	chloride
+chlormethiazole	CHEMICAL	3	1.0	chlormethiazole
+chloroprocaine	CHEMICAL	3	1.0	chloroprocaine
+chlorpheniramine	CHEMICAL	3	1.0	chlorpheniramine
+chlorpropamide	CHEMICAL	3	1.0	Chlorpropamide
+cholesteryl ester	CHEMICAL	3	1.0	cholesteryl ester
+choreoathetoid	DISEASE	3	1.0	choreoathetoid
+choreoathetosis	DISEASE	3	1.0	choreoathetosis
+chronic active hepatitis	DISEASE	3	1.0	Chronic active hepatitis
+chronic allograft nephropathy	DISEASE	3	1.0	chronic allograft nephropathy
+chronic pain	DISEASE	3	1.0	chronic pain
+cip	DISEASE	3	1.0	CIP
+cips	DISEASE	3	1.0	CIPS
+clomiphene citrate	CHEMICAL	3	1.0	clomiphene citrate
+clonic - tonic convulsions	DISEASE	3	1.0	clonic-tonic convulsions
+clopidogrel	CHEMICAL	3	1.0	clopidogrel
+coagulopathy	DISEASE	3	1.0	coagulopathy
+contrast media	CHEMICAL	3	1.0	contrast media
+coronary aneurysm	DISEASE	3	1.0	Coronary aneurysm
+coronary artery stenosis	DISEASE	3	1.0	coronary artery stenosis
+coronary occlusion	DISEASE	3	1.0	coronary occlusion
+cyclosporin	CHEMICAL	3	1.0	cyclosporin
+d - tubocurarine	CHEMICAL	3	1.0	d-tubocurarine
+daytime sleepiness	DISEASE	3	1.0	daytime sleepiness
+degeneration of dopaminergic neurons	DISEASE	3	1.0	degeneration of dopaminergic neurons
+dehydration	DISEASE	3	1.0	dehydration
+deoxycorticosterone	CHEMICAL	3	1.0	deoxycorticosterone
+depressed mood	DISEASE	3	1.0	depressed mood
+depressive	DISEASE	3	1.0	depressive
+developmental anomalies	DISEASE	3	1.0	developmental anomalies
+disruptive behaviors	DISEASE	3	1.0	disruptive behaviors
+dnr	CHEMICAL	3	1.0	DNR
+dormex	CHEMICAL	3	1.0	Dormex
+drug abuse	DISEASE	3	1.0	drug abuse
+dysphonia	DISEASE	3	1.0	dysphonia
+dyspnoea	DISEASE	3	1.0	dyspnoea
+dystonic	DISEASE	3	1.0	dystonic
+e - 2020	CHEMICAL	3	1.0	E-2020
+e4031	CHEMICAL	3	1.0	E4031
+eating disorders	DISEASE	3	1.0	Eating disorders
+emesis	DISEASE	3	1.0	emesis
+eosinophilic myocarditis	DISEASE	3	1.0	eosinophilic myocarditis
+estrogens	CHEMICAL	3	1.0	Estrogens
+ezetimibe	CHEMICAL	3	1.0	ezetimibe
+fasciculations	DISEASE	3	1.0	fasciculations
+fatigue	DISEASE	3	1.0	fatigue
+femoral nerve palsy	DISEASE	3	1.0	femoral nerve palsy
+flunitrazepam	CHEMICAL	3	1.0	flunitrazepam
+fluorouracil	CHEMICAL	3	1.0	fluorouracil
+focal segmental glomerulosclerosis	DISEASE	3	1.0	focal segmental glomerulosclerosis
+ganaxolone	CHEMICAL	3	1.0	ganaxolone
+gastric hemorrhage	DISEASE	3	1.0	gastric hemorrhage
+gentamicin sulfate	CHEMICAL	3	1.0	Gentamicin sulfate
+gi aes	DISEASE	3	1.0	GI AEs
+gold	CHEMICAL	3	1.0	gold
+gout	DISEASE	3	1.0	gout
+graft - versus - host disease	DISEASE	3	1.0	Graft-versus-host disease
+granulocytopenia	DISEASE	3	1.0	granulocytopenia
+graves ' disease	DISEASE	3	1.0	Graves' disease
+gynecomastia	DISEASE	3	1.0	gynecomastia
+haematuria	DISEASE	3	1.0	haematuria
+haemorrhage	DISEASE	3	1.0	haemorrhage
+hcbd	CHEMICAL	3	1.0	HCBD
+hctz	CHEMICAL	3	1.0	HCTZ
+headaches	DISEASE	3	1.0	headaches
+hemiparesis	DISEASE	3	1.0	hemiparesis
+hepatitis c	DISEASE	3	1.0	hepatitis C
+hepatocellular carcinoma	DISEASE	3	1.0	hepatocellular carcinoma
+hepatoma	DISEASE	3	1.0	hepatoma
+hepatomas	DISEASE	3	1.0	hepatomas
+hip fracture	DISEASE	3	1.0	hip fracture
+hirsutism	DISEASE	3	1.0	hirsutism
+hodgkin disease	DISEASE	3	1.0	Hodgkin disease
+hoe 140	CHEMICAL	3	1.0	HOE 140
+hyperalgesic	DISEASE	3	1.0	hyperalgesic
+hyperkinesia	DISEASE	3	1.0	hyperkinesia
+hyperkinesis	DISEASE	3	1.0	hyperkinesis
+hyperlipidemia	DISEASE	3	1.0	hyperlipidemia
+hyperplasia	DISEASE	3	1.0	hyperplasia
+hypersensitivity myocarditis	DISEASE	3	1.0	hypersensitivity myocarditis
+hypoalbuminemia	DISEASE	3	1.0	hypoalbuminemia
+hypokalaemia	DISEASE	3	1.0	hypokalaemia
+hypolocomotion	DISEASE	3	1.0	hypolocomotion
+hypomagnesemia	DISEASE	3	1.0	hypomagnesemia
+hypomania	DISEASE	3	1.0	hypomania
+impaired renal function	DISEASE	3	1.0	impaired renal function
+increase in blood pressure	DISEASE	3	1.0	increase in blood pressure
+infarct	DISEASE	3	1.0	Infarct
+inflammatory bowel disease	DISEASE	3	1.0	inflammatory bowel disease
+interferon	CHEMICAL	3	1.0	interferon
+intracranial aneurysms	DISEASE	3	1.0	Intracranial aneurysms
+intravascular coagulation	DISEASE	3	1.0	intravascular coagulation
+irritable bowel syndrome	DISEASE	3	1.0	irritable bowel syndrome
+ischemic stroke	DISEASE	3	1.0	ischemic stroke
+kcl	CHEMICAL	3	1.0	KCl
+kearns - sayre syndrome	DISEASE	3	1.0	Kearns-Sayre syndrome
+lamotrigine	CHEMICAL	3	1.0	lamotrigine
+left bundle branch block	DISEASE	3	1.0	left bundle branch block
+left ventricular dysfunction	DISEASE	3	1.0	left ventricular dysfunction
+leucocytoclastic vasculitis	DISEASE	3	1.0	leucocytoclastic vasculitis
+leukemia	DISEASE	3	1.0	Leukemia
+lev	CHEMICAL	3	1.0	LEV
+levonorgestrel	CHEMICAL	3	1.0	levonorgestrel
+lithium carbonate	CHEMICAL	3	1.0	lithium carbonate
+liver damage	DISEASE	3	1.0	liver damage
+liver tumors	DISEASE	3	1.0	liver tumors
+lopinavir / ritonavir	CHEMICAL	3	1.0	lopinavir/ritonavir
+lsd	CHEMICAL	3	1.0	LSD
+ly - 171555	CHEMICAL	3	1.0	LY-171555
+macrolides	CHEMICAL	3	1.0	macrolides
+malignancy	DISEASE	3	1.0	malignancy
+mbc	DISEASE	3	1.0	MBC
+mcpp	CHEMICAL	3	1.0	mCPP
+mechanical hyperalgesia	DISEASE	3	1.0	mechanical hyperalgesia
+menorrhagia	DISEASE	3	1.0	menorrhagia
+methoctramine	CHEMICAL	3	1.0	methoctramine
+metrifonate	CHEMICAL	3	1.0	metrifonate
+mfl regimen	CHEMICAL	3	1.0	MFL regimen
+migraineurs	DISEASE	3	1.0	migraineurs
+minoxidil	CHEMICAL	3	1.0	minoxidil
+molindone	CHEMICAL	3	1.0	molindone
+muscle atrophy	DISEASE	3	1.0	muscle atrophy
+muscle fasciculation	DISEASE	3	1.0	muscle fasciculation
+muscle pain	DISEASE	3	1.0	muscle pain
+mycophenolate mofetil	CHEMICAL	3	1.0	mycophenolate mofetil
+myelodysplasia	DISEASE	3	1.0	myelodysplasia
+myelodysplastic syndrome	DISEASE	3	1.0	myelodysplastic syndrome
+myocet	CHEMICAL	3	1.0	Myocet
+necrotic	DISEASE	3	1.0	necrotic
+neostigmine	CHEMICAL	3	1.0	neostigmine
+nephritis	DISEASE	3	1.0	nephritis
+neurological deficit	DISEASE	3	1.0	neurological deficit
+neuromuscular blockade	DISEASE	3	1.0	neuromuscular blockade
+neuropathic damage	DISEASE	3	1.0	neuropathic damage
+nitrazepam	CHEMICAL	3	1.0	nitrazepam
+numbness	DISEASE	3	1.0	numbness
+nystagmus	DISEASE	3	1.0	nystagmus
+o2 -	CHEMICAL	3	1.0	O2-
+ocular and orbital toxicity	DISEASE	3	1.0	ocular and orbital toxicity
+oedema	DISEASE	3	1.0	oedema
+oestrogen	CHEMICAL	3	1.0	oestrogen
+ototoxic	DISEASE	3	1.0	ototoxic
+overactive bladder	DISEASE	3	1.0	overactive bladder
+oxcarbazepine	CHEMICAL	3	1.0	oxcarbazepine
+paranoia	DISEASE	3	1.0	paranoia
+parkinsonian symptoms	DISEASE	3	1.0	parkinsonian symptoms
+pcos	DISEASE	3	1.0	PCOS
+pcp	DISEASE	3	0.667	PCP
+pegylated interferon alpha - 2b	CHEMICAL	3	1.0	pegylated interferon alpha-2b
+pentylenetetrazol	CHEMICAL	3	1.0	pentylenetetrazol
+pge ( 2 )	CHEMICAL	3	1.0	PGE(2)
+pgf2alpha	CHEMICAL	3	1.0	PGF2alpha
+pgi2	CHEMICAL	3	1.0	PGI2
+phenothiazines	CHEMICAL	3	1.0	phenothiazines
+phentolamine	CHEMICAL	3	1.0	phentolamine
+pirarubicin	CHEMICAL	3	1.0	Pirarubicin
+pleural effusion	DISEASE	3	1.0	pleural effusion
+pleural effusions	DISEASE	3	1.0	pleural effusions
+pneumonia	DISEASE	3	1.0	pneumonia
+poly ( adp - ribose )	CHEMICAL	3	1.0	poly(ADP-ribose)
+polydipsia	DISEASE	3	1.0	polydipsia
+postoperative pain	DISEASE	3	1.0	postoperative pain
+premature ventricular contractions	DISEASE	3	1.0	premature ventricular contractions
+priapism	DISEASE	3	1.0	priapism
+prolactinomas	DISEASE	3	1.0	prolactinomas
+prostaglandin	CHEMICAL	3	1.0	prostaglandin
+protein excretion	DISEASE	3	1.0	protein excretion
+psp	DISEASE	3	1.0	PSP
+psychiatric disorders	DISEASE	3	1.0	psychiatric disorders
+psychomotor retardation	DISEASE	3	1.0	psychomotor retardation
+ptu	CHEMICAL	3	1.0	PTU
+pulmonary and renal insufficiency	DISEASE	3	1.0	pulmonary and renal insufficiency
+pulmonary toxicity	DISEASE	3	1.0	pulmonary toxicity
+purpura	DISEASE	3	1.0	purpura
+qt prolongation	DISEASE	3	1.0	QT prolongation
+qtp	CHEMICAL	3	1.0	QTP
+renal disease	DISEASE	3	1.0	renal disease
+renal lesions	DISEASE	3	1.0	renal lesions
+renovascular hypertension	DISEASE	3	1.0	renovascular hypertension
+respiratory arrest	DISEASE	3	1.0	respiratory arrest
+retinal toxicity	DISEASE	3	1.0	retinal toxicity
+rilmenidine	CHEMICAL	3	1.0	rilmenidine
+s - perillyl alcohol	CHEMICAL	3	1.0	s-perillyl alcohol
+sch	CHEMICAL	3	1.0	Sch
+secondary hyperalgesia	DISEASE	3	1.0	secondary hyperalgesia
+secondary hyperparathyroidism	DISEASE	3	1.0	secondary hyperparathyroidism
+serotonergic antidepressants	CHEMICAL	3	1.0	Serotonergic antidepressants
+sinoatrial block	DISEASE	3	1.0	sinoatrial block
+sinus arrest	DISEASE	3	1.0	Sinus arrest
+sinusitis	DISEASE	3	1.0	sinusitis
+skf 38393	CHEMICAL	3	1.0	SKF 38393
+sleep deprivation	DISEASE	3	1.0	sleep deprivation
+sleep disturbance	DISEASE	3	1.0	sleep disturbance
+snhl	DISEASE	3	1.0	SNHL
+sodium citrate	CHEMICAL	3	1.0	sodium citrate
+spastic paraparesis	DISEASE	3	1.0	spastic paraparesis
+spinal cord ischemia	DISEASE	3	1.0	spinal cord ischemia
+spring allergic rhinitis	DISEASE	3	1.0	spring allergic rhinitis
+ssri	CHEMICAL	3	1.0	SSRI
+steatosis	DISEASE	3	1.0	steatosis
+stevens - johnson syndrome	DISEASE	3	1.0	Stevens-Johnson syndrome
+stress incontinence	DISEASE	3	1.0	stress incontinence
+strokes	DISEASE	3	1.0	strokes
+swelling	DISEASE	3	1.0	swelling
+syncopal attacks	DISEASE	3	1.0	syncopal attacks
+taa	DISEASE	3	1.0	TAA
+tachyarrhythmias	DISEASE	3	1.0	tachyarrhythmias
+taurodeoxycholic acid	CHEMICAL	3	1.0	taurodeoxycholic acid
+taxol	CHEMICAL	3	1.0	Taxol
+thc	CHEMICAL	3	1.0	THC
+thiamine	CHEMICAL	3	1.0	thiamine
+thrombi	DISEASE	3	1.0	thrombi
+thymidine	CHEMICAL	3	1.0	thymidine
+tizanidine	CHEMICAL	3	1.0	tizanidine
+tobramycin sulfate	CHEMICAL	3	1.0	tobramycin sulfate
+tolazamide	CHEMICAL	3	1.0	tolazamide
+tramadol	CHEMICAL	3	1.0	tramadol
+trazodone	CHEMICAL	3	1.0	trazodone
+tremors	DISEASE	3	1.0	tremors
+triazolam	CHEMICAL	3	1.0	Triazolam
+triglycerides	CHEMICAL	3	1.0	triglycerides
+ulcerative colitis	DISEASE	3	1.0	ulcerative colitis
+um - 272	CHEMICAL	3	1.0	UM-272
+urethane	CHEMICAL	3	1.0	urethane
+ursodeoxycholic acid	CHEMICAL	3	1.0	ursodeoxycholic acid
+vanishing bile duct syndrome	DISEASE	3	1.0	vanishing bile duct syndrome
+ventricular arrhythmia	DISEASE	3	1.0	ventricular arrhythmia
+vestibulotoxicity	DISEASE	3	1.0	vestibulotoxicity
+visceral pain	DISEASE	3	1.0	visceral pain
+volume retention	DISEASE	3	1.0	volume retention
+white matter abnormalities	DISEASE	3	1.0	white matter abnormalities
+zyban	CHEMICAL	3	1.0	Zyban
+1 , 2 - dmh	CHEMICAL	2	1.0	1,2-DMH
+11 - deoxycortisol	CHEMICAL	2	1.0	11-deoxycortisol
+11 - ketopregnenolone sulphate	CHEMICAL	2	1.0	11-ketopregnenolone sulphate
+13 - cis - retinoic acid	CHEMICAL	2	1.0	13-cis-retinoic acid
+22 - oxacalcitriol	CHEMICAL	2	1.0	22-oxacalcitriol
+2r , 4r - apdc	CHEMICAL	2	1.0	2R,4R-APDC
+3 , 4 - methylenedioxymethamphetamine	CHEMICAL	2	1.0	3,4-methylenedioxymethamphetamine
+3h - tbob	CHEMICAL	2	1.0	3H-TBOB
+4 ' - 0 - tetrahydropyranyladriamycin	CHEMICAL	2	1.0	4'-0-tetrahydropyranyladriamycin
+5 , 7 - dcka	CHEMICAL	2	1.0	5,7-DCKA
+5 - htp	CHEMICAL	2	1.0	5-HTP
+8 - aminoquinoline	CHEMICAL	2	1.0	8-aminoquinoline
+a - 77636	CHEMICAL	2	1.0	A-77636
+abbott - 53693	CHEMICAL	2	1.0	Abbott-53693
+abnormal liver function	DISEASE	2	1.0	abnormal liver function
+abortions	DISEASE	2	1.0	abortions
+ace inhibitor	CHEMICAL	2	1.0	ACE inhibitor
+acetaldehyde	CHEMICAL	2	1.0	acetaldehyde
+acth	CHEMICAL	2	1.0	ACTH
+acute leukemia	DISEASE	2	1.0	acute leukemia
+acute promyelocytic leukemia	DISEASE	2	1.0	acute promyelocytic leukemia
+acute renal dysfunction	DISEASE	2	1.0	acute renal dysfunction
+acute tubular necrosis	DISEASE	2	1.0	acute tubular necrosis
+adenovirus infection	DISEASE	2	1.0	adenovirus infection
+adenovirus pneumonia	DISEASE	2	1.0	adenovirus pneumonia
+adverse drug reaction	DISEASE	2	1.0	adverse drug reaction
+adynamic bone disease	DISEASE	2	1.0	adynamic bone disease
+aggressive behaviors	DISEASE	2	1.0	Aggressive behaviors
+agranulocytosis	DISEASE	2	1.0	agranulocytosis
+ah6809	CHEMICAL	2	1.0	AH6809
+aida	CHEMICAL	2	1.0	AIDA
+alcohol dependence	DISEASE	2	1.0	alcohol dependence
+alendronate	CHEMICAL	2	1.0	alendronate
+all - trans - retinoic acid	CHEMICAL	2	1.0	All- trans-retinoic acid
+allodynia	DISEASE	2	1.0	allodynia
+alopecia	DISEASE	2	1.0	Alopecia
+alpha - benzene hexachloride	CHEMICAL	2	1.0	alpha-benzene hexachloride
+alpha - hydroxymetoprolol	CHEMICAL	2	1.0	alpha-hydroxymetoprolol
+alpha - t	CHEMICAL	2	1.0	alpha-T
+alpha - tac	CHEMICAL	2	1.0	alpha-TAc
+amca	CHEMICAL	2	1.0	AMCA
+aminoaciduria	DISEASE	2	1.0	aminoaciduria
+aminonucleoside	CHEMICAL	2	1.0	aminonucleoside
+amp	CHEMICAL	2	1.0	AMP
+amphetamines	CHEMICAL	2	1.0	amphetamines
+amphotericin	CHEMICAL	2	1.0	amphotericin
+anaphylaxis	DISEASE	2	1.0	anaphylaxis
+aneurysmal	DISEASE	2	1.0	aneurysmal
+aneurysmal subarachnoid hemorrhage	DISEASE	2	1.0	aneurysmal subarachnoid hemorrhage
+angina pectoris	DISEASE	2	1.0	angina pectoris
+anginal	DISEASE	2	1.0	anginal
+angioneurotic edema	DISEASE	2	1.0	angioneurotic edema
+angiosarcoma of the liver	DISEASE	2	1.0	Angiosarcoma of the liver
+anorexia	DISEASE	2	1.0	anorexia
+antituberculosis	CHEMICAL	2	1.0	Antituberculosis
+aortic occlusion	DISEASE	2	1.0	aortic occlusion
+ap7	CHEMICAL	2	1.0	AP7
+apamin	CHEMICAL	2	1.0	Apamin
+apl	DISEASE	2	1.0	APL
+arb	CHEMICAL	2	1.0	ARB
+arf	DISEASE	2	1.0	ARF
+argentine hemorrhagic fever	DISEASE	2	1.0	Argentine hemorrhagic fever
+arrhythmic	DISEASE	2	1.0	arrhythmic
+arteriovenous malformations	DISEASE	2	1.0	arteriovenous malformations
+aryl - piperazine	CHEMICAL	2	1.0	aryl-piperazine
+astrocytomas	DISEASE	2	1.0	astrocytomas
+asystolic	DISEASE	2	1.0	asystolic
+atrioventricular block	DISEASE	2	1.0	atrioventricular block
+atrioventricular reentrant tachycardia	DISEASE	2	1.0	atrioventricular reentrant tachycardia
+atropine sulfate	CHEMICAL	2	1.0	atropine sulfate
+attention - deficit / hyperactivity disorder	DISEASE	2	1.0	attention-deficit/hyperactivity disorder
+attention deficit disorder	DISEASE	2	1.0	attention deficit disorder
+audiovisual toxicity	DISEASE	2	1.0	audiovisual toxicity
+auditory dysfunction	DISEASE	2	1.0	auditory dysfunction
+autoimmune diseases	DISEASE	2	1.0	autoimmune diseases
+autoimmunity	DISEASE	2	1.0	autoimmunity
+avrt	DISEASE	2	1.0	AVRT
+band keratopathy	DISEASE	2	1.0	band keratopathy
+bay k - 8644	CHEMICAL	2	1.0	BAY k-8644
+bcc	CHEMICAL	2	1.0	BCC
+behavioral abnormalities	DISEASE	2	1.0	behavioral abnormalities
+behavioral cross - sensitization	DISEASE	2	1.0	behavioral cross-sensitization
+benzamide	CHEMICAL	2	1.0	benzamide
+benzylacyclouridine	CHEMICAL	2	1.0	Benzylacyclouridine
+benzylthiouracil	CHEMICAL	2	1.0	benzylthiouracil
+bepridil	CHEMICAL	2	1.0	bepridil
+beraprost	CHEMICAL	2	1.0	beraprost
+beta - ccm	CHEMICAL	2	1.0	beta-CCM
+beta lactam	CHEMICAL	2	1.0	beta lactam
+betaxolol	CHEMICAL	2	1.0	betaxolol
+bethanechol	CHEMICAL	2	1.0	bethanechol
+bile acid	CHEMICAL	2	1.0	bile acid
+bile duct hamartoma	DISEASE	2	1.0	Bile duct hamartoma
+bile duct injury	DISEASE	2	1.0	bile duct injury
+bipolar ii	DISEASE	2	1.0	bipolar II
+bisphosphonate	CHEMICAL	2	1.0	bisphosphonate
+bladder carcinomas	DISEASE	2	1.0	bladder carcinomas
+bladder hyperactivity	DISEASE	2	1.0	bladder hyperactivity
+bladder inflammation	DISEASE	2	1.0	bladder inflammation
+bladder tumors	DISEASE	2	1.0	bladder tumors
+blood dyscrasias	DISEASE	2	1.0	blood dyscrasias
+blood loss	DISEASE	2	1.0	blood loss
+blurred vision	DISEASE	2	1.0	blurred vision
+bpo - pll	CHEMICAL	2	1.0	BPO-PLL
+brain tumor	DISEASE	2	1.0	brain tumor
+brainstem dysgenesis	DISEASE	2	1.0	Brainstem dysgenesis
+bromperidol	CHEMICAL	2	1.0	bromperidol
+bumetanide	CHEMICAL	2	1.0	bumetanide
+bupropion hydrochloride	CHEMICAL	2	1.0	bupropion hydrochloride
+buspirone	CHEMICAL	2	1.0	buspirone
+butylated hydroxyanisole	CHEMICAL	2	1.0	butylated hydroxyanisole
+calcitonin gene - related peptide	CHEMICAL	2	1.0	calcitonin gene-related peptide
+carbon dioxide	CHEMICAL	2	1.0	carbon dioxide
+carcinogenic	DISEASE	2	1.0	carcinogenic
+carcinoma of the bladder	DISEASE	2	1.0	carcinoma of the bladder
+cardiac arrhythmia	DISEASE	2	1.0	cardiac arrhythmia
+cardiac damage	DISEASE	2	1.0	cardiac damage
+cardiorespiratory arrest	DISEASE	2	1.0	cardiorespiratory arrest
+carrageenan	CHEMICAL	2	1.0	carrageenan
+cerebral hemorrhage	DISEASE	2	1.0	Cerebral hemorrhage
+cerebral palsy	DISEASE	2	1.0	cerebral palsy
+cerebral sinus thrombosis	DISEASE	2	1.0	Cerebral sinus thrombosis
+chloralose	CHEMICAL	2	1.0	chloralose
+chloroacetaldehyde	CHEMICAL	2	1.0	Chloroacetaldehyde
+chlorofluorocarbons	CHEMICAL	2	1.0	chlorofluorocarbons
+chloroform	CHEMICAL	2	1.0	chloroform
+chlorpromazine	CHEMICAL	2	1.0	chlorpromazine
+cholesteryl esters	CHEMICAL	2	1.0	cholesteryl esters
+cholesteryl hemisuccinate	CHEMICAL	2	1.0	Cholesteryl hemisuccinate
+chondroitin sulfate	CHEMICAL	2	1.0	chondroitin sulfate
+choreoathetoid movements	DISEASE	2	1.0	Choreoathetoid movements
+chronic kidney disease	DISEASE	2	1.0	chronic kidney disease
+chronic obstructive pulmonary disease	DISEASE	2	1.0	chronic obstructive pulmonary disease
+ci - 921	CHEMICAL	2	1.0	CI-921
+cilostazol	CHEMICAL	2	1.0	cilostazol
+cirazoline	CHEMICAL	2	1.0	cirazoline
+cirrhosis of the liver	DISEASE	2	1.0	cirrhosis of the liver
+cis - platin	CHEMICAL	2	1.0	cis-platin
+co2	CHEMICAL	2	1.0	CO2
+coarctation of the aorta	DISEASE	2	1.0	coarctation of the aorta
+cocaine or amphetamine abuse	DISEASE	2	1.0	cocaine or amphetamine abuse
+cognitive deterioration	DISEASE	2	1.0	Cognitive deterioration
+cognitive dysfunction	DISEASE	2	1.0	cognitive dysfunction
+cognitive dysfunctions	DISEASE	2	1.0	cognitive dysfunctions
+compartment syndrome	DISEASE	2	1.0	compartment syndrome
+constipating	DISEASE	2	1.0	constipating
+contracture	DISEASE	2	1.0	contracture
+contrast medium	CHEMICAL	2	1.0	contrast medium
+convulsants	DISEASE	2	1.0	convulsants
+convulsion	DISEASE	2	1.0	convulsion
+cord damage	DISEASE	2	1.0	cord damage
+coronary heart disease	DISEASE	2	1.0	coronary heart disease
+coronary spastic angina	DISEASE	2	1.0	coronary spastic angina
+corticosteroid glaucoma	DISEASE	2	1.0	corticosteroid glaucoma
+cpm	CHEMICAL	2	1.0	CPM
+critically ill	DISEASE	2	1.0	critically ill
+cse	CHEMICAL	2	1.0	CSE
+cuprolinic blue	CHEMICAL	2	1.0	cuprolinic blue
+cyclic nucleotide	CHEMICAL	2	1.0	cyclic nucleotide
+cyclosporine a	CHEMICAL	2	1.0	cyclosporine A
+cytopenias	DISEASE	2	1.0	cytopenias
+dacarbazine	CHEMICAL	2	1.0	dacarbazine
+danazol	CHEMICAL	2	1.0	danazol
+dbp reduction	DISEASE	2	1.0	DBP reduction
+dcm	DISEASE	2	1.0	DCM
+ddi	CHEMICAL	2	1.0	ddI
+decrease of mbp and hr	DISEASE	2	1.0	decrease of MBP and HR
+decreased auditory function	DISEASE	2	1.0	decreased auditory function
+deformations	DISEASE	2	1.0	deformations
+delta 9 - tetrahydrocannabinol	CHEMICAL	2	1.0	delta 9-tetrahydrocannabinol
+delusional parasitosis	DISEASE	2	1.0	delusional parasitosis
+depressive symptoms	DISEASE	2	1.0	depressive symptoms
+dermatomyositis	DISEASE	2	1.0	dermatomyositis
+des arg10 hoe 140	CHEMICAL	2	1.0	des Arg10 HOE 140
+dexatrim	CHEMICAL	2	1.0	Dexatrim
+diabetes - insipidus - like syndrome	DISEASE	2	1.0	diabetes-insipidus-like syndrome
+diabetics	DISEASE	2	1.0	diabetics
+diaphragmatic hernia	DISEASE	2	1.0	diaphragmatic hernia
+dicyclomine	CHEMICAL	2	1.0	dicyclomine
+dietary sodium chloride	CHEMICAL	2	1.0	dietary sodium chloride
+diethylnitrosamine	CHEMICAL	2	1.0	diethylnitrosamine
+difluoromethylornithine	CHEMICAL	2	1.0	difluoromethylornithine
+diphenhydramine	CHEMICAL	2	1.0	diphenhydramine
+diphenylhydantoin	CHEMICAL	2	1.0	diphenylhydantoin
+dipivalyl epinephrine	CHEMICAL	2	1.0	dipivalyl epinephrine
+diplopia	DISEASE	2	1.0	diplopia
+dipyrone	CHEMICAL	2	1.0	dipyrone
+dislocation	DISEASE	2	1.0	dislocation
+dizocilpine	CHEMICAL	2	1.0	dizocilpine
+dmcm	CHEMICAL	2	1.0	DMCM
+dopac	CHEMICAL	2	1.0	DOPAC
+droperidol	CHEMICAL	2	1.0	droperidol
+drug - induced hepatitis	DISEASE	2	1.0	drug-induced hepatitis
+dtic	CHEMICAL	2	1.0	DTIC
+dup 753	CHEMICAL	2	1.0	Dup 753
+dysosmia	DISEASE	2	1.0	dysosmia
+dyspnea	DISEASE	2	1.0	dyspnea
+dysrhythmias	DISEASE	2	1.0	dysrhythmias
+eaca	CHEMICAL	2	1.0	EACA
+echothiophate iodide	CHEMICAL	2	1.0	echothiophate iodide
+edematous	DISEASE	2	1.0	edematous
+elevated intraocular pressure	DISEASE	2	1.0	elevated intraocular pressure
+embolic events	DISEASE	2	1.0	embolic events
+endometrial hyperplasia	DISEASE	2	1.0	endometrial hyperplasia
+endophthalmitis	DISEASE	2	1.0	endophthalmitis
+enlargement of the liver	DISEASE	2	1.0	enlargement of the liver
+ergot	CHEMICAL	2	1.0	ergot
+erythroblastocytopenia	DISEASE	2	1.0	erythroblastocytopenia
+erythroderma	DISEASE	2	1.0	erythroderma
+erythromycins	CHEMICAL	2	1.0	erythromycins
+ethinylestradiol	CHEMICAL	2	1.0	ethinylestradiol
+ethyl - alpha - p - chlorophenoxyisobutyrate	CHEMICAL	2	1.0	ethyl-alpha-p-chlorophenoxyisobutyrate
+extrapyramidal signs	DISEASE	2	1.0	extrapyramidal signs
+facial dysmorphism	DISEASE	2	1.0	facial dysmorphism
+fanconi syndrome	DISEASE	2	1.0	Fanconi syndrome
+fangchinoline	CHEMICAL	2	1.0	fangchinoline
+fat	CHEMICAL	2	1.0	fat
+fetal pulmonary hypertension	DISEASE	2	1.0	fetal pulmonary hypertension
+fistula	DISEASE	2	1.0	fistula
+flank pain	DISEASE	2	1.0	flank pain
+flatulence	DISEASE	2	1.0	flatulence
+fluocinolone acetonide	CHEMICAL	2	1.0	fluocinolone acetonide
+fluorescein	CHEMICAL	2	1.0	fluorescein
+flurbiprofen	CHEMICAL	2	1.0	Flurbiprofen
+flurothyl	CHEMICAL	2	1.0	flurothyl
+flushing	DISEASE	2	1.0	flushing
+focal glomerulosclerosis	DISEASE	2	1.0	focal glomerulosclerosis
+forestomach carcinogenesis	DISEASE	2	1.0	forestomach carcinogenesis
+forestomach tumors	DISEASE	2	1.0	forestomach tumors
+fr 139317	CHEMICAL	2	1.0	FR 139317
+functional impairments	DISEASE	2	1.0	functional impairments
+fungal infection	DISEASE	2	1.0	fungal infection
+galanthamine hydrobromide	CHEMICAL	2	1.0	Galanthamine hydrobromide
+gall bladder stones	DISEASE	2	1.0	gall bladder stones
+gall stone	DISEASE	2	1.0	gall stone
+gamma - hexachlorocyclohexane	CHEMICAL	2	1.0	gamma-hexachlorocyclohexane
+gamma - vinyl gaba	CHEMICAL	2	1.0	gamma-vinyl GABA
+gangrene	DISEASE	2	1.0	gangrene
+gastric adenocarcinoma	DISEASE	2	1.0	gastric adenocarcinoma
+gastric hemorrhagic	DISEASE	2	1.0	gastric hemorrhagic
+gastric lymphoma	DISEASE	2	1.0	gastric lymphoma
+gerstmann syndrome	DISEASE	2	1.0	Gerstmann syndrome
+glioblastomas	DISEASE	2	1.0	glioblastomas
+gliomas	DISEASE	2	1.0	gliomas
+glomerular and tubular injury	DISEASE	2	1.0	Glomerular and tubular injury
+glomerular sclerosis	DISEASE	2	1.0	glomerular sclerosis
+granulomas	DISEASE	2	1.0	granulomas
+granulosa cell tumor of the ovary	DISEASE	2	1.0	Granulosa cell tumor of the ovary
+gyki - 41 099	CHEMICAL	2	1.0	GYKI-41 099
+haemolytic anaemia	DISEASE	2	1.0	haemolytic anaemia
+haemorrhagic myocarditis	DISEASE	2	1.0	haemorrhagic myocarditis
+halogenated hydroxyquinolines	CHEMICAL	2	1.0	halogenated hydroxyquinolines
+halothane hepatitis	DISEASE	2	1.0	halothane hepatitis
+hbs ag	CHEMICAL	2	1.0	HBs Ag
+hcfcs 123 and 124	CHEMICAL	2	1.0	HCFCs 123 and 124
+hcv infection	DISEASE	2	1.0	HCV infection
+head and neck cancer	DISEASE	2	1.0	head and neck cancer
+head and neck carcinoma	DISEASE	2	1.0	head and neck carcinoma
+head twitches	DISEASE	2	1.0	head twitches
+hematologic toxicity	DISEASE	2	1.0	hematologic toxicity
+hematomas	DISEASE	2	1.0	hematomas
+hematotoxicity	DISEASE	2	1.0	hematotoxicity
+hemolytic	DISEASE	2	1.0	hemolytic
+hemorrhaging	DISEASE	2	1.0	hemorrhaging
+hepatic damage	DISEASE	2	1.0	hepatic damage
+hepatic toxicity	DISEASE	2	1.0	hepatic toxicity
+hepatic veno - occlusive disease	DISEASE	2	1.0	Hepatic veno-occlusive disease
+hepatocellular carcinomas	DISEASE	2	1.0	hepatocellular carcinomas
+hepatomegaly	DISEASE	2	1.0	hepatomegaly
+hepatorenal syndrome	DISEASE	2	1.0	hepatorenal syndrome
+hfde	CHEMICAL	2	1.0	HFDE
+hippocampal injury	DISEASE	2	1.0	hippocampal injury
+hitt	DISEASE	2	1.0	HITT
+hiv co - infection	DISEASE	2	1.0	HIV co-infection
+human immunodeficiency virus	DISEASE	2	1.0	human immunodeficiency virus
+hydrochlorofluorocarbons	CHEMICAL	2	1.0	hydrochlorofluorocarbons
+hydroxyproline	CHEMICAL	2	1.0	hydroxyproline
+hyoscine	CHEMICAL	2	1.0	Hyoscine
+hypaque 76	CHEMICAL	2	1.0	hypaque 76
+hyperbilirubinemia	DISEASE	2	1.0	hyperbilirubinemia
+hypercapnia	DISEASE	2	1.0	hypercapnia
+hyperkalaemia	DISEASE	2	1.0	hyperkalaemia
+hyperkinetic	DISEASE	2	1.0	hyperkinetic
+hyperlocomotion	DISEASE	2	1.0	hyperlocomotion
+hyperphosphatemia	DISEASE	2	1.0	hyperphosphatemia
+hypertrophic	DISEASE	2	1.0	hypertrophic
+hypocellular marrow	DISEASE	2	1.0	hypocellular marrow
+hypomanic	DISEASE	2	1.0	hypomanic
+hypoplastic left heart syndrome	DISEASE	2	1.0	hypoplastic left heart syndrome
+hypothermic	DISEASE	2	1.0	hypothermic
+hypoventilation	DISEASE	2	1.0	hypoventilation
+hypoxemia	DISEASE	2	1.0	hypoxemia
+icterus	DISEASE	2	1.0	icterus
+iddm	DISEASE	2	1.0	IDDM
+idiopathic dilated cardiomyopathy	DISEASE	2	1.0	idiopathic dilated cardiomyopathy
+idiopathic generalized epilepsies	DISEASE	2	1.0	idiopathic generalized epilepsies
+ifx	CHEMICAL	2	1.0	IFX
+ih636 grape seed proanthocyanidin extract	CHEMICAL	2	1.0	IH636 grape seed proanthocyanidin extract
+imipramine	CHEMICAL	2	1.0	imipramine
+impaired cognitive functions	DISEASE	2	1.0	impaired cognitive functions
+impairment in word recall	DISEASE	2	1.0	impairment in word recall
+incoordination	DISEASE	2	1.0	incoordination
+increased cardiac output	DISEASE	2	1.0	increased cardiac output
+infection by hepatitis b virus	DISEASE	2	1.0	infection by hepatitis B virus
+inferior colliculus lesions	DISEASE	2	1.0	inferior colliculus lesions
+infertility	DISEASE	2	1.0	infertility
+insomnia	DISEASE	2	1.0	insomnia
+intermittent claudication	DISEASE	2	1.0	intermittent claudication
+intracranial bleeding	DISEASE	2	1.0	intracranial bleeding
+intrahepatic cholestasis	DISEASE	2	1.0	intrahepatic cholestasis
+involuntary movements	DISEASE	2	1.0	involuntary movements
+iopromide	CHEMICAL	2	1.0	iopromide
+ipratropium bromide	CHEMICAL	2	1.0	ipratropium bromide
+iprindole	CHEMICAL	2	1.0	iprindole
+iridocyclitis	DISEASE	2	1.0	iridocyclitis
+ischaemic heart disease	DISEASE	2	1.0	ischaemic heart disease
+ischaemic strokes	DISEASE	2	1.0	ischaemic strokes
+isosorbide dinitrate	CHEMICAL	2	1.0	isosorbide dinitrate
+ist	DISEASE	2	1.0	IST
+l - alpha - gfc	CHEMICAL	2	1.0	L-alpha-GFC
+lactic acid	CHEMICAL	2	1.0	lactic acid
+learning impairment	DISEASE	2	1.0	learning impairment
+left ventricular apical ballooning syndrome	DISEASE	2	1.0	left ventricular apical ballooning syndrome
+left ventricular systolic and diastolic dysfunction	DISEASE	2	1.0	left ventricular systolic and diastolic dysfunction
+lethargy	DISEASE	2	1.0	lethargy
+leukaemia	DISEASE	2	1.0	leukaemia
+leukemic infiltration	DISEASE	2	1.0	leukemic infiltration
+leukemoid reaction	DISEASE	2	1.0	leukemoid reaction
+leukocytoclastic vasculitis	DISEASE	2	1.0	leukocytoclastic vasculitis
+levetiracetam	CHEMICAL	2	1.0	levetiracetam
+levomepromazine	CHEMICAL	2	1.0	levomepromazine
+lisinopril	CHEMICAL	2	1.0	lisinopril
+liver toxicity	DISEASE	2	1.0	liver toxicity
+long qt syndrome	DISEASE	2	1.0	long QT syndrome
+lorazepam	CHEMICAL	2	1.0	lorazepam
+loss of consciousness	DISEASE	2	1.0	loss of consciousness
+loss of creativity	DISEASE	2	1.0	loss of creativity
+loss of vision	DISEASE	2	1.0	loss of vision
+low - molecular - weight heparin	CHEMICAL	2	1.0	Low-molecular-weight heparin
+low back pain	DISEASE	2	1.0	low back pain
+low bone turnover	DISEASE	2	1.0	low bone turnover
+lpo	CHEMICAL	2	1.0	LPO
+lung cancer	DISEASE	2	1.0	lung cancer
+lung toxicity	DISEASE	2	1.0	lung toxicity
+lupus	DISEASE	2	1.0	lupus
+lymphomas	DISEASE	2	1.0	lymphomas
+magnesium sulfate	CHEMICAL	2	1.0	magnesium sulfate
+malaise	DISEASE	2	1.0	malaise
+malignant gliomas	DISEASE	2	1.0	malignant gliomas
+malignant hypertension	DISEASE	2	1.0	malignant hypertension
+malignant hyperthermia	DISEASE	2	1.0	malignant hyperthermia
+malignant mesenchymal tumors	DISEASE	2	1.0	malignant mesenchymal tumors
+map	CHEMICAL	2	1.0	MAP
+masseter spasm	DISEASE	2	1.0	masseter spasm
+mecamylamine	CHEMICAL	2	1.0	mecamylamine
+megaloblastosis	DISEASE	2	1.0	megaloblastosis
+melanoma	DISEASE	2	1.0	melanoma
+memory deficits	DISEASE	2	1.0	memory deficits
+meningioma	DISEASE	2	1.0	meningioma
+mental disorders	DISEASE	2	1.0	Mental Disorders
+mental slowing	DISEASE	2	1.0	mental slowing
+mental slowness	DISEASE	2	1.0	mental slowness
+meperidine	CHEMICAL	2	1.0	meperidine
+mesothelioma	DISEASE	2	1.0	mesothelioma
+metformin hydrochloride	CHEMICAL	2	1.0	metformin hydrochloride
+methoxamine	CHEMICAL	2	1.0	methoxamine
+methysergide	CHEMICAL	2	1.0	methysergide
+mitochondrial abnormalities	DISEASE	2	1.0	Mitochondrial abnormalities
+mitochondrial damage	DISEASE	2	1.0	mitochondrial damage
+mitochondrial dysfunction	DISEASE	2	1.0	mitochondrial dysfunction
+mitochondrial toxicity	DISEASE	2	1.0	mitochondrial toxicity
+mk - 212	CHEMICAL	2	1.0	MK-212
+mk801	CHEMICAL	2	1.0	MK801
+mood disorders	DISEASE	2	1.0	mood disorders
+motor disability	DISEASE	2	1.0	motor disability
+mpa	CHEMICAL	2	1.0	MPA
+multiple myeloma	DISEASE	2	1.0	multiple myeloma
+myelopathy	DISEASE	2	1.0	myelopathy
+myocardial infarctions	DISEASE	2	1.0	myocardial infarctions
+myoglobinuria	DISEASE	2	1.0	Myoglobinuria
+myonecrosis	DISEASE	2	1.0	myonecrosis
+myositis	DISEASE	2	1.0	Myositis
+myotonia congenita	DISEASE	2	1.0	myotonia congenita
+myotonic dystrophy	DISEASE	2	1.0	myotonic dystrophy
+n - ( 2 - propylpentanoyl ) urea	CHEMICAL	2	1.0	N-(2-propylpentanoyl)urea
+n - [ 4 - ( 5 - nitro - 2 - furyl ) - 2 - thiazolyl ] - formamide	CHEMICAL	2	1.0	N-[4-(5-nitro-2-furyl)-2-thiazolyl]-formamide
+n - butyl - deoxynojirimycin	CHEMICAL	2	1.0	N-butyl-deoxynojirimycin
+n - nitroso - n - methylurea	CHEMICAL	2	1.0	N-nitroso-N-methylurea
+n10 - propargyl - 5 , 8 - dideazafolic acid	CHEMICAL	2	1.0	N10-propargyl-5,8-dideazafolic acid
+nahco3	CHEMICAL	2	1.0	NaHCO3
+nausea , vomiting	DISEASE	2	1.0	nausea, vomiting
+nd - nmba	CHEMICAL	2	1.0	ND-NMBA
+ndma	CHEMICAL	2	1.0	NDMA
+nelarabine	CHEMICAL	2	1.0	nelarabine
+neoplasia	DISEASE	2	1.0	neoplasia
+neoplasms	DISEASE	2	1.0	neoplasms
+neurodegeneration	DISEASE	2	1.0	neurodegeneration
+neurological complications	DISEASE	2	1.0	neurological complications
+neurological deficits	DISEASE	2	1.0	neurological deficits
+neurological dysfunction	DISEASE	2	1.0	neurological dysfunction
+neurological dysfunctions	DISEASE	2	1.0	neurological dysfunctions
+neuropathic symptoms	DISEASE	2	1.0	neuropathic symptoms
+neutropenic	DISEASE	2	1.0	neutropenic
+nh3	CHEMICAL	2	1.0	NH3
+nicotinic acid amide	CHEMICAL	2	1.0	nicotinic acid amide
+nitrate	CHEMICAL	2	1.0	nitrate
+nitro - l - arginine methyl ester	CHEMICAL	2	1.0	Nitro-L-arginine methyl ester
+nitrofurantoins	CHEMICAL	2	1.0	Nitrofurantoins
+nitrous oxide	CHEMICAL	2	1.0	nitrous oxide
+non - hodgkin ' s lymphoma	DISEASE	2	1.0	non-Hodgkin's lymphoma
+nondepolarizing neuromuscular blocking agents	CHEMICAL	2	1.0	nondepolarizing neuromuscular blocking agents
+norpethidine	CHEMICAL	2	1.0	norpethidine
+nsaids	CHEMICAL	2	1.0	NSAIDs
+nsc 343499	CHEMICAL	2	1.0	NSC 343499
+nsvt	DISEASE	2	1.0	NSVT
+nucleotide	CHEMICAL	2	1.0	nucleotide
+nutritional deficiency	DISEASE	2	1.0	nutritional deficiency
+obsessive - compulsive disorder	DISEASE	2	1.0	obsessive-compulsive disorder
+obsessive compulsive disorder	DISEASE	2	1.0	obsessive compulsive disorder
+obstructive sleep apnea syndrome	DISEASE	2	1.0	obstructive sleep apnea syndrome
+ocular myasthenia	DISEASE	2	1.0	ocular myasthenia
+ocular pain	DISEASE	2	1.0	ocular pain
+ocular toxicity	DISEASE	2	1.0	ocular toxicity
+oligodeoxynucleotide	CHEMICAL	2	1.0	oligodeoxynucleotide
+oliguria	DISEASE	2	1.0	oliguria
+optic and peripheral neuropathy	DISEASE	2	1.0	optic and peripheral neuropathy
+optic atrophy	DISEASE	2	1.0	optic atrophy
+optic neuropathies	DISEASE	2	1.0	optic neuropathies
+oral contraception	CHEMICAL	2	1.0	oral contraception
+organic mental disorder	DISEASE	2	1.0	organic mental disorder
+organic personality syndrome	DISEASE	2	1.0	organic personality syndrome
+organophosphate	CHEMICAL	2	1.0	Organophosphate
+organophosphorus	CHEMICAL	2	1.0	organophosphorus
+ovarian failure	DISEASE	2	1.0	ovarian failure
+overdosage	DISEASE	2	1.0	overdosage
+ozone	CHEMICAL	2	1.0	ozone
+painful	DISEASE	2	1.0	painful
+palpebral twitching	DISEASE	2	1.0	Palpebral twitching
+pamidronate	CHEMICAL	2	1.0	pamidronate
+pancreatitis	DISEASE	2	1.0	pancreatitis
+papillomas	DISEASE	2	1.0	papillomas
+parkinson disease	DISEASE	2	1.0	Parkinson disease
+parkinsonian catalepsy	DISEASE	2	1.0	parkinsonian catalepsy
+peg 400	CHEMICAL	2	1.0	PEG 400
+pegylated ifn alpha - 2b	CHEMICAL	2	1.0	pegylated IFN alpha-2b
+pegylated interferon	CHEMICAL	2	1.0	pegylated interferon
+pentose phosphate	CHEMICAL	2	1.0	pentose phosphate
+perhexiline maleate	CHEMICAL	2	1.0	Perhexiline maleate
+phencyclidine	CHEMICAL	2	1.0	phencyclidine
+phlebitis	DISEASE	2	1.0	phlebitis
+phlorizin	CHEMICAL	2	1.0	Phlorizin
+photophobia	DISEASE	2	1.0	photophobia
+phz	CHEMICAL	2	1.0	PHZ
+pindolol	CHEMICAL	2	1.0	pindolol
+platinum	CHEMICAL	2	1.0	platinum
+pneumocystis carinii pneumonia	DISEASE	2	1.0	Pneumocystis carinii pneumonia
+pneumocystis pneumonia	DISEASE	2	1.0	Pneumocystis pneumonia
+po2	CHEMICAL	2	1.0	PO2
+poly - l - lactid acid	CHEMICAL	2	1.0	poly-L-lactid acid
+polyethylene glycol 400	CHEMICAL	2	1.0	polyethylene glycol 400
+pregnanolone	CHEMICAL	2	1.0	pregnanolone
+pregnenolone sulphate	CHEMICAL	2	1.0	pregnenolone sulphate
+primary biliary cirrhosis	DISEASE	2	1.0	primary biliary cirrhosis
+prl	CHEMICAL	2	1.0	PRL
+progressive supranuclear palsy	DISEASE	2	1.0	progressive supranuclear palsy
+prolongation of the qt interval	DISEASE	2	1.0	Prolongation of the QT interval
+propylthio - uracil	CHEMICAL	2	1.0	propylthio- uracil
+prostaglandin f2 alpha	CHEMICAL	2	1.0	prostaglandin F2 alpha
+prostate adenocarcinomas	DISEASE	2	1.0	prostate adenocarcinomas
+psychoses	DISEASE	2	1.0	psychoses
+psychotic disorders	DISEASE	2	1.0	psychotic disorders
+ptx	CHEMICAL	2	1.0	PTX
+pulmonary tuberculosis	DISEASE	2	1.0	pulmonary tuberculosis
+pupillary oscillation	DISEASE	2	1.0	pupillary oscillation
+purine	CHEMICAL	2	1.0	purine
+purpuric lesions	DISEASE	2	1.0	purpuric lesions
+pyeloureteritis cystica	DISEASE	2	1.0	pyeloureteritis cystica
+pyrrolidine dithiocarbamate	CHEMICAL	2	1.0	Pyrrolidine dithiocarbamate
+quinidine phenylethylbarbiturate	CHEMICAL	2	1.0	Quinidine phenylethylbarbiturate
+quipazine	CHEMICAL	2	1.0	quipazine
+radiocalcium	CHEMICAL	2	1.0	radiocalcium
+red eyes	DISEASE	2	1.0	red eyes
+rem sleep deprivation	DISEASE	2	1.0	REM sleep deprivation
+renal artery stenosis	DISEASE	2	1.0	renal artery stenosis
+renal fanconi syndrome	DISEASE	2	1.0	Renal Fanconi syndrome
+renal involvement	DISEASE	2	1.0	renal involvement
+renografin	CHEMICAL	2	1.0	Renografin
+respiratory insufficiency	DISEASE	2	1.0	Respiratory insufficiency
+restlessness	DISEASE	2	1.0	restlessness
+retinopathy	DISEASE	2	1.0	retinopathy
+retinyl acetate	CHEMICAL	2	1.0	retinyl acetate
+rheumatologic diseases	DISEASE	2	1.0	rheumatologic diseases
+rifampicin	CHEMICAL	2	1.0	rifampicin
+ro 13 - 5057	CHEMICAL	2	1.0	Ro 13-5057
+ro 40 - 5967	CHEMICAL	2	1.0	Ro 40-5967
+rocuronium	CHEMICAL	2	1.0	rocuronium
+rp 67 , 580	CHEMICAL	2	1.0	RP 67,580
+rpgn	DISEASE	2	1.0	RPGN
+s - ketamine	CHEMICAL	2	1.0	S-ketamine
+s - limonene	CHEMICAL	2	1.0	s-limonene
+salicylates	CHEMICAL	2	1.0	salicylates
+salivation	DISEASE	2	1.0	salivation
+scabies	DISEASE	2	1.0	scabies
+selective serotonin reuptake inhibitor	CHEMICAL	2	1.0	selective serotonin reuptake inhibitor
+sensori - motor neuropathy	DISEASE	2	1.0	Sensori-motor neuropathy
+serotonin syndrome	DISEASE	2	1.0	Serotonin syndrome
+shock	DISEASE	2	1.0	shock
+siadh	DISEASE	2	1.0	SIADH
+simvastatinezetimibe	CHEMICAL	2	1.0	Simvastatinezetimibe
+sinusoidal obstruction syndrome	DISEASE	2	1.0	sinusoidal obstruction syndrome
+skf - 82958	CHEMICAL	2	1.0	SKF-82958
+skin lesion	DISEASE	2	1.0	skin lesion
+sodium 2 - mercaptoethane sulphonate	CHEMICAL	2	1.0	sodium 2-mercaptoethane sulphonate
+sos	DISEASE	2	1.0	SOS
+sphincter of oddi dyskinesia	DISEASE	2	1.0	sphincter of Oddi dyskinesia
+squamous cell esophageal carcinoma	DISEASE	2	1.0	squamous cell esophageal carcinoma
+sr 48 , 968	CHEMICAL	2	1.0	SR 48,968
+srs	DISEASE	2	1.0	SRS
+st . anthony ' s fire	DISEASE	2	1.0	St. Anthony's fire
+statin	CHEMICAL	2	1.0	statin
+str	CHEMICAL	2	1.0	STR
+streptozocin	CHEMICAL	2	1.0	streptozocin
+subarachnoid haemorrhage	DISEASE	2	1.0	subarachnoid haemorrhage
+substance abuse	DISEASE	2	1.0	substance abuse
+sulfonamides	CHEMICAL	2	1.0	Sulfonamides
+sumatriptan	CHEMICAL	2	1.0	sumatriptan
+supraventricular tachycardia	DISEASE	2	1.0	supraventricular tachycardia
+syndrome of inappropriate secretion of antidiuretic hormone	DISEASE	2	1.0	syndrome of inappropriate secretion of antidiuretic hormone
+synovitis	DISEASE	2	1.0	synovitis
+systemic sclerosis	DISEASE	2	1.0	systemic sclerosis
+systolic orthostatic hypotension	DISEASE	2	1.0	systolic orthostatic hypotension
+takotsubo cardiomyopathy	DISEASE	2	1.0	Takotsubo cardiomyopathy
+tardive dystonia	DISEASE	2	1.0	tardive dystonia
+taurocholic acid	CHEMICAL	2	1.0	taurocholic acid
+tbars	CHEMICAL	2	1.0	TBARs
+telmisartan	CHEMICAL	2	1.0	telmisartan
+temazepam	CHEMICAL	2	1.0	temazepam
+tension - type headache	DISEASE	2	1.0	tension-type headache
+tetrandrine	CHEMICAL	2	1.0	tetrandrine
+thioperamide	CHEMICAL	2	1.0	thioperamide
+thoracic aortic aneurysm	DISEASE	2	1.0	thoracic aortic aneurysm
+thrombus	DISEASE	2	1.0	thrombus
+thyroid illness	DISEASE	2	1.0	thyroid illness
+thyrotoxicosis	DISEASE	2	1.0	thyrotoxicosis
+tiazofurin	CHEMICAL	2	1.0	tiazofurin
+tincture of crataegus	CHEMICAL	2	1.0	tincture of Crataegus
+tiopronin	CHEMICAL	2	1.0	Tiopronin
+tle	DISEASE	2	1.0	TLE
+tonic - clonic seizures	DISEASE	2	1.0	tonic-clonic seizures
+tpp	CHEMICAL	2	1.0	TPP
+transient neurologic symptoms	DISEASE	2	1.0	Transient neurologic symptoms
+tranylcypromine	CHEMICAL	2	1.0	tranylcypromine
+trauma	DISEASE	2	1.0	trauma
+trental	CHEMICAL	2	1.0	Trental
+triamcinolone	CHEMICAL	2	1.0	triamcinolone
+tricuspid regurgitation	DISEASE	2	1.0	tricuspid regurgitation
+trihexyphenidyl hydrochloride	CHEMICAL	2	1.0	trihexyphenidyl hydrochloride
+trimethaphan	CHEMICAL	2	1.0	trimethaphan
+trimipramine	CHEMICAL	2	1.0	trimipramine
+tris salt	CHEMICAL	2	1.0	tris salt
+trp	CHEMICAL	2	1.0	TRP
+tryptophan	CHEMICAL	2	1.0	tryptophan
+tumour	DISEASE	2	1.0	tumour
+tumours	DISEASE	2	1.0	tumours
+turner syndrome	DISEASE	2	1.0	Turner Syndrome
+udca	CHEMICAL	2	1.0	UDCA
+ulcers	DISEASE	2	1.0	ulcers
+urate	CHEMICAL	2	1.0	urate
+uremia	DISEASE	2	1.0	uremia
+urinary incontinence	DISEASE	2	1.0	urinary incontinence
+urotensin - ii	CHEMICAL	2	1.0	urotensin-II
+urothelial cancer	DISEASE	2	1.0	urothelial cancer
+urothelial toxicity	DISEASE	2	1.0	urothelial toxicity
+vanishing bile duct	DISEASE	2	1.0	vanishing bile duct
+vein thrombosis	DISEASE	2	1.0	vein thrombosis
+veno - occlusive disease of the liver	DISEASE	2	1.0	veno-occlusive disease of the liver
+ventricular ectopic beats	DISEASE	2	1.0	ventricular ectopic beats
+ventricular septal defect	DISEASE	2	1.0	ventricular septal defect
+ventricular tachyarrhythmias	DISEASE	2	1.0	Ventricular tachyarrhythmias
+visual disturbance	DISEASE	2	1.0	visual disturbance
+visual field loss	DISEASE	2	1.0	visual field loss
+vitamin d2	CHEMICAL	2	1.0	vitamin D2
+vitamin k	CHEMICAL	2	1.0	vitamin K
+vocal fold palsy	DISEASE	2	1.0	vocal fold palsy
+vsds	DISEASE	2	1.0	VSDs
+wernicke - korsakoff syndrome	DISEASE	2	1.0	Wernicke-Korsakoff syndrome
+wilson ' s disease	DISEASE	2	1.0	Wilson's disease
+withdrawal - emergent rs	DISEASE	2	1.0	withdrawal-emergent RS
+wolff - parkinson - white syndrome	DISEASE	2	1.0	Wolff-Parkinson-White syndrome
+wr - 2721	CHEMICAL	2	1.0	WR-2721
+xanthine	CHEMICAL	2	1.0	xanthine
+zollinger - ellison syndrome	DISEASE	2	1.0	Zollinger-Ellison syndrome
+( 2r , 4r ) - 4 - aminopyrrolidine - 2 , 4 - dicarboxylate	CHEMICAL	1	1.0	(2R,4R)-4-aminopyrrolidine-2,4-dicarboxylate
+( insulin - dependent ) diabetes mellitus	DISEASE	1	1.0	(insulin-dependent) diabetes mellitus
+( r ) - alpha - methylhistamine	CHEMICAL	1	1.0	(R)-alpha-methylhistamine
+( rs ) - 1 - aminoindan - 1 , 5 - dicarboxylic acid	CHEMICAL	1	1.0	(RS)-1-aminoindan-1,5-dicarboxylic acid
+0 , 0 ' - diisopropyl phosphorofluoridate	CHEMICAL	1	1.0	0,0'-diisopropyl phosphorofluoridate
+1 , 1 - dichloro - 2 , 2 , 2 - trifluoroethane	CHEMICAL	1	1.0	1,1-dichloro-2,2,2-trifluoroethane
+1 , 2 - dimethylhydrazine	CHEMICAL	1	1.0	1,2-dimethylhydrazine
+1 , 25 - dihydroxyvitamin d	CHEMICAL	1	1.0	1,25-dihydroxyvitamin D
+1 , 3 - bis - ( 2 - chloroethyl ) - 1 - nitrosourea	CHEMICAL	1	1.0	1,3-bis-(2-chloroethyl)-1-nitrosourea
+1 - ( 2 - chloroethyl ) - 3 - cyclohexyl - 1 - nitrosourea	CHEMICAL	1	1.0	1-(2-chloroethyl)-3-cyclohexyl-1-nitrosourea
+1 - ( 2 - methoxyphenyl ) - 4 - [ 4 - ( 2 - phthalimido ) butyl ] piperazine	CHEMICAL	1	1.0	1-(2-methoxyphenyl)-4-[4-(2-phthalimido)butyl]piperazine
+1 - ( 2 - phenethyl ) - 4 - ( 2 - pyridyl ) - piperazine	CHEMICAL	1	1.0	1-(2-phenethyl)-4-(2-pyridyl)-piperazine
+1 - [ 2 - ( 3 , 4 - dichlorophenyl ) ethyl ] - 4 - methylpiperazine	CHEMICAL	1	1.0	1-[2-(3,4-dichlorophenyl)ethyl]-4-methylpiperazine
+1 - anisoyl - 2 - pyrrolidinone	CHEMICAL	1	1.0	1-anisoyl-2-pyrrolidinone
+1 - bromo - 1 - chloro - 2 , 2 , 2 - trifluoroethane	CHEMICAL	1	1.0	1-bromo-1-chloro-2,2,2-trifluoroethane
+1 - chloro - 1 , 2 , 2 , 2 - tetrafluoroethane	CHEMICAL	1	1.0	1-chloro-1,2,2,2-tetrafluoroethane
+1 - methyl - 4 - phenyl - 1 , 2 , 3 , 6 - tetrahydropyridine	CHEMICAL	1	1.0	1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine
+14c - 41 099	CHEMICAL	1	1.0	14C-41 099
+15 - f ( 2t ) - isoprostane	CHEMICAL	1	1.0	15-F(2t)-isoprostane
+2 , 3 , 5 - triphenyltetrazolium	CHEMICAL	1	1.0	2,3,5-triphenyltetrazolium
+2 , 4 - diene - vpa	CHEMICAL	1	1.0	2,4-diene-VPA
+2 - acetylaminofluorene	CHEMICAL	1	1.0	2-acetylaminofluorene
+2 - bromoethylamine	CHEMICAL	1	1.0	2-bromoethylamine
+2 - methoxy - 4 - amino - 5 - chlorobenzoic acid 2 - ( diethylamino ) ethyl ester	CHEMICAL	1	1.0	2-methoxy-4-amino-5-chlorobenzoic acid 2-(diethylamino)ethyl ester
+2 - methyl - 6 - ( phenylethynyl ) pyridine	CHEMICAL	1	1.0	2-methyl-6-(phenylethynyl)pyridine
+3 ' - azido - 2 ' , 3 ' - deoxythymidine	CHEMICAL	1	1.0	3'-azido-2',3'-deoxythymidine
+3 ' - azido - 3 ' dideoxythymidine	CHEMICAL	1	1.0	3'-azido-3'dideoxythymidine
+3 - aminopropyl - diethoxy - methyl - phosphinic acid	CHEMICAL	1	1.0	3-aminopropyl-diethoxy-methyl-phosphinic acid
+3 - benzenesulfonyl - 7 - ( 4 - methyl - piperazin - 1 - yl ) 1h - indole	CHEMICAL	1	1.0	3-benzenesulfonyl-7-(4-methyl-piperazin-1-yl)1H-indole
+3 - hydroxy - n - methylmorphinan	CHEMICAL	1	1.0	3-hydroxy-N-methylmorphinan
+3 - hydroxybutyrate	CHEMICAL	1	1.0	3-hydroxybutyrate
+3 - mercaptopropionic acid	CHEMICAL	1	1.0	3-mercaptopropionic acid
+3 - methyladenine	CHEMICAL	1	1.0	3-methyladenine
+3 - methylcholanthrene	CHEMICAL	1	1.0	3-methylcholanthrene
+3 alpha - hydroxy pregnane - 20 - ones	CHEMICAL	1	1.0	3 alpha-hydroxy pregnane-20-ones
+3 alpha - hydroxy pregnane - 21 - diol - 20 - ones	CHEMICAL	1	1.0	3 alpha-hydroxy pregnane-21-diol-20-ones
+3 alpha - tropyl 2 - ( p - bromophenyl ) propionate	CHEMICAL	1	1.0	3 alpha-tropyl 2-(p-bromophenyl)propionate
+3alpha - hydroxy - 3beta - methyl - 5alpha - pregnan - 20 - one	CHEMICAL	1	1.0	3alpha-hydroxy-3beta-methyl-5alpha-pregnan-20-one
+3alpha - hydroxy - 5alpha - pregnan - 20 - one	CHEMICAL	1	1.0	3alpha-hydroxy-5alpha-pregnan-20-one
+3alpha - hydroxy - 5beta - pregnan - 20 - one	CHEMICAL	1	1.0	3alpha-hydroxy-5beta-pregnan-20-one
+3alpha - tropanyl - 2 - ( 4 - chorophenoxy ) butyrate	CHEMICAL	1	1.0	3alpha-tropanyl-2-(4-chorophenoxy)butyrate
+3alpha - tropyl 2 - ( p - bromophenyl ) propionate	CHEMICAL	1	1.0	3alpha-tropyl 2-(p-bromophenyl)propionate
+3r - 1 - [ 2 - ( 3 , 4 - dichlorophenyl ) ethyl ] - 1 , 4 - diazabicyclo [ 4 . 3 . 0 ] nonane	CHEMICAL	1	1.0	3R-1-[2-(3,4-dichlorophenyl)ethyl]-1,4-diazabicyclo[4.3.0]nonane
+3s - 1 - [ 2 - ( 3 , 4 - dichlorophenyl ) ethyl ] - 1 , 4 - diazabicyclo [ 4 . 3 . 0 ] nonane	CHEMICAL	1	1.0	3S-1-[2-(3,4-dichlorophenyl)ethyl]-1,4-diazabicyclo[4.3.0]nonane
+3sr , 4ars , 6sr , 8ars - 6 - [ phosphonomethyl ] decahydr oisoquinoline - 3 - carboxylic acid	CHEMICAL	1	1.0	3SR,4aRS,6SR,8aRS-6-[phosphonomethyl]decahydr oisoquinoline-3- carboxylic acid
+4 ' , 7 - dihydroxy - isoflavone	CHEMICAL	1	1.0	4',7-dihydroxy-isoflavone
+4 - diphenylacetoxy - n - methylpiperidine	CHEMICAL	1	1.0	4-diphenylacetoxy-N-methylpiperidine
+4 - diphenylacetoxy - n - methylpiperidine - methiodide	CHEMICAL	1	1.0	4-diphenylacetoxy-N-methylpiperidine-methiodide
+4 - ene - vpa	CHEMICAL	1	1.0	4-ene-VPA
+5 , 5 - dimethyl - 3 - ( 3 - fluorophenyl ) - 4 - ( 4 - methylsulphonyl ) phenyl - 2 ( 5h ) - furanon	CHEMICAL	1	1.0	5,5-dimethyl-3-(3-fluorophenyl)-4-(4-methylsulphonyl) phenyl-2(5H)-furanon
+5 , 7 - dichlorokynurenic acid	CHEMICAL	1	1.0	5,7-dichlorokynurenic acid
+5 , 7 - dihydroxytryptamine	CHEMICAL	1	1.0	5,7-dihydroxytryptamine
+5 - [ 2 - ( 4 - ( 3 - fluorobenzylidene ) piperidin - 1 - yl ) ethyl ] - 4 - ( 4 - fluorophenyl ) thiazole - 2 - carboxamide	CHEMICAL	1	1.0	5 - [2- ( 4- ( 3 - fluorobenzylidene) piperidin-1-yl) ethyl] - 4 -(4-fluorophenyl) thiazole-2-carboxamide
+5 - hydroxyindoleacetic acid	CHEMICAL	1	1.0	5-hydroxyindoleacetic acid
+5 - hydroxytriptamine	CHEMICAL	1	1.0	5-hydroxytriptamine
+5 - hydroxytryptamin1a	CHEMICAL	1	1.0	5-hydroxytryptamin1A
+5 - hydroxytryptamine4	CHEMICAL	1	1.0	5-hydroxytryptamine4
+5 - hydroxytryptaminergic agonists	CHEMICAL	1	1.0	5-hydroxytryptaminergic agonists
+5 - mdot	CHEMICAL	1	1.0	5-MDOT
+5 flourouracil	CHEMICAL	1	1.0	5 flourouracil
+6 - chloro - 7 , 8 - dihydroxy - 3 - allyl - 1 - phenyl - 2 , 3 , 4 , 5 - tetrahydro - 1h - 3 - benzaze pine hydrobromide	CHEMICAL	1	1.0	6-chloro-7,8-dihydroxy-3-allyl-1-phenyl-2,3,4,5-tetrahydro-1H-3-benzaze pine hydrobromide
+8 - [ ( 4 - amino - l - methylbutyl ) amino ] - 5 - ( l - hexyloxy ) - 6 - methoxy - 4 - methylquinoline	CHEMICAL	1	1.0	8-[(4-amino-l-methylbutyl)amino]- 5-(l-hexyloxy)-6-methoxy-4-methylquinoline
+8 - bromo cyclic adenosine monophosphate	CHEMICAL	1	1.0	8-bromo cyclic adenosine monophosphate
+8 - oh - dpat	CHEMICAL	1	1.0	8-OH-DPAT
+9 - [ [ 2 - methoxy - 4 - [ ( methylsulphonyl ) amino ] phenyl ] amino ] - n , 5 - dimethyl - 4 - acridinecarboxamide	CHEMICAL	1	1.0	9-[[2-methoxy-4-[(methylsulphonyl)amino]phenyl]amino] -N,5-dimethyl- 4-acridinecarboxamide
+[ - ] - [ 5ar , 11bs ] - 4 , 5 , 5a , 6 , 7 , 11b - hexahydro - 2 - propyl - 3 - thia - 5 - + + + azacyclopent - 1 - ena [ c ] phenathrene - 9 - 10 - diol	CHEMICAL	1	1.0	[-]-[5aR,11bS]-4,5,5a,6,7,11b-hexahydro-2-propyl-3-thia-5-+ ++azacyclopent-1- ena[c]phenathrene-9-10-diol
+[ 1r , 3s ] 3 - [ 1 ' - admantyl ] - 1 - aminomethyl - 3 , 4 - dihydro - 5 , 6 - dihydroxy - 1h - 2 - benzo pyran hydrochloride	CHEMICAL	1	1.0	[1R, 3S] 3-[1'-admantyl]-1-aminomethyl-3,4-dihydro-5,6-dihydroxy-1H-2-benzo pyran hydrochloride
+[ 3h ] - 5 - azadeoxycytidine	CHEMICAL	1	1.0	[3H]-5-azadeoxycytidine
+[ 3h ] - dihydroergocryptine	CHEMICAL	1	1.0	[3H]-dihydroergocryptine
+[ 3h ] - naloxone	CHEMICAL	1	1.0	[3H]-naloxone
+[ 4ar - trans ] - 4 , 4a , 5 , 6 , 7 , 8 , 8a , 9 - o - dihydro - 5n - propyl - 2h - pyrazo lo - 3 - 4 - quinoline hydrochloride	CHEMICAL	1	1.0	[4aR-trans]-4,4a,5,6,7,8,8a,9-o-dihydro-5n-propyl-2H-pyrazo lo-3-4-quinoline hydrochloride
+[ d - pen2 . 5 ] - enkephalin	CHEMICAL	1	1.0	[D-Pen2.5]-enkephalin
+[ d - ser2 ] - [ leu ] enkephalin - thr	CHEMICAL	1	1.0	[D-Ser2]-[Leu]enkephalin-Thr
+a decrease in map , hr , sv , and co	DISEASE	1	1.0	a decrease in MAP, HR, SV, and CO
+a falling platelet count	DISEASE	1	1.0	a falling platelet count
+a loss of visual acuity	DISEASE	1	1.0	a loss of visual acuity
+a reduced locomotor activity	DISEASE	1	1.0	a reduced locomotor activity
+aaph	CHEMICAL	1	1.0	AAPH
+abnormal audiograms with deficits mostly in the high frequency range of 4 , 000 to 8 , 000 hz	DISEASE	1	1.0	abnormal audiograms with deficits mostly in the high frequency range of 4,000 to 8,000 Hz
+abnormal involuntary movement	DISEASE	1	1.0	abnormal involuntary movement
+abnormal involuntary movements	DISEASE	1	1.0	Abnormal involuntary movements
+abnormalities of liver function	DISEASE	1	1.0	abnormalities of liver function
+abortion	DISEASE	1	1.0	abortion
+absent kidneys and ureters	DISEASE	1	1.0	absent kidneys and ureters
+acc - 9089	CHEMICAL	1	1.0	ACC-9089
+ace inhibitors	CHEMICAL	1	1.0	ACE inhibitors
+acei	CHEMICAL	1	1.0	ACEi
+aceto - acetate	CHEMICAL	1	1.0	aceto-acetate
+acetylsalicylate	CHEMICAL	1	1.0	acetylsalicylate
+acquired immunodeficiency syndrome	DISEASE	1	1.0	acquired immunodeficiency syndrome
+acriflavine	CHEMICAL	1	1.0	acriflavine
+acrodermatitis enteropathica	DISEASE	1	1.0	acrodermatitis enteropathica
+actomycin - d	CHEMICAL	1	1.0	Actomycin-D
+acute alcohol intoxication	DISEASE	1	1.0	acute alcohol intoxication
+acute and chronic pain	DISEASE	1	1.0	acute and chronic pain
+acute cardiac syndrome	DISEASE	1	1.0	acute cardiac syndrome
+acute cardiovascular failure	DISEASE	1	1.0	acute cardiovascular failure
+acute cholecystitis	DISEASE	1	1.0	acute cholecystitis
+acute coronary insufficiency	DISEASE	1	1.0	acute coronary insufficiency
+acute declines in renal function	DISEASE	1	1.0	acute declines in renal function
+acute experimental models of renal damage	DISEASE	1	1.0	Acute experimental models of renal damage
+acute hepatic necrosis	DISEASE	1	1.0	acute hepatic necrosis
+acute hepatitis	DISEASE	1	1.0	acute hepatitis
+acute hepatitis - like illness	DISEASE	1	1.0	acute hepatitis-like illness
+acute hepatitis - like syndrome	DISEASE	1	1.0	acute hepatitis-like syndrome
+acute liver injury	DISEASE	1	1.0	acute liver injury
+acute liver insult	DISEASE	1	1.0	acute liver insult
+acute lymphoblastic leucemia	DISEASE	1	1.0	acute lymphoblastic leucemia
+acute lymphocytic leukemia	DISEASE	1	1.0	acute lymphocytic leukemia
+acute myeloblastic leukemia	DISEASE	1	1.0	acute myeloblastic leukemia
+acute nonlymphocytic leukemia	DISEASE	1	1.0	acute nonlymphocytic leukemia
+acute psychosis	DISEASE	1	1.0	Acute psychosis
+acute renal failure and hepatic failure	DISEASE	1	1.0	acute renal failure and hepatic failure
+acute renal injury	DISEASE	1	1.0	acute renal injury
+acute renal insufficiency	DISEASE	1	1.0	acute renal insufficiency
+acute t - lymphocytic leukemia	DISEASE	1	1.0	acute T-lymphocytic leukemia
+adalat	CHEMICAL	1	1.0	Adalat
+adefovir	CHEMICAL	1	1.0	adefovir
+adenocarcinoma	DISEASE	1	1.0	adenocarcinoma
+adenocarcinoma of the liver	DISEASE	1	1.0	adenocarcinoma of the liver
+adenohypophyseal tumors	DISEASE	1	1.0	adenohypophyseal tumors
+adenomas	DISEASE	1	1.0	adenomas
+adenomatous polyps	DISEASE	1	1.0	adenomatous polyps
+adenosine a ( 2a ) / a ( 1 ) receptor antagonist	CHEMICAL	1	1.0	adenosine A(2A)/A(1) receptor antagonist
+adenosine a2a / a1 receptor antagonist	CHEMICAL	1	1.0	adenosine A2A/A1 receptor antagonist
+adenosine diphosphate	CHEMICAL	1	1.0	adenosine diphosphate
+adrenaline arrhythmia	DISEASE	1	1.0	Adrenaline arrhythmia
+adriamycinol	CHEMICAL	1	1.0	Adriamycinol
+adriamycinone	CHEMICAL	1	1.0	adriamycinone
+adult - onset diabetes	DISEASE	1	1.0	adult-onset diabetes
+advanced disease	DISEASE	1	1.0	advanced disease
+adverse effect on the proximal eighth nerve	DISEASE	1	1.0	adverse effect on the proximal eighth nerve
+affection of the musculoskeletal system	DISEASE	1	1.0	affection of the musculoskeletal system
+affective disorders	DISEASE	1	1.0	affective disorders
+airway obstruction	DISEASE	1	1.0	airway obstruction
+akinesis	DISEASE	1	1.0	akinesis
+alcohol abuse	DISEASE	1	1.0	alcohol abuse
+alcoholic extract of the berries of hawthorn	CHEMICAL	1	1.0	alcoholic extract of the berries of hawthorn
+alcoholic hepatitis	DISEASE	1	1.0	alcoholic hepatitis
+aldehyde	CHEMICAL	1	1.0	aldehyde
+alendronate sodium	CHEMICAL	1	1.0	alendronate sodium
+alpha , beta - meatp	CHEMICAL	1	1.0	alpha,beta-meATP
+alpha , beta - methylene adenosine - 5 ' - triphosphate	CHEMICAL	1	1.0	alpha,beta-methylene adenosine-5'-triphosphate
+alpha - methyl - para - tyrosine	CHEMICAL	1	1.0	alpha-methyl-para-tyrosine
+alpha - methyltyrosine	CHEMICAL	1	1.0	alpha-methyltyrosine
+alpha - tocopherol acetate	CHEMICAL	1	1.0	alpha-tocopherol acetate
+alpha2 - adrenergic receptor agonist	CHEMICAL	1	1.0	alpha2-adrenergic receptor agonist
+altered taste perception	DISEASE	1	1.0	altered taste perception
+aluminium	CHEMICAL	1	1.0	aluminium
+aluminum	CHEMICAL	1	1.0	aluminum
+alzheimer	DISEASE	1	1.0	Alzheimer
+amantadine hydrochloride	CHEMICAL	1	1.0	amantadine hydrochloride
+amenorrhea	DISEASE	1	1.0	amenorrhea
+amino acids	CHEMICAL	1	1.0	amino acids
+aminoguanidine	CHEMICAL	1	1.0	aminoguanidine
+aml	DISEASE	1	1.0	AML
+ammonium acetate	CHEMICAL	1	1.0	ammonium acetate
+ammonium salt	CHEMICAL	1	1.0	ammonium salt
+amnestic syndrome	DISEASE	1	1.0	Amnestic syndrome
+amoxicillin - clavulanic acid	CHEMICAL	1	1.0	amoxicillin-clavulanic acid
+amphetamine abuse	DISEASE	1	1.0	amphetamine abuse
+amphotercin b	CHEMICAL	1	1.0	amphotercin B
+amphothericin b	CHEMICAL	1	1.0	amphothericin B
+amsacrine	CHEMICAL	1	1.0	amsacrine
+anastrozole	CHEMICAL	1	1.0	anastrozole
+anemic	DISEASE	1	1.0	anemic
+aneurysmal rupture	DISEASE	1	1.0	aneurysmal rupture
+angiopathy	DISEASE	1	1.0	angiopathy
+angiosarcoma	DISEASE	1	1.0	Angiosarcoma
+angiotensin - converting enzyme ( ace ) inhibitor	CHEMICAL	1	1.0	angiotensin-converting enzyme (ACE) inhibitor
+angiotensin - converting enzyme inhibitors	CHEMICAL	1	1.0	angiotensin-converting enzyme inhibitors
+angiotensin - releasing blocker	CHEMICAL	1	1.0	angiotensin-releasing blocker
+angiotensin converting enzyme ( ace ) inhibitors	CHEMICAL	1	1.0	angiotensin converting enzyme (ACE) inhibitors
+angiotension ii	CHEMICAL	1	1.0	Angiotension II
+anophthalmia	DISEASE	1	1.0	anophthalmia
+antiphospholipid syndrome	DISEASE	1	1.0	antiphospholipid syndrome
+antiplatelet agents	CHEMICAL	1	1.0	antiplatelet agents
+antipurine	CHEMICAL	1	1.0	antipurine
+anxiety neurosis	DISEASE	1	1.0	anxiety neurosis
+anxious behaviour	DISEASE	1	1.0	anxious behaviour
+aortic insufficiency	DISEASE	1	1.0	aortic insufficiency
+aortic or mitral regurgitation	DISEASE	1	1.0	aortic or mitral regurgitation
+aphtous ulcers	DISEASE	1	1.0	aphtous ulcers
+apical ballooning	DISEASE	1	1.0	apical ballooning
+aplastic anaemia	DISEASE	1	1.0	aplastic anaemia
+apomophine	CHEMICAL	1	1.0	apomophine
+aponidine hydrochloride	CHEMICAL	1	1.0	aponidine hydrochloride
+appetite - suppressants	CHEMICAL	1	1.0	appetite-suppressants
+appetite suppressant	CHEMICAL	1	1.0	appetite suppressant
+aripiprazole	CHEMICAL	1	1.0	aripiprazole
+arterial hypotension	DISEASE	1	1.0	arterial hypotension
+arterial injury	DISEASE	1	1.0	arterial injury
+arterial occlusion	DISEASE	1	1.0	arterial occlusion
+arterial or venous thromboemboli	DISEASE	1	1.0	arterial or venous thromboemboli
+arteriopathic	DISEASE	1	1.0	arteriopathic
+artery aneurysms	DISEASE	1	1.0	artery aneurysms
+arthralgias	DISEASE	1	1.0	arthralgias
+asphyxia	DISEASE	1	1.0	asphyxia
+asthenia	DISEASE	1	1.0	asthenia
+asthma	DISEASE	1	1.0	asthma
+ataxic movements	DISEASE	1	1.0	ataxic movements
+atherosclerotic lesion	DISEASE	1	1.0	atherosclerotic lesion
+atherosclerotic obstruction	DISEASE	1	1.0	atherosclerotic obstruction
+atracurium besylate	CHEMICAL	1	1.0	Atracurium besylate
+atrial septal defects	DISEASE	1	1.0	atrial septal defects
+atrio - ventricular dissociation	DISEASE	1	1.0	atrio-ventricular dissociation
+atrioventricular ( av ) block	DISEASE	1	1.0	atrioventricular (AV) block
+atrioventricular conduction delay	DISEASE	1	1.0	atrioventricular conduction delay
+atypical sensations	DISEASE	1	1.0	Atypical sensations
+auditory abnormality	DISEASE	1	1.0	auditory abnormality
+auditory loss	DISEASE	1	1.0	auditory loss
+auditory neurotoxicity	DISEASE	1	1.0	auditory neurotoxicity
+auditory toxicity	DISEASE	1	1.0	Auditory toxicity
+autism spectrum disorders	DISEASE	1	1.0	autism spectrum disorders
+autoimmune thyroiditis	DISEASE	1	1.0	autoimmune thyroiditis
+av block	DISEASE	1	1.0	AV block
+avascular necrosis	DISEASE	1	1.0	avascular necrosis
+aventyl	CHEMICAL	1	1.0	Aventyl
+axonal degeneration	DISEASE	1	1.0	axonal degeneration
+axonal injury	DISEASE	1	1.0	axonal injury
+azole	CHEMICAL	1	1.0	azole
+bacterial infections	DISEASE	1	1.0	bacterial infections
+bad breath	DISEASE	1	1.0	bad breath
+basal cell carcinoma	DISEASE	1	1.0	basal cell carcinoma
+basd ne	CHEMICAL	1	1.0	Basd  ne
+bd1008	CHEMICAL	1	1.0	BD1008
+bd1031	CHEMICAL	1	1.0	BD1031
+behavioral depression	DISEASE	1	1.0	behavioral depression
+behavioral deterioration	DISEASE	1	1.0	behavioral deterioration
+behavioral disorder	DISEASE	1	1.0	behavioral disorder
+behavioral disorders	DISEASE	1	1.0	behavioral disorders
+behavioral impairment	DISEASE	1	1.0	behavioral impairment
+behavioral inflexibility	DISEASE	1	1.0	behavioral inflexibility
+benazapril	CHEMICAL	1	1.0	benazapril
+benserazide	CHEMICAL	1	1.0	benserazide
+benzisoxazole	CHEMICAL	1	1.0	benzisoxazole
+benzo [ a ] - pyrene	CHEMICAL	1	1.0	benzo[a]-pyrene
+benzylisoquinolinium	CHEMICAL	1	1.0	benzylisoquinolinium
+benzylpenicillin	CHEMICAL	1	1.0	benzylpenicillin
+benzylpenicilloate	CHEMICAL	1	1.0	benzylpenicilloate
+benzylpenicilloyl - poly - l - lysine	CHEMICAL	1	1.0	benzylpenicilloyl-poly-L-lysine
+beta - carboline	CHEMICAL	1	1.0	beta-carboline
+beta - carotene	CHEMICAL	1	1.0	beta-carotene
+beta - thalassemia	DISEASE	1	1.0	beta-thalassemia
+beta - thalassemic	DISEASE	1	1.0	beta-thalassemic
+bicuspid aortic valve	DISEASE	1	1.0	bicuspid aortic valve
+bilateral optic neuropathy	DISEASE	1	1.0	Bilateral optic neuropathy
+bilateral retrobulbar neuropathy	DISEASE	1	1.0	bilateral retrobulbar neuropathy
+biliary pseudolithiasis	DISEASE	1	1.0	biliary pseudolithiasis
+bipolar depression	DISEASE	1	1.0	bipolar depression
+bipolar i	DISEASE	1	1.0	bipolar I
+bipolar i disorder	DISEASE	1	1.0	bipolar I disorder
+birth defect	DISEASE	1	1.0	birth defect
+bisbenzylisoquinoline	CHEMICAL	1	1.0	bisbenzylisoquinoline
+bisphosphonates	CHEMICAL	1	1.0	bisphosphonates
+bitemporal hemianopia	DISEASE	1	1.0	bitemporal hemianopia
+biventricular dysfunction	DISEASE	1	1.0	biventricular dysfunction
+biventricular failure	DISEASE	1	1.0	biventricular failure
+bladder and liver tumours	DISEASE	1	1.0	bladder and liver tumours
+bladder calculi	DISEASE	1	1.0	bladder calculi
+bladder carcinoma	DISEASE	1	1.0	bladder carcinoma
+bladder damage	DISEASE	1	1.0	bladder damage
+bladder dysfunction	DISEASE	1	1.0	bladder dysfunction
+bladder irritation	DISEASE	1	1.0	bladder irritation
+bladder tumor	DISEASE	1	1.0	bladder tumor
+bladder tumours	DISEASE	1	1.0	bladder tumours
+bleomycin	CHEMICAL	1	1.0	bleomycin
+blind	DISEASE	1	1.0	blind
+blindness	DISEASE	1	1.0	blindness
+blood nitrogen urea	CHEMICAL	1	1.0	blood nitrogen urea
+bone marrow depression	DISEASE	1	1.0	bone marrow depression
+bone marrow hypoplasia	DISEASE	1	1.0	bone marrow hypoplasia
+bone marrow necrosis	DISEASE	1	1.0	bone marrow necrosis
+bone marrow oedema	DISEASE	1	1.0	bone marrow oedema
+bone tumor	DISEASE	1	1.0	bone tumor
+bone tumors	DISEASE	1	1.0	bone tumors
+bp reduction	DISEASE	1	1.0	BP reduction
+brachial neuritis	DISEASE	1	1.0	brachial neuritis
+brachial plexitis	DISEASE	1	1.0	brachial plexitis
+bradycardias	DISEASE	1	1.0	bradycardias
+brain ischemic	DISEASE	1	1.0	brain ischemic
+brain tumors	DISEASE	1	1.0	brain tumors
+brain tumour	DISEASE	1	1.0	brain tumour
+breast - cancer	DISEASE	1	1.0	breast-cancer
+bronchio - alveolar carcinoma	DISEASE	1	1.0	bronchio-alveolar carcinoma
+bronchiolitis obliterans	DISEASE	1	1.0	bronchiolitis obliterans
+bronchitis	DISEASE	1	1.0	bronchitis
+bronchopneumonia	DISEASE	1	1.0	bronchopneumonia
+bronchorrhoea	DISEASE	1	1.0	bronchorrhoea
+bronchospasm	DISEASE	1	1.0	bronchospasm
+bundle branch block	DISEASE	1	1.0	bundle branch block
+bupivacaine hydrochloride	CHEMICAL	1	1.0	bupivacaine hydrochloride
+calcitriol	CHEMICAL	1	1.0	Calcitriol
+calcium carbon - ate	CHEMICAL	1	1.0	calcium carbon-ate
+calcium disodium edetate	CHEMICAL	1	1.0	calcium disodium edetate
+calcium gluconate	CHEMICAL	1	1.0	calcium gluconate
+calcium phosphate	CHEMICAL	1	1.0	calcium phosphate
+calculus	DISEASE	1	1.0	calculus
+callosal lesion	DISEASE	1	1.0	callosal lesion
+cancer of the renal pelvis , ureter or bladder	DISEASE	1	1.0	cancer of the renal pelvis, ureter or bladder
+cancer of the renal pelvis and bladder	DISEASE	1	1.0	cancer of the renal pelvis and bladder
+cancer of the ureter	DISEASE	1	1.0	cancer of the ureter
+capillary leak	DISEASE	1	1.0	capillary leak
+carbamylcholin	CHEMICAL	1	1.0	carbamylcholin
+carbidopa	CHEMICAL	1	1.0	carbidopa
+carbidopa / levodopa	CHEMICAL	1	1.0	carbidopa/levodopa
+carbon monoxide	CHEMICAL	1	1.0	carbon monoxide
+carcinoma of the oral cavity	DISEASE	1	1.0	carcinoma of the oral cavity
+cardiac abnormalities	DISEASE	1	1.0	cardiac abnormalities
+cardiac and renal lesions	DISEASE	1	1.0	cardiac and renal lesions
+cardiac and skeletal myopathies	DISEASE	1	1.0	cardiac and skeletal myopathies
+cardiac apoptosis	DISEASE	1	1.0	cardiac apoptosis
+cardiac asystole	DISEASE	1	1.0	cardiac asystole
+cardiac dilation	DISEASE	1	1.0	cardiac dilation
+cardiac dilation and dysfunction	DISEASE	1	1.0	cardiac dilation and dysfunction
+cardiac disorders	DISEASE	1	1.0	cardiac disorders
+cardiac disturbances	DISEASE	1	1.0	cardiac disturbances
+cardiac dysrhythmias	DISEASE	1	1.0	cardiac dysrhythmias
+cardiac infarction	DISEASE	1	1.0	cardiac infarction
+cardiac malformations	DISEASE	1	1.0	cardiac malformations
+cardiac morphological alterations	DISEASE	1	1.0	cardiac morphological alterations
+cardiac remodelling	DISEASE	1	1.0	cardiac remodelling
+cardiac tamponade	DISEASE	1	1.0	cardiac tamponade
+cardiogenic shock	DISEASE	1	1.0	cardiogenic shock
+cardiomegaly	DISEASE	1	1.0	cardiomegaly
+cardiopulmonary arrest	DISEASE	1	1.0	cardiopulmonary arrest
+cardiovascular , and respiratory depression	DISEASE	1	1.0	cardiovascular, and respiratory depression
+cardiovascular and central nervous system toxicity	DISEASE	1	1.0	cardiovascular and central nervous system toxicity
+cardiovascular and gastrointestinal systems	DISEASE	1	1.0	cardiovascular and gastrointestinal systems
+cardiovascular arrhythmias	DISEASE	1	1.0	cardiovascular arrhythmias
+cardiovascular impairments	DISEASE	1	1.0	cardiovascular impairments
+cardiovascular toxicities	DISEASE	1	1.0	cardiovascular toxicities
+caries	DISEASE	1	1.0	caries
+carious episodes	DISEASE	1	1.0	carious episodes
+carious lesions	DISEASE	1	1.0	carious lesions
+carotenoids	CHEMICAL	1	1.0	carotenoids
+carteolol hydrochloride	CHEMICAL	1	1.0	carteolol hydrochloride
+central nervous system ( cns ) complications	DISEASE	1	1.0	Central nervous system (CNS) complications
+central nervous system complications	DISEASE	1	1.0	Central nervous system complications
+cephalothin	CHEMICAL	1	1.0	cephalothin
+cephalothin sodium	CHEMICAL	1	1.0	cephalothin sodium
+cerebellar disorders	DISEASE	1	1.0	cerebellar disorders
+cerebellar dysfunction	DISEASE	1	1.0	cerebellar dysfunction
+cerebellum damage	DISEASE	1	1.0	cerebellum damage
+cerebral abnormalities	DISEASE	1	1.0	cerebral abnormalities
+cerebral aneurysm	DISEASE	1	1.0	cerebral aneurysm
+cerebral aneurysms	DISEASE	1	1.0	cerebral aneurysms
+cerebral artery and the venous sinus occlusion	DISEASE	1	1.0	cerebral artery and the venous sinus occlusion
+cerebral damage	DISEASE	1	1.0	cerebral damage
+cerebral hypoxia	DISEASE	1	1.0	cerebral hypoxia
+cerebral ischaemia	DISEASE	1	1.0	cerebral ischaemia
+cerebral ischemic injury	DISEASE	1	1.0	cerebral ischemic injury
+cerebral lesions	DISEASE	1	1.0	cerebral lesions
+cerebral vascular accident	DISEASE	1	1.0	cerebral vascular accident
+cerebral venous sinus and internal carotid artery thrombosis	DISEASE	1	1.0	cerebral venous sinus and internal carotid artery thrombosis
+cerebrovascular accident	DISEASE	1	1.0	cerebrovascular accident
+cerebrovascular accidents	DISEASE	1	1.0	cerebrovascular accidents
+ceroid lipofuscinosis	DISEASE	1	1.0	ceroid lipofuscinosis
+cfcs	CHEMICAL	1	1.0	CFCs
+cgs 21680	CHEMICAL	1	1.0	CGS 21680
+charcoal	CHEMICAL	1	1.0	charcoal
+chcl3	CHEMICAL	1	1.0	CHCl3
+chest wall rigidity	DISEASE	1	1.0	chest wall rigidity
+chiari malformation	DISEASE	1	1.0	Chiari malformation
+chlorambucil	CHEMICAL	1	1.0	chlorambucil
+chlordiazepoxide	CHEMICAL	1	1.0	Chlordiazepoxide
+chlorhexidine - digluconate	CHEMICAL	1	1.0	chlorhexidine-digluconate
+chlorpheniramine maleate	CHEMICAL	1	1.0	chlorpheniramine maleate
+chlorpropanol	CHEMICAL	1	1.0	chlorpropanol
+choanal atresia	DISEASE	1	1.0	choanal atresia
+cholangitis	DISEASE	1	1.0	cholangitis
+cholecystitis	DISEASE	1	1.0	cholecystitis
+cholestatic	DISEASE	1	1.0	cholestatic
+cholestatic disease	DISEASE	1	1.0	cholestatic disease
+cholestatic injury	DISEASE	1	1.0	cholestatic injury
+cholestatic syndrome	DISEASE	1	1.0	cholestatic syndrome
+choreatiform hyperkinesias	DISEASE	1	1.0	Choreatiform hyperkinesias
+choriocarcinoma	DISEASE	1	1.0	choriocarcinoma
+chorioretinal atrophy	DISEASE	1	1.0	chorioretinal atrophy
+chorioretinopathy	DISEASE	1	1.0	chorioretinopathy
+chronic active ( aggressive ) hepatitis	DISEASE	1	1.0	chronic active (aggressive) hepatitis
+chronic airflow obstruction	DISEASE	1	1.0	chronic airflow obstruction
+chronic hepatic enzyme dysfunction	DISEASE	1	1.0	chronic hepatic enzyme dysfunction
+chronic infection with hepatitis c virus	DISEASE	1	1.0	Chronic infection with hepatitis C virus
+chronic renal damage	DISEASE	1	1.0	chronic renal damage
+chronic renal insufficiency	DISEASE	1	1.0	chronic renal insufficiency
+chronically infected with hepatitis c virus	DISEASE	1	1.0	chronically infected with hepatitis C virus
+cinacalcet hcl	CHEMICAL	1	1.0	cinacalcet HCl
+circulatory failure	DISEASE	1	1.0	circulatory failure
+cisplatinum	CHEMICAL	1	1.0	cisplatinum
+clavulanic acid	CHEMICAL	1	1.0	clavulanic acid
+clear cell adenocarcinoma	DISEASE	1	1.0	clear cell adenocarcinoma
+clear cell adenocarcinoma of the vagina	DISEASE	1	1.0	clear cell adenocarcinoma of the vagina
+cleft lip	DISEASE	1	1.0	cleft lip
+cleft lip and palate	DISEASE	1	1.0	cleft lip and palate
+cleft palate	DISEASE	1	1.0	cleft palate
+clomiphene	CHEMICAL	1	1.0	clomiphene
+clonic fits	DISEASE	1	1.0	clonic fits
+clumsiness	DISEASE	1	1.0	clumsiness
+cns damage	DISEASE	1	1.0	CNS damage
+cobalt chloride	CHEMICAL	1	1.0	cobalt chloride
+coc	CHEMICAL	1	1.0	COC
+cocaine - addicted	DISEASE	1	1.0	cocaine-addicted
+cocaine addiction	DISEASE	1	1.0	cocaine addiction
+coccidioidomycosis	DISEASE	1	1.0	coccidioidomycosis
+cognitive , motivational , or creative deficits	DISEASE	1	1.0	cognitive, motivational, or creative deficits
+cognitive and functional deficits	DISEASE	1	1.0	cognitive and functional deficits
+cognitive and functional impairments	DISEASE	1	1.0	cognitive and functional impairments
+cognitive decline	DISEASE	1	1.0	cognitive decline
+colistin	CHEMICAL	1	1.0	colistin
+collagen vascular disease	DISEASE	1	1.0	collagen vascular disease
+colon cancer	DISEASE	1	1.0	colon cancer
+colon carcinoma	DISEASE	1	1.0	colon carcinoma
+colorectal , breast , pancreaticobiliary , gastric , renal cell and head and neck cancers	DISEASE	1	1.0	colorectal, breast, pancreaticobiliary, gastric, renal cell and head and neck cancers
+colorectal , breast and head and neck cancers	DISEASE	1	1.0	colorectal, breast and head and neck cancers
+colorectal adenomas	DISEASE	1	1.0	colorectal adenomas
+colorectal cancer	DISEASE	1	1.0	colorectal cancer
+comatose	DISEASE	1	1.0	comatose
+combination of amoxicillin and clavulanic acid	CHEMICAL	1	1.0	combination of amoxicillin and clavulanic acid
+combined oral contraceptives	CHEMICAL	1	1.0	combined oral contraceptives
+compression neuropathy	DISEASE	1	1.0	compression neuropathy
+compression neuropathy of the radial nerve	DISEASE	1	1.0	Compression neuropathy of the radial nerve
+congenital anomalies	DISEASE	1	1.0	congenital anomalies
+congenital heart disease	DISEASE	1	1.0	congenital heart disease
+congenital heart diseases	DISEASE	1	1.0	congenital heart diseases
+conjunctival blanching	DISEASE	1	1.0	Conjunctival blanching
+conjunctivitis	DISEASE	1	1.0	conjunctivitis
+connective tissue disorders	DISEASE	1	1.0	connective tissue disorders
+contractures	DISEASE	1	1.0	contractures
+cor pulmonale	DISEASE	1	1.0	cor pulmonale
+corneal abrasion	DISEASE	1	1.0	corneal abrasion
+corneal disease	DISEASE	1	1.0	corneal disease
+coronary arterial stenosis	DISEASE	1	1.0	coronary arterial stenosis
+coronary disease	DISEASE	1	1.0	coronary disease
+coronary stenoses	DISEASE	1	1.0	coronary stenoses
+coronary thrombosis	DISEASE	1	1.0	coronary thrombosis
+coronary vasospasm	DISEASE	1	1.0	coronary vasospasm
+cortical laminar necrosis	DISEASE	1	1.0	cortical laminar necrosis
+corticostriatal dysfunction	DISEASE	1	1.0	corticostriatal dysfunction
+cough	DISEASE	1	1.0	cough
+coumarin	CHEMICAL	1	1.0	coumarin
+crack	CHEMICAL	1	1.0	crack
+crack cocaine	CHEMICAL	1	1.0	crack cocaine
+cranial hemorrhage	DISEASE	1	1.0	cranial hemorrhage
+cranial nerve deficits	DISEASE	1	1.0	cranial nerve deficits
+cranial nerve dysfunction	DISEASE	1	1.0	cranial nerve dysfunction
+cranial neuropathy	DISEASE	1	1.0	cranial neuropathy
+crataegus oxycantha	CHEMICAL	1	1.0	Crataegus oxycantha
+cresyl violet	CHEMICAL	1	1.0	cresyl violet
+cryptococcal meningitis	DISEASE	1	1.0	cryptococcal meningitis
+cushing ' s syndrome	DISEASE	1	1.0	Cushing's syndrome
+cutaneous leucocytoclastic vasculitis	DISEASE	1	1.0	Cutaneous leucocytoclastic vasculitis
+cutaneous small vessel vasculitis	DISEASE	1	1.0	cutaneous small vessel vasculitis
+cutis verticis gyrata	DISEASE	1	1.0	cutis verticis gyrata
+cva	DISEASE	1	1.0	CVA
+cya	CHEMICAL	1	1.0	CyA
+cyanoacrylate	CHEMICAL	1	1.0	cyanoacrylate
+cyclic adenosine 3 ' , 5 ' - monophosphate	CHEMICAL	1	1.0	cyclic adenosine 3',5'-monophosphate
+cyclic adenosine monophosphate	CHEMICAL	1	1.0	cyclic adenosine monophosphate
+cystic renal diseases	DISEASE	1	1.0	cystic renal diseases
+cytopenia	DISEASE	1	1.0	cytopenia
+cytosine	CHEMICAL	1	1.0	cytosine
+cytotoxic oedema within cerebral white matter	DISEASE	1	1.0	cytotoxic oedema within cerebral white matter
+damage of neuronal cells	DISEASE	1	1.0	damage of neuronal cells
+damage to the muscle	DISEASE	1	1.0	damage to the muscle
+dantrolene	CHEMICAL	1	1.0	dantrolene
+daucus carota extract	CHEMICAL	1	1.0	Daucus carota extract
+ddathf	CHEMICAL	1	1.0	DDATHF
+deafness	DISEASE	1	1.0	deafness
+decline of cognitive function	DISEASE	1	1.0	decline of cognitive function
+declines in simple and sustained attention , working memory , and verbal memory	DISEASE	1	1.0	declines in simple and sustained attention, working memory, and verbal memory
+decrease in arterial blood pressure	DISEASE	1	1.0	decrease in arterial blood pressure
+decrease in sexual desire	DISEASE	1	1.0	decrease in sexual desire
+decrease of mean arterial blood pressure ( mbp ) and heart rate ( hr )	DISEASE	1	1.0	decrease of mean arterial blood pressure (MBP) and heart rate (HR)
+decreased appetite	DISEASE	1	1.0	decreased appetite
+decreased basal ganglia perfusion	DISEASE	1	1.0	decreased basal ganglia perfusion
+decreased cardiac output	DISEASE	1	1.0	decreased cardiac output
+decreased cranial to body growth	DISEASE	1	1.0	decreased cranial to body growth
+decreased thymus ( p < 0 . 001 ) and bodyweights	DISEASE	1	1.0	decreased thymus (P < 0.001) and bodyweights
+decreased visual acuity	DISEASE	1	1.0	decreased visual acuity
+decreases in arterial blood pressure	DISEASE	1	1.0	decreases in arterial blood pressure
+decreases in arterial blood pressure and cardiac output	DISEASE	1	1.0	decreases in arterial blood pressure and cardiac output
+decreases in systolic blood pressure	DISEASE	1	1.0	Decreases in systolic blood pressure
+decreases of teoaes amplitudes	DISEASE	1	1.0	decreases of TEOAEs amplitudes
+deep venous thrombosis	DISEASE	1	1.0	deep venous thrombosis
+deficit of associative memory	DISEASE	1	1.0	deficit of associative memory
+deficits in auditory discrimination	DISEASE	1	1.0	deficits in auditory discrimination
+deficits in communication and social skills	DISEASE	1	1.0	deficits in communication and social skills
+deficits in learning and memory	DISEASE	1	1.0	Deficits in learning and memory
+degenerating myelinated fibers	DISEASE	1	1.0	Degenerating myelinated fibers
+degeneration of myelin and axons	DISEASE	1	1.0	degeneration of myelin and axons
+delayed free recall was also impaired	DISEASE	1	1.0	Delayed free recall was also impaired
+delayed puberty	DISEASE	1	1.0	delayed puberty
+demyelinating disorder	DISEASE	1	1.0	demyelinating disorder
+depressions	DISEASE	1	1.0	depressions
+depressive disorder	DISEASE	1	1.0	depressive disorder
+depressive disorders	DISEASE	1	1.0	depressive disorders
+depressive illness	DISEASE	1	1.0	depressive illness
+des - arg10hoe 140	CHEMICAL	1	1.0	des-Arg10HOE 140
+desaturation	DISEASE	1	1.0	desaturation
+desipramine hcl	CHEMICAL	1	1.0	desipramine HCl
+desogestrel	CHEMICAL	1	1.0	desogestrel
+deterioration of cognitive functions	DISEASE	1	1.0	deterioration of cognitive functions
+deterioration of vision	DISEASE	1	1.0	deterioration of vision
+detrimental effect on memory and cognition	DISEASE	1	1.0	detrimental effect on memory and cognition
+dextrose	CHEMICAL	1	1.0	dextrose
+dg - 5128	CHEMICAL	1	1.0	DG-5128
+di - o - tolylguanidine	CHEMICAL	1	1.0	di-o-tolylguanidine
+diabenese	CHEMICAL	1	1.0	Diabenese
+diabetic ( streptozotocin - induced ) and toxic ( vincristine - induced ) neuropathy	DISEASE	1	1.0	diabetic (streptozotocin-induced) and toxic (vincristine-induced) neuropathy
+diabetic and toxic neuropathy	DISEASE	1	1.0	diabetic and toxic neuropathy
+diabetic autonomic neuropathy	DISEASE	1	1.0	diabetic autonomic neuropathy
+diabetic hyperalgesia	DISEASE	1	1.0	diabetic hyperalgesia
+diabetic neuropathy	DISEASE	1	1.0	diabetic neuropathy
+diastolic hypertension	DISEASE	1	1.0	diastolic hypertension
+diatrizoate	CHEMICAL	1	1.0	diatrizoate
+digeorge syndrome	DISEASE	1	1.0	DiGeorge syndrome
+digitalis glycosides	CHEMICAL	1	1.0	digitalis glycosides
+digoxigenin	CHEMICAL	1	1.0	digoxigenin
+dihydropyridine	CHEMICAL	1	1.0	dihydropyridine
+dihydrouracil	CHEMICAL	1	1.0	dihydrouracil
+diisopropylfluorophosphate	CHEMICAL	1	1.0	diisopropylfluorophosphate
+dimethyl sulphoxide	CHEMICAL	1	1.0	dimethyl sulphoxide
+diseased kidney	DISEASE	1	1.0	diseased kidney
+diseases of peripheral nerves	DISEASE	1	1.0	Diseases of peripheral nerves
+disodium edetate	CHEMICAL	1	1.0	disodium edetate
+disorder of amino acid metabolism	DISEASE	1	1.0	disorder of amino acid metabolism
+disorder of neuromuscular transmission	DISEASE	1	1.0	disorder of neuromuscular transmission
+disordered gastrointestinal motility	DISEASE	1	1.0	disordered gastrointestinal motility
+disorders of the central nervous system	DISEASE	1	1.0	disorders of the central nervous system
+disorientation	DISEASE	1	1.0	disorientation
+disturbances of sleep - wake rhythm	DISEASE	1	1.0	disturbances of sleep-wake rhythm
+divalproex	CHEMICAL	1	1.0	divalproex
+dizocilpine maleate	CHEMICAL	1	1.0	dizocilpine maleate
+dl - threo - dihydroxyphenylserine	CHEMICAL	1	1.0	DL-Threo-dihydroxyphenylserine
+domperidone	CHEMICAL	1	1.0	domperidone
+dopamine agonist	CHEMICAL	1	1.0	dopamine agonist
+dopaminergic deficits	DISEASE	1	1.0	dopaminergic deficits
+dopaminergic terminal damage	DISEASE	1	1.0	dopaminergic terminal damage
+dosulepine hydrochloride	CHEMICAL	1	1.0	dosulepine hydrochloride
+dothiepin hydrochloride	CHEMICAL	1	1.0	dothiepin hydrochloride
+doxorubicinol	CHEMICAL	1	1.0	doxorubicinol
+drug - induced acute liver injury	DISEASE	1	1.0	drug-induced acute liver injury
+drug - induced allergic reaction	DISEASE	1	1.0	drug-induced allergic reaction
+drug - induced dyskinesias	DISEASE	1	1.0	drug-induced dyskinesias
+drug - induced parkinsonism	DISEASE	1	1.0	Drug-induced parkinsonism
+drug allergies	DISEASE	1	1.0	drug allergies
+drug dependence	DISEASE	1	1.0	drug dependence
+drug dependency	DISEASE	1	1.0	drug dependency
+drug toxicity	DISEASE	1	1.0	drug toxicity
+dry month	DISEASE	1	1.0	dry month
+dsm - iv bipolar i	DISEASE	1	1.0	DSM-IV bipolar I
+dtg	CHEMICAL	1	1.0	DTG
+dupuytren ' s contracture	DISEASE	1	1.0	Dupuytren's contracture
+dyazide	CHEMICAL	1	1.0	dyazide
+dysarthria	DISEASE	1	1.0	dysarthria
+dyschromatopsy	DISEASE	1	1.0	dyschromatopsy
+dyserythropoiesis	DISEASE	1	1.0	dyserythropoiesis
+dyskinetic movements	DISEASE	1	1.0	dyskinetic movements
+dysmyelopoiesis	DISEASE	1	1.0	dysmyelopoiesis
+dysphoric reaction	DISEASE	1	1.0	dysphoric reaction
+dystonias	DISEASE	1	1.0	dystonias
+eai	CHEMICAL	1	1.0	EAI
+ehrlich ascites tumor	DISEASE	1	1.0	Ehrlich ascites tumor
+elastosis perforans serpiginosa	DISEASE	1	1.0	elastosis perforans serpiginosa
+elavil	CHEMICAL	1	1.0	Elavil
+elevated blood pressures	DISEASE	1	1.0	elevated blood pressures
+elevated icp	DISEASE	1	1.0	elevated ICP
+embolism	DISEASE	1	1.0	embolism
+embryonal rhabdomyosarcoma	DISEASE	1	1.0	embryonal rhabdomyosarcoma
+encephalopathic	DISEASE	1	1.0	encephalopathic
+end - stage liver disease	DISEASE	1	1.0	end-stage liver disease
+endocrine disorder	DISEASE	1	1.0	endocrine disorder
+endometrial cancers	DISEASE	1	1.0	Endometrial cancers
+endometrial hyperplasia or cancer	DISEASE	1	1.0	endometrial hyperplasia or cancer
+endothelial injury	DISEASE	1	1.0	endothelial injury
+entropion	DISEASE	1	1.0	entropion
+enuresis	DISEASE	1	1.0	enuresis
+eosinophilic	DISEASE	1	1.0	eosinophilic
+epicardial coronary disease	DISEASE	1	1.0	epicardial coronary disease
+epilepsies	DISEASE	1	1.0	epilepsies
+epipodophyllotoxin	CHEMICAL	1	1.0	epipodophyllotoxin
+epipregnanolone ( [ 3beta - hydroxy - 5beta - pregnan - 20 - one ] sulphate	CHEMICAL	1	1.0	epipregnanolone ([3beta-hydroxy-5beta-pregnan-20-one] sulphate
+epipregnanolone sulphate	CHEMICAL	1	1.0	epipregnanolone sulphate
+epithelial hyperplasia	DISEASE	1	1.0	epithelial hyperplasia
+epitheliotropic lymphoma	DISEASE	1	1.0	epitheliotropic lymphoma
+eruptions	DISEASE	1	1.0	eruptions
+erythematous nodules	DISEASE	1	1.0	erythematous nodules
+escitalopram	CHEMICAL	1	1.0	escitalopram
+esophageal carcinoma	DISEASE	1	1.0	esophageal carcinoma
+esophageal squamous cell carcinoma	DISEASE	1	1.0	esophageal squamous cell carcinoma
+estradiol - and testosterone esters	CHEMICAL	1	1.0	estradiol- and testosterone esters
+ethosuximide	CHEMICAL	1	1.0	ethosuximide
+exanthema	DISEASE	1	1.0	exanthema
+excessive flexion or extension of one or more toes	DISEASE	1	1.0	excessive flexion or extension of one or more toes
+excitotoxicity	DISEASE	1	1.0	Excitotoxicity
+excretion of proteins	DISEASE	1	1.0	excretion of proteins
+extensive hepatocellular necrosis	DISEASE	1	1.0	extensive hepatocellular necrosis
+extract of daucus carota seeds	CHEMICAL	1	1.0	extract of Daucus carota seeds
+extrahepatic cholestasis	DISEASE	1	1.0	extrahepatic cholestasis
+extrapyramidal concomitant symptoms	DISEASE	1	1.0	extrapyramidal concomitant symptoms
+extrapyramidal syndrome	DISEASE	1	1.0	extrapyramidal syndrome
+facial dermatitis	DISEASE	1	1.0	facial dermatitis
+facial flush	DISEASE	1	1.0	facial flush
+failure of kidney function	DISEASE	1	1.0	Failure of kidney function
+fanconi ' s syndrome	DISEASE	1	1.0	Fanconi's syndrome
+fatiguability	DISEASE	1	1.0	fatiguability
+fatty acids	CHEMICAL	1	1.0	fatty acids
+fatty change	DISEASE	1	1.0	fatty change
+febrile illness	DISEASE	1	1.0	febrile illness
+febrile neutropenia	DISEASE	1	1.0	febrile neutropenia
+fecal occult blood	DISEASE	1	1.0	fecal occult blood
+fenfluramines	CHEMICAL	1	1.0	fenfluramines
+fenoldopam mesylate	CHEMICAL	1	1.0	Fenoldopam mesylate
+fenoprofen calcium	CHEMICAL	1	1.0	fenoprofen calcium
+fetal anomalies	DISEASE	1	1.0	fetal anomalies
+fits	DISEASE	1	1.0	fits
+fla - 63	CHEMICAL	1	1.0	FLA-63
+flavonoids	CHEMICAL	1	1.0	flavonoids
+fluorescein sodium	CHEMICAL	1	1.0	fluorescein sodium
+fluoroacetate	CHEMICAL	1	1.0	fluoroacetate
+fluorocitrate	CHEMICAL	1	1.0	fluorocitrate
+fluoropyrimidines	CHEMICAL	1	1.0	Fluoropyrimidines
+fluoroquinolone	CHEMICAL	1	1.0	fluoroquinolone
+fluoroquinolones	CHEMICAL	1	1.0	fluoroquinolones
+fluorthyl	CHEMICAL	1	1.0	fluorthyl
+fluoxetine hydrochloride	CHEMICAL	1	1.0	fluoxetine hydrochloride
+fluphenazine enanthate	CHEMICAL	1	1.0	fluphenazine enanthate
+flushing of the face	DISEASE	1	1.0	flushing of the face
+flutamide	CHEMICAL	1	1.0	flutamide
+fluvastatin	CHEMICAL	1	1.0	fluvastatin
+fmlp	CHEMICAL	1	1.0	fMLP
+foot deformities	DISEASE	1	1.0	foot deformities
+forestomach tumorigenesis	DISEASE	1	1.0	forestomach tumorigenesis
+formalin	CHEMICAL	1	1.0	formalin
+formyl - methionyl - leucyl - phenylalanine	CHEMICAL	1	1.0	formyl-methionyl-leucyl-phenylalanine
+frontal lobe syndrome	DISEASE	1	1.0	frontal lobe syndrome
+fujimycine	CHEMICAL	1	1.0	Fujimycine
+fulminant hepatitis	DISEASE	1	1.0	fulminant hepatitis
+gall stone disease	DISEASE	1	1.0	gall stone disease
+gallbladder dysfunction	DISEASE	1	1.0	gallbladder dysfunction
+gallstone	DISEASE	1	1.0	gallstone
+gamma - aminobutyric acidb	CHEMICAL	1	1.0	gamma-aminobutyric acidB
+gamma - carboxyglutamate	CHEMICAL	1	1.0	gamma-carboxyglutamate
+gamma - carboxylated	CHEMICAL	1	1.0	gamma-carboxylated
+gamma - cholesteryloxybutyric acid	CHEMICAL	1	1.0	gamma-cholesteryloxybutyric acid
+gamma benzene hexachloride	CHEMICAL	1	1.0	gamma benzene hexachloride
+gastroenteritis	DISEASE	1	1.0	gastroenteritis
+gastroesophageal reflux disorder	DISEASE	1	1.0	gastroesophageal reflux disorder
+gastrointestinal ( gi ) bleeding	DISEASE	1	1.0	gastrointestinal (GI) bleeding
+gastrointestinal ( gi ) toxicity	DISEASE	1	1.0	gastrointestinal (GI) toxicity
+gastrointestinal and musculoskeletal symptoms	DISEASE	1	1.0	gastrointestinal and musculoskeletal symptoms
+gastrointestinal bleed	DISEASE	1	1.0	Gastrointestinal bleed
+gastrointestinal disorder	DISEASE	1	1.0	gastrointestinal disorder
+gastrointestinal disorders	DISEASE	1	1.0	gastrointestinal disorders
+gastrointestinal haemorrhage	DISEASE	1	1.0	gastrointestinal haemorrhage
+gastrointestinal motility disorders	DISEASE	1	1.0	gastrointestinal motility disorders
+gastrointestinal problems	DISEASE	1	1.0	gastrointestinal problems
+gastrointestinal symptoms	DISEASE	1	1.0	gastrointestinal symptoms
+gastrointestinal toxicity	DISEASE	1	1.0	gastrointestinal toxicity
+gastrointestinal toxicosis	DISEASE	1	1.0	Gastrointestinal toxicosis
+gemfibrozil	CHEMICAL	1	1.0	gemfibrozil
+generalized seizures	DISEASE	1	1.0	generalized seizures
+gestational trophoblastic disease	DISEASE	1	1.0	gestational trophoblastic disease
+gestodene	CHEMICAL	1	1.0	gestodene
+gi toxicity	DISEASE	1	1.0	GI toxicity
+giddiness	DISEASE	1	1.0	giddiness
+ginsenoside	CHEMICAL	1	1.0	ginsenoside
+ginsenoside rg1	CHEMICAL	1	1.0	Ginsenoside Rg1
+glaucomatous	DISEASE	1	1.0	glaucomatous
+glioma	DISEASE	1	1.0	glioma
+glomerular and late - onset tubular lesions	DISEASE	1	1.0	glomerular and late-onset tubular lesions
+glomerular and tubular lesions	DISEASE	1	1.0	glomerular and tubular lesions
+glomerular damage	DISEASE	1	1.0	glomerular damage
+glomerular disease	DISEASE	1	1.0	glomerular disease
+glomerular diseases	DISEASE	1	1.0	glomerular diseases
+glomerular injury	DISEASE	1	1.0	glomerular injury
+glomerular lesions	DISEASE	1	1.0	glomerular lesions
+glomerulopathies	DISEASE	1	1.0	glomerulopathies
+glucaric acid	CHEMICAL	1	1.0	glucaric acid
+glucose tolerance curves	DISEASE	1	1.0	glucose tolerance curves
+glucosuria	DISEASE	1	1.0	glucosuria
+glutamatergic dysfunction	DISEASE	1	1.0	glutamatergic dysfunction
+glutamic acid	CHEMICAL	1	1.0	glutamic acid
+glutamine	CHEMICAL	1	1.0	glutamine
+glycerin	CHEMICAL	1	1.0	glycerin
+glycinamide ribonucleotide	CHEMICAL	1	1.0	glycinamide ribonucleotide
+glycosaminoglycan	CHEMICAL	1	1.0	glycosaminoglycan
+grand mal seizures	DISEASE	1	1.0	grand mal seizures
+granulomatous hepatitis	DISEASE	1	1.0	Granulomatous hepatitis
+granulosa cell tumors	DISEASE	1	1.0	granulosa cell tumors
+grape seed extract	CHEMICAL	1	1.0	Grape seed extract
+growth impairment	DISEASE	1	1.0	growth impairment
+guanosine	CHEMICAL	1	1.0	guanosine
+guillain - barr syndrome	DISEASE	1	1.0	Guillain-Barr   syndrome
+gyki - 41 900	CHEMICAL	1	1.0	GYKI-41 900
+h2o2	CHEMICAL	1	1.0	H2O2
+haematological , renal , hepatic and gastrointestinal toxicities	DISEASE	1	1.0	haematological, renal, hepatic and gastrointestinal toxicities
+haematological toxicity	DISEASE	1	1.0	Haematological toxicity
+haemolysis	DISEASE	1	1.0	haemolysis
+haemopericardium	DISEASE	1	1.0	haemopericardium
+haemorrhages	DISEASE	1	1.0	haemorrhages
+hal	CHEMICAL	1	1.0	HAL
+hallucinatory	DISEASE	1	1.0	hallucinatory
+hallucinosis	DISEASE	1	1.0	hallucinosis
+hamartoma	DISEASE	1	1.0	hamartoma
+hand - foot syndrome	DISEASE	1	1.0	hand-foot syndrome
+hay fever	DISEASE	1	1.0	hay fever
+hbv and hiv co - infected	DISEASE	1	1.0	HBV and HIV co-infected
+hbv infected	DISEASE	1	1.0	HBV infected
+hbv infection	DISEASE	1	1.0	HBV infection
+hbv mono - infected	DISEASE	1	1.0	HBV mono-infected
+hcfc 123	CHEMICAL	1	1.0	HCFC 123
+hcfc 124	CHEMICAL	1	1.0	HCFC 124
+hcfcs	CHEMICAL	1	1.0	HCFCs
+hctc	CHEMICAL	1	1.0	HCTC
+head and neck cancers	DISEASE	1	1.0	head and neck cancers
+head and neck carcinomas	DISEASE	1	1.0	head and neck carcinomas
+head injury	DISEASE	1	1.0	head injury
+head trauma	DISEASE	1	1.0	head trauma
+heart damage	DISEASE	1	1.0	heart damage
+heart diseases	DISEASE	1	1.0	heart diseases
+hematologic / oncologic disorder	DISEASE	1	1.0	hematologic/oncologic disorder
+hematologic disturbances	DISEASE	1	1.0	hematologic disturbances
+hematologic syndrome	DISEASE	1	1.0	hematologic syndrome
+hematological abnormalities	DISEASE	1	1.0	hematological abnormalities
+hematological and gastrointestinal toxicities	DISEASE	1	1.0	hematological and gastrointestinal toxicities
+hematological disorders	DISEASE	1	1.0	hematological disorders
+hematological malignancies	DISEASE	1	1.0	hematological malignancies
+hemicholinium - 3	CHEMICAL	1	1.0	hemicholinium-3
+hemodilution	DISEASE	1	1.0	hemodilution
+hemoglobinuria	DISEASE	1	1.0	hemoglobinuria
+hemolytic anemias	DISEASE	1	1.0	hemolytic anemias
+hemoptysis	DISEASE	1	1.0	hemoptysis
+hemorrhage cystitis	DISEASE	1	1.0	hemorrhage cystitis
+hemorrhagic	DISEASE	1	1.0	hemorrhagic
+hemorrhagic and thromboembolic complications	DISEASE	1	1.0	hemorrhagic and thromboembolic complications
+hemorrhagic infarct	DISEASE	1	1.0	hemorrhagic infarct
+hemorrhagic strokes	DISEASE	1	1.0	hemorrhagic strokes
+hemosiderosis	DISEASE	1	1.0	hemosiderosis
+henoch - schonlein nephritis	DISEASE	1	1.0	Henoch-Schonlein nephritis
+hepatic adverse effects	DISEASE	1	1.0	hepatic adverse effects
+hepatic and renal dysfunctions	DISEASE	1	1.0	hepatic and renal dysfunctions
+hepatic complication	DISEASE	1	1.0	hepatic complication
+hepatic impairment	DISEASE	1	1.0	hepatic impairment
+hepatic or hematologic toxicity	DISEASE	1	1.0	hepatic or hematologic toxicity
+hepatitis - b surface antigen	CHEMICAL	1	1.0	hepatitis-B surface antigen
+hepatitis b e antigen	CHEMICAL	1	1.0	hepatitis B e antigen
+hepatitis b infection	DISEASE	1	1.0	hepatitis B infection
+hepatitis b surface antigen and e antigen	CHEMICAL	1	1.0	hepatitis B surface antigen and e antigen
+hepatitis b vaccine	CHEMICAL	1	1.0	hepatitis B vaccine
+hepatitis b virus ( hbv ) infected	DISEASE	1	1.0	hepatitis B virus (HBV) infected
+hepatitis b virus ( hbv ) infection	DISEASE	1	1.0	Hepatitis B virus (HBV) infection
+hepatitis b virus e antigen	CHEMICAL	1	1.0	hepatitis B virus e antigen
+hepatitis b virus surface antigen	CHEMICAL	1	1.0	hepatitis B virus surface antigen
+hepatitis e	DISEASE	1	1.0	hepatitis E
+hepatitis virus infection	DISEASE	1	1.0	hepatitis virus infection
+hepatocarcinogenesis	DISEASE	1	1.0	hepatocarcinogenesis
+hepatocarcinogens	DISEASE	1	1.0	hepatocarcinogens
+hepatocellular injury	DISEASE	1	1.0	hepatocellular injury
+hepatonecrosis	DISEASE	1	1.0	Hepatonecrosis
+heroine	CHEMICAL	1	1.0	heroine
+hexachloro - 1 : 3 - butadiene	CHEMICAL	1	1.0	hexachloro-1:3-butadiene
+hexafluorodiethyl ether	CHEMICAL	1	1.0	hexafluorodiethyl ether
+hexamethonium chloride	CHEMICAL	1	1.0	hexamethonium chloride
+high - frequency hearing loss	DISEASE	1	1.0	high-frequency hearing loss
+hip - his - leu	CHEMICAL	1	1.0	Hip-His-Leu
+hippocampal damage	DISEASE	1	1.0	hippocampal damage
+histiocytic tumours	DISEASE	1	1.0	histiocytic tumours
+hiv - 1 infection	DISEASE	1	1.0	HIV-1 infection
+hiv antibody - positive	DISEASE	1	1.0	HIV antibody-positive
+hiv disease	DISEASE	1	1.0	HIV disease
+hoarding	DISEASE	1	1.0	hoarding
+hoarseness	DISEASE	1	1.0	hoarseness
+hoe - 140	CHEMICAL	1	1.0	Hoe-140
+homonymous hemianopsia	DISEASE	1	1.0	homonymous hemianopsia
+human immunodeficiency virus ( hiv ) - infected	DISEASE	1	1.0	human immunodeficiency virus (HIV)-infected
+human immunodeficiency virus ( hiv ) co - infection	DISEASE	1	1.0	human immunodeficiency virus (HIV) co-infection
+human immunodeficiency virus infection	DISEASE	1	1.0	human immunodeficiency virus infection
+hva	CHEMICAL	1	1.0	HVA
+hyaluronate	CHEMICAL	1	1.0	hyaluronate
+hydralazine	CHEMICAL	1	1.0	hydralazine
+hydrocephalus	DISEASE	1	1.0	hydrocephalus
+hydrochlorothiazide	CHEMICAL	1	1.0	hydrochlorothiazide
+hydrochlorothiazide - triamterene	CHEMICAL	1	1.0	hydrochlorothiazide-triamterene
+hydrocortisone acetate	CHEMICAL	1	1.0	Hydrocortisone acetate
+hydromorphone	CHEMICAL	1	1.0	hydromorphone
+hydronephrosis	DISEASE	1	1.0	hydronephrosis
+hydroxychloroquine	CHEMICAL	1	1.0	hydroxychloroquine
+hydroxyl	CHEMICAL	1	1.0	hydroxyl
+hydroxyzine	CHEMICAL	1	1.0	hydroxyzine
+hypaque	CHEMICAL	1	1.0	Hypaque
+hypaque 76 %	CHEMICAL	1	1.0	Hypaque 76%
+hyper - or dyskinetic	DISEASE	1	1.0	hyper- or dyskinetic
+hyperactive	DISEASE	1	1.0	hyperactive
+hypercalcaemia	DISEASE	1	1.0	hypercalcaemia
+hypercholesterolaemia	DISEASE	1	1.0	hypercholesterolaemia
+hyperckaemia	DISEASE	1	1.0	hyperCKaemia
+hypercoagulability	DISEASE	1	1.0	hypercoagulability
+hyperemic	DISEASE	1	1.0	hyperemic
+hypereosinophilia	DISEASE	1	1.0	hypereosinophilia
+hyperesthesia	DISEASE	1	1.0	hyperesthesia
+hyperglycemia	DISEASE	1	1.0	hyperglycemia
+hyperglycemic acidotic coma	DISEASE	1	1.0	Hyperglycemic acidotic coma
+hyperhidrosis	DISEASE	1	1.0	hyperhidrosis
+hyperparathyroidism	DISEASE	1	1.0	hyperparathyroidism
+hyperplastic marrow	DISEASE	1	1.0	hyperplastic marrow
+hyperprolactinemic	DISEASE	1	1.0	hyperprolactinemic
+hypersalivation	DISEASE	1	1.0	hypersalivation
+hypersensitivity pneumonitis	DISEASE	1	1.0	hypersensitivity pneumonitis
+hypertensive eyes	DISEASE	1	1.0	hypertensive eyes
+hypertensives	DISEASE	1	1.0	hypertensives
+hypertriglyceridaemia	DISEASE	1	1.0	hypertriglyceridaemia
+hyperuricemia	DISEASE	1	1.0	hyperuricemia
+hypogonadism	DISEASE	1	1.0	hypogonadism
+hyponatremia	DISEASE	1	1.0	hyponatremia
+hypophosphatemia	DISEASE	1	1.0	hypophosphatemia
+hypoplastic lungs	DISEASE	1	1.0	hypoplastic lungs
+hypothalamic dysfunction	DISEASE	1	1.0	hypothalamic dysfunction
+hypotonia	DISEASE	1	1.0	hypotonia
+hypotony	DISEASE	1	1.0	hypotony
+hypovolemia	DISEASE	1	1.0	hypovolemia
+hypoxaemia	DISEASE	1	1.0	hypoxaemia
+hypoxic	DISEASE	1	1.0	hypoxic
+icrf - 187	CHEMICAL	1	1.0	ICRF-187
+idazoxan	CHEMICAL	1	1.0	idazoxan
+idiopathic epilepsy	DISEASE	1	1.0	idiopathic epilepsy
+idiopathic subjective tinnitus	DISEASE	1	1.0	Idiopathic subjective tinnitus
+idraparinux	CHEMICAL	1	1.0	Idraparinux
+ifn	CHEMICAL	1	1.0	IFN
+ifosfamide , vincristine , and dactinomycin	CHEMICAL	1	1.0	ifosfamide, vincristine, and dactinomycin
+iga nephropathy	DISEASE	1	1.0	IgA nephropathy
+ige	DISEASE	1	1.0	IGE
+imidazoline	CHEMICAL	1	1.0	imidazoline
+imipenem	CHEMICAL	1	1.0	imipenem
+imipenem / cilastatin	CHEMICAL	1	1.0	imipenem/cilastatin
+immunodeficient	DISEASE	1	1.0	immunodeficient
+immunologic injury	DISEASE	1	1.0	immunologic injury
+impaired auditory location discrimination	DISEASE	1	1.0	impaired auditory location discrimination
+impaired blood clotting	DISEASE	1	1.0	impaired blood clotting
+impaired consciousness	DISEASE	1	1.0	impaired consciousness
+impaired glucose tolerance	DISEASE	1	1.0	impaired glucose tolerance
+impaired heart function	DISEASE	1	1.0	impaired heart function
+impaired immediate free recall	DISEASE	1	1.0	impaired immediate free recall
+impaired learning and memory	DISEASE	1	1.0	impaired learning and memory
+impaired memory	DISEASE	1	1.0	impaired memory
+impaired memory functioning	DISEASE	1	1.0	impaired memory functioning
+impaired social and emotional judgement processes	DISEASE	1	1.0	impaired social and emotional judgement processes
+impaired word fluency , psychomotor speed and working memory	DISEASE	1	1.0	impaired word fluency, psychomotor speed and working memory
+impairment in auditory discrimination	DISEASE	1	1.0	impairment in auditory discrimination
+impairment in auditory location discrimination	DISEASE	1	1.0	impairment in auditory location discrimination
+impairment of attention and memory	DISEASE	1	1.0	impairment of attention and memory
+impairment of cognitive function	DISEASE	1	1.0	Impairment of cognitive function
+impairment of hepatic function	DISEASE	1	1.0	impairment of hepatic function
+impairment of learning	DISEASE	1	1.0	impairment of learning
+impairment of learning and memory	DISEASE	1	1.0	impairment of learning and memory
+impairment of renal reabsorption	DISEASE	1	1.0	impairment of renal reabsorption
+impairment of ventricular function	DISEASE	1	1.0	impairment of ventricular function
+impairments in learning and memory	DISEASE	1	1.0	impairments in learning and memory
+impairments of learning and memory	DISEASE	1	1.0	impairments of learning and memory
+inability to repeat words	DISEASE	1	1.0	inability to repeat words
+inability to sleep	DISEASE	1	1.0	inability to sleep
+inappropriate antidiuretic hormone secretion	DISEASE	1	1.0	inappropriate antidiuretic hormone secretion
+incomprehensible shouts	DISEASE	1	1.0	incomprehensible shouts
+increase in heart rate and cardiac output	DISEASE	1	1.0	increase in heart rate and cardiac output
+increase in map	DISEASE	1	1.0	increase in MAP
+increase of external and skeletal variations	DISEASE	1	1.0	increase of external and skeletal variations
+increased sbp	DISEASE	1	1.0	increased SBP
+increases in blood pressure	DISEASE	1	1.0	increases in blood pressure
+increases in dural and cortical blood flow	DISEASE	1	1.0	increases in dural and cortical blood flow
+increases in dural blood flow	DISEASE	1	1.0	increases in dural blood flow
+indinavir	CHEMICAL	1	1.0	indinavir
+infarcts	DISEASE	1	1.0	infarcts
+infarcts in substantia nigra pars reticulata	DISEASE	1	1.0	Infarcts in substantia nigra pars reticulata
+infected with hepatitis c virus	DISEASE	1	1.0	infected with hepatitis C virus
+infection with hemorrhagic fever viruses	DISEASE	1	1.0	infection with hemorrhagic fever viruses
+infectious mononucleosis	DISEASE	1	1.0	infectious mononucleosis
+inferior colliculus lesion	DISEASE	1	1.0	inferior colliculus lesion
+inflammatory diseases	DISEASE	1	1.0	inflammatory diseases
+inflammatory myopathy	DISEASE	1	1.0	inflammatory myopathy
+inhibition of lactation	DISEASE	1	1.0	inhibition of lactation
+initiation induced by carcinogens	DISEASE	1	1.0	initiation induced by carcinogens
+initiation of carcinogenic process	DISEASE	1	1.0	initiation of carcinogenic process
+injury in the cortex	DISEASE	1	1.0	injury in the cortex
+injury to different regions of the kidney	DISEASE	1	1.0	injury to different regions of the kidney
+injury to the brain	DISEASE	1	1.0	injury to the brain
+injury to the kidney	DISEASE	1	1.0	Injury to the kidney
+interferon - alpha	CHEMICAL	1	1.0	interferon-alpha
+interstitial fibrosis	DISEASE	1	1.0	interstitial fibrosis
+intestinal angioedema	DISEASE	1	1.0	intestinal angioedema
+intestinal tumors	DISEASE	1	1.0	intestinal tumors
+intra - hisian block	DISEASE	1	1.0	intra-Hisian block
+intraarterial lesions	DISEASE	1	1.0	intraarterial lesions
+intracranial hemorrhage	DISEASE	1	1.0	intracranial hemorrhage
+intracranial vascular disturbances	DISEASE	1	1.0	intracranial vascular disturbances
+intrahepatic and extrahepatic cholestasis	DISEASE	1	1.0	intrahepatic and extrahepatic cholestasis
+intraoperative and postoperative bleeding	DISEASE	1	1.0	intraoperative and postoperative bleeding
+intrauterine growth retardation	DISEASE	1	1.0	intrauterine growth retardation
+intraventricular conduction abnormalities	DISEASE	1	1.0	intraventricular conduction abnormalities
+involuntary eye - blinking movements	DISEASE	1	1.0	involuntary eye-blinking movements
+iodine - 125 - metaiodobenzylguanidine	CHEMICAL	1	1.0	iodine-125-metaiodobenzylguanidine
+iop rise	DISEASE	1	1.0	IOP rise
+ipsilateral circling	DISEASE	1	1.0	ipsilateral circling
+irbesartan	CHEMICAL	1	1.0	Irbesartan
+ischaemia	DISEASE	1	1.0	ischaemia
+ischaemic injury	DISEASE	1	1.0	ischaemic injury
+ischaemic stroke	DISEASE	1	1.0	ischaemic stroke
+ischemic brain injury	DISEASE	1	1.0	ischemic brain injury
+ischemic injury	DISEASE	1	1.0	ischemic injury
+ischemic myocardium	DISEASE	1	1.0	ischemic myocardium
+isoprenaline	CHEMICAL	1	1.0	isoprenaline
+isoproterenols	CHEMICAL	1	1.0	isoproterenols
+isosorbide	CHEMICAL	1	1.0	isosorbide
+itchiness	DISEASE	1	1.0	itchiness
+itching	DISEASE	1	1.0	itching
+iva	CHEMICAL	1	1.0	IVA
+ivmp	CHEMICAL	1	1.0	IVMP
+jaw of steel	DISEASE	1	1.0	jaw of steel
+kainate	CHEMICAL	1	1.0	kainate
+keratoconjunctivitis	DISEASE	1	1.0	keratoconjunctivitis
+ketamine hydrochloride	CHEMICAL	1	1.0	Ketamine hydrochloride
+ketone	CHEMICAL	1	1.0	ketone
+ketorolac	CHEMICAL	1	1.0	ketorolac
+ketosis	DISEASE	1	1.0	ketosis
+kidney damage	DISEASE	1	1.0	kidney damage
+kidney disease	DISEASE	1	1.0	kidney disease
+kidney diseases	DISEASE	1	1.0	kidney diseases
+kidney dysfunction	DISEASE	1	1.0	kidney dysfunction
+kidney stones	DISEASE	1	1.0	kidney stones
+kynurenine	CHEMICAL	1	1.0	kynurenine
+l - 3 , 4 - dihydroxyphenylalanine	CHEMICAL	1	1.0	L-3,4-dihydroxyphenylalanine
+l - alpha - glyceryl - phosphorylcholine	CHEMICAL	1	1.0	L-alpha-glyceryl-phosphorylcholine
+l - alpha - glycerylphosphorylcholine	CHEMICAL	1	1.0	L-alpha-glycerylphosphorylcholine
+l - dihydroxyphenylalanine	CHEMICAL	1	1.0	L-dihydroxyphenylalanine
+l - dopa / benserazide	CHEMICAL	1	1.0	L-DOPA/benserazide
+l1210 leukemia	DISEASE	1	1.0	L1210 leukemia
+lactic acidosis	DISEASE	1	1.0	lactic acidosis
+lamivudin	CHEMICAL	1	1.0	lamivudin
+language delay	DISEASE	1	1.0	language delay
+lead acetate	CHEMICAL	1	1.0	lead acetate
+learning and memory deficits	DISEASE	1	1.0	Learning and memory deficits
+learning and memory impairment	DISEASE	1	1.0	learning and memory impairment
+left ventricular end - diastolic volume falls	DISEASE	1	1.0	left ventricular end-diastolic volume falls
+leg and / or back pain	DISEASE	1	1.0	Leg and/or back pain
+leg and back pain	DISEASE	1	1.0	Leg and back pain
+legs paralysis	DISEASE	1	1.0	legs paralysis
+leiomyosarcoma	DISEASE	1	1.0	leiomyosarcoma
+lenalidomide	CHEMICAL	1	1.0	lenalidomide
+leprosy	DISEASE	1	1.0	leprosy
+lesions within the subcortical white matter	DISEASE	1	1.0	lesions within the subcortical white matter
+leukopenic	DISEASE	1	1.0	leukopenic
+leuprolide acetate	CHEMICAL	1	1.0	leuprolide acetate
+levodopa / carbidopa	CHEMICAL	1	1.0	levodopa/carbidopa
+lhrh - a	CHEMICAL	1	1.0	LHRH-A
+lidocaine hydrochloride	CHEMICAL	1	1.0	lidocaine hydrochloride
+lipid hydroperoxides	CHEMICAL	1	1.0	lipid hydroperoxides
+lipidemia	DISEASE	1	1.0	lipidemia
+liver abscess	DISEASE	1	1.0	liver abscess
+liver and kidney toxicity	DISEASE	1	1.0	liver and kidney toxicity
+liver cirrhosis	DISEASE	1	1.0	liver cirrhosis
+liver dysfunction	DISEASE	1	1.0	liver dysfunction
+liver enlargement	DISEASE	1	1.0	Liver enlargement
+liver injuries	DISEASE	1	1.0	Liver injuries
+liver lesions	DISEASE	1	1.0	liver lesions
+liver mass	DISEASE	1	1.0	liver mass
+liver or kidney disease	DISEASE	1	1.0	liver or kidney disease
+locomotor hypoactivity	DISEASE	1	1.0	locomotor hypoactivity
+lomustine	CHEMICAL	1	1.0	lomustine
+loop diuretic	CHEMICAL	1	1.0	loop diuretic
+loss in body weight	DISEASE	1	1.0	loss in body weight
+loss of appetite	DISEASE	1	1.0	loss of appetite
+loss of central visual acuity , colour vision ( ishihara ) and visual field	DISEASE	1	1.0	loss of central visual acuity, colour vision (Ishihara) and visual field
+loss of kidney function	DISEASE	1	1.0	Loss of kidney function
+loss of pinprick sensation	DISEASE	1	1.0	loss of pinprick sensation
+loss of sensation	DISEASE	1	1.0	loss of sensation
+loss of thick , myosin filaments	DISEASE	1	1.0	loss of thick, myosin filaments
+loss of visual function	DISEASE	1	1.0	loss of visual function
+low - molecular weight heparin	CHEMICAL	1	1.0	low-molecular weight heparin
+low back and right leg pain	DISEASE	1	1.0	low back and right leg pain
+lower extremity weakness	DISEASE	1	1.0	lower extremity weakness
+lupus erythematosus	DISEASE	1	1.0	lupus erythematosus
+lupus nephritis	DISEASE	1	1.0	lupus nephritis
+lupus syndrome	DISEASE	1	1.0	lupus syndrome
+lv cutaneous lesions	DISEASE	1	1.0	LV Cutaneous lesions
+lymphadenitis	DISEASE	1	1.0	lymphadenitis
+lymphadenopathy	DISEASE	1	1.0	lymphadenopathy
+lymphoblastic lymphoma	DISEASE	1	1.0	lymphoblastic lymphoma
+lymphoma	DISEASE	1	1.0	lymphoma
+lymphoplasmacytic lymphoma	DISEASE	1	1.0	lymphoplasmacytic lymphoma
+m - chlorophenylpiperazine	CHEMICAL	1	1.0	m-chlorophenylpiperazine
+macrocytic anemia	DISEASE	1	1.0	macrocytic anemia
+malaria	DISEASE	1	1.0	malaria
+male impotence	DISEASE	1	1.0	male impotence
+malignancies	DISEASE	1	1.0	malignancies
+malignant glioma	DISEASE	1	1.0	malignant glioma
+malignant mesenchymal tumor	DISEASE	1	1.0	Malignant Mesenchymal Tumor
+malignant tumor	DISEASE	1	1.0	malignant tumor
+malnutrition	DISEASE	1	1.0	malnutrition
+maltol	CHEMICAL	1	1.0	maltol
+mantle cell lymphoma	DISEASE	1	1.0	mantle cell lymphoma
+mao	CHEMICAL	1	1.0	MAO
+marrow suppression	DISEASE	1	1.0	marrow suppression
+marrow toxicity	DISEASE	1	1.0	marrow toxicity
+massive hepatic necrosis	DISEASE	1	1.0	massive hepatic necrosis
+massive hepatocellular necrosis	DISEASE	1	1.0	massive hepatocellular necrosis
+mast cell tumour	DISEASE	1	1.0	mast cell tumour
+mdm	DISEASE	1	1.0	MDM
+meclofenamic acid	CHEMICAL	1	1.0	meclofenamic acid
+medetomidine	CHEMICAL	1	1.0	medetomidine
+mefenamic acid	CHEMICAL	1	1.0	mefenamic acid
+mellaril	CHEMICAL	1	1.0	Mellaril
+melphalan	CHEMICAL	1	1.0	melphalan
+membranoproliferative glomerulopathy	DISEASE	1	1.0	membranoproliferative glomerulopathy
+membranous glomerulonephritis	DISEASE	1	1.0	membranous glomerulonephritis
+memory and learning impairments	DISEASE	1	1.0	memory and learning impairments
+memory deficiency	DISEASE	1	1.0	memory deficiency
+memory deficit	DISEASE	1	1.0	memory deficit
+memory dissociation	DISEASE	1	1.0	memory dissociation
+memory impaired	DISEASE	1	1.0	memory impaired
+memory impairments	DISEASE	1	1.0	memory impairments
+meningeal disease	DISEASE	1	1.0	meningeal disease
+meningeal leukemia	DISEASE	1	1.0	meningeal leukemia
+meningitis	DISEASE	1	1.0	meningitis
+menstrual disorders	DISEASE	1	1.0	Menstrual Disorders
+mental retardation	DISEASE	1	1.0	mental retardation
+mepivacaine hydrochloride	CHEMICAL	1	1.0	mepivacaine hydrochloride
+mesangial proliferation	DISEASE	1	1.0	mesangial proliferation
+mesenchymal tumors	DISEASE	1	1.0	mesenchymal tumors
+metabolic - endocrine failure	DISEASE	1	1.0	metabolic-endocrine failure
+metabolic abnormalities	DISEASE	1	1.0	metabolic abnormalities
+metabolic alkalosis	DISEASE	1	1.0	metabolic alkalosis
+metamphetamine	CHEMICAL	1	1.0	metamphetamine
+metastasis	DISEASE	1	1.0	metastasis
+methamphetamines	CHEMICAL	1	1.0	methamphetamines
+methemoglobinemia	DISEASE	1	1.0	methemoglobinemia
+methionine	CHEMICAL	1	1.0	methionine
+methscopolamine	CHEMICAL	1	1.0	methscopolamine
+methyl 6 , 7 - dimethoxy - 4 - ethyl - b - carboline - 3 - carboxylate	CHEMICAL	1	1.0	methyl 6,7-dimethoxy-4-ethyl-B-carboline-3-carboxylate
+methyl beta - carboline - 3 - carboxylate	CHEMICAL	1	1.0	methyl beta-carboline-3-carboxylate
+methyl dopa	CHEMICAL	1	1.0	methyl dopa
+methylatropine	CHEMICAL	1	1.0	methylatropine
+methylxanthine	CHEMICAL	1	1.0	methylxanthine
+methylxanthines	CHEMICAL	1	1.0	methylxanthines
+metocurine	CHEMICAL	1	1.0	metocurine
+metrazol	CHEMICAL	1	1.0	metrazol
+mexitil - perlongets	CHEMICAL	1	1.0	Mexitil-Perlongets
+mfl	CHEMICAL	1	1.0	MFL
+microangiopathies	DISEASE	1	1.0	microangiopathies
+microangiopathy	DISEASE	1	1.0	microangiopathy
+microphthalmos	DISEASE	1	1.0	microphthalmos
+midazolam hydrochloride	CHEMICAL	1	1.0	Midazolam hydrochloride
+midazolan	CHEMICAL	1	1.0	Midazolan
+middle cerebral artery occlusion	DISEASE	1	1.0	middle cerebral artery occlusion
+midline defects	DISEASE	1	1.0	midline defects
+migraine headache	DISEASE	1	1.0	migraine headache
+migraineurs ( without aura )	DISEASE	1	1.0	migraineurs (without aura)
+miosis	DISEASE	1	1.0	miosis
+mitochondrial cytopathy	DISEASE	1	1.0	mitochondrial cytopathy
+mitochondrial disorders	DISEASE	1	1.0	mitochondrial disorders
+mitochondrial impairment	DISEASE	1	1.0	mitochondrial impairment
+mitochondrial injury	DISEASE	1	1.0	mitochondrial injury
+mitochondrial structural and functional impairment	DISEASE	1	1.0	mitochondrial structural and functional impairment
+mitral valve prolapse	DISEASE	1	1.0	mitral valve prolapse
+mk - 486	CHEMICAL	1	1.0	MK-486
+mmf	CHEMICAL	1	1.0	MMF
+morning stiffness	DISEASE	1	1.0	morning stiffness
+morphiceptin	CHEMICAL	1	1.0	morphiceptin
+morton ' s neuralgia	DISEASE	1	1.0	Morton's neuralgia
+motor and sensory impairment	DISEASE	1	1.0	motor and sensory impairment
+motor neuropathy	DISEASE	1	1.0	motor neuropathy
+movement abnormalities	DISEASE	1	1.0	movement abnormalities
+msh	CHEMICAL	1	1.0	MSH
+multi - organ failure	DISEASE	1	1.0	multi-organ failure
+multiple cranial - nerve involvement	DISEASE	1	1.0	multiple cranial-nerve involvement
+multiple sclerosis	DISEASE	1	1.0	multiple sclerosis
+multiple system atrophy	DISEASE	1	1.0	multiple system atrophy
+muscle contractions	DISEASE	1	1.0	muscle contractions
+muscle damage	DISEASE	1	1.0	muscle damage
+muscle degeneration	DISEASE	1	1.0	Muscle degeneration
+muscle dysfunction	DISEASE	1	1.0	muscle dysfunction
+muscle flaccidity	DISEASE	1	1.0	muscle flaccidity
+muscle spasms	DISEASE	1	1.0	muscle spasms
+muscle tear	DISEASE	1	1.0	muscle tear
+muscle wastage	DISEASE	1	1.0	muscle wastage
+muscular atrophy	DISEASE	1	1.0	muscular atrophy
+muscular dystrophy	DISEASE	1	1.0	muscular dystrophy
+muscular weakness	DISEASE	1	1.0	muscular weakness
+musculoskeletal pain	DISEASE	1	1.0	musculoskeletal pain
+myalgias	DISEASE	1	1.0	myalgias
+myelitis	DISEASE	1	1.0	myelitis
+myelo - optic neuropathy	DISEASE	1	1.0	myelo-optic neuropathy
+myelodysplastic	DISEASE	1	1.0	myelodysplastic
+myeloencephalopathy	DISEASE	1	1.0	myeloencephalopathy
+myeloma	DISEASE	1	1.0	myeloma
+myelotoxicity	DISEASE	1	1.0	myelotoxicity
+myocardial and kidney injury	DISEASE	1	1.0	myocardial and kidney injury
+myocardial cell injury	DISEASE	1	1.0	myocardial cell injury
+myocardial disease	DISEASE	1	1.0	myocardial disease
+myocardial dysfunction	DISEASE	1	1.0	myocardial dysfunction
+myocardial hyperactivity	DISEASE	1	1.0	myocardial hyperactivity
+myocardial impairment	DISEASE	1	1.0	myocardial impairment
+myocardial ischaemia	DISEASE	1	1.0	myocardial ischaemia
+myocardial lesions	DISEASE	1	1.0	myocardial lesions
+myocardial necrosis	DISEASE	1	1.0	myocardial necrosis
+myocardial stunning	DISEASE	1	1.0	myocardial stunning
+myocardiopathy	DISEASE	1	1.0	myocardiopathy
+myoclonic , atonic , and absence seizures	DISEASE	1	1.0	Myoclonic, atonic, and absence seizures
+myoclonic , atypical absence and / or atonic ( minor motor ) seizures	DISEASE	1	1.0	myoclonic, atypical absence and/or atonic (minor motor) seizures
+myoclonic status	DISEASE	1	1.0	myoclonic status
+myotonia	DISEASE	1	1.0	myotonia
+myxedemic coma	DISEASE	1	1.0	myxedemic coma
+n ( 6 ) - cyclopentyl adenosine	CHEMICAL	1	1.0	N(6)-cyclopentyl adenosine
+n ( g ) - nitro - l - arginine methyl ester	CHEMICAL	1	1.0	N(G)-nitro-L-arginine methyl ester
+n , n ' - dibenzhydrylethane - 1 , 2 - diamine dihydrochloride	CHEMICAL	1	1.0	N,N'-dibenzhydrylethane-1,2-diamine dihydrochloride
+n , n ' - diisopropylphosphorodiamidofluoridate	CHEMICAL	1	1.0	N, N'-diisopropylphosphorodiamidofluoridate
+n , n - dimethylpropranolol	CHEMICAL	1	1.0	N,N-dimethylpropranolol
+n - acetyl serotonin	CHEMICAL	1	1.0	N-acetyl serotonin
+n - acetylcysteine	CHEMICAL	1	1.0	N-acetylcysteine
+n - acylimidazole	CHEMICAL	1	1.0	N-acylimidazole
+n - methyl - d - aspartic acid	CHEMICAL	1	1.0	N-methyl-D-aspartic acid
+n - methyl - n - nitrosourea	CHEMICAL	1	1.0	N-methyl-N-nitrosourea
+n - nitro - l - arginine - methyl ester	CHEMICAL	1	1.0	N-nitro-L-arginine-methyl ester
+n - nitrosodimethylamine	CHEMICAL	1	1.0	N-nitrosodimethylamine
+n - pyrimidinyl - 2 - phenoxyacetamide	CHEMICAL	1	1.0	N-pyrimidinyl-2-phenoxyacetamide
+n - pyrimidinyl - 2 - phenoxyacetamides	CHEMICAL	1	1.0	N-pyrimidinyl-2-phenoxyacetamides
+n - terminal pro brain natriuretic peptide	CHEMICAL	1	1.0	N-terminal pro brain natriuretic peptide
+n omercazole	CHEMICAL	1	1.0	N  omercazole
+nadolol	CHEMICAL	1	1.0	nadolol
+nalozone	CHEMICAL	1	1.0	nalozone
+nd - nmbas	CHEMICAL	1	1.0	ND-NMBAs
+necrotic blisters	DISEASE	1	1.0	Necrotic blisters
+necrotizing enterocolitis	DISEASE	1	1.0	necrotizing enterocolitis
+necrotizing myopathy	DISEASE	1	1.0	necrotizing myopathy
+nephrosclerosis	DISEASE	1	1.0	nephrosclerosis
+nephrotic syndromes	DISEASE	1	1.0	nephrotic syndromes
+nerve entrapment	DISEASE	1	1.0	nerve entrapment
+netilmicin sulfate	CHEMICAL	1	1.0	netilmicin sulfate
+neuralgia	DISEASE	1	1.0	neuralgia
+neurocognitive defects	DISEASE	1	1.0	neurocognitive defects
+neurodegenerative diseases	DISEASE	1	1.0	neurodegenerative diseases
+neurodevelopmental disorder	DISEASE	1	1.0	neurodevelopmental disorder
+neurogenic hyperalgesia	DISEASE	1	1.0	neurogenic hyperalgesia
+neuroinflammation	DISEASE	1	1.0	Neuroinflammation
+neurologic complications	DISEASE	1	1.0	neurologic complications
+neurologic depression	DISEASE	1	1.0	neurologic depression
+neurologic deterioration	DISEASE	1	1.0	neurologic deterioration
+neurologic impairment	DISEASE	1	1.0	neurologic impairment
+neurologic sequelae	DISEASE	1	1.0	neurologic sequelae
+neurologic toxicity	DISEASE	1	1.0	Neurologic toxicity
+neurological abnormalities	DISEASE	1	1.0	neurological abnormalities
+neurological and cardiovascular toxicity	DISEASE	1	1.0	neurological and cardiovascular toxicity
+neurological and psychiatric disorders	DISEASE	1	1.0	neurological and psychiatric disorders
+neurological disorders	DISEASE	1	1.0	neurological disorders
+neurological disturbance	DISEASE	1	1.0	neurological disturbance
+neurological sequelae	DISEASE	1	1.0	neurological sequelae
+neurological toxicity	DISEASE	1	1.0	neurological toxicity
+neurologically - impaired	DISEASE	1	1.0	neurologically-impaired
+neuromuscular disease	DISEASE	1	1.0	neuromuscular disease
+neuromuscular disorders	DISEASE	1	1.0	neuromuscular disorders
+neuromuscular dysfunction	DISEASE	1	1.0	neuromuscular dysfunction
+neuronal death	DISEASE	1	1.0	neuronal death
+neuronal degeneration	DISEASE	1	1.0	neuronal degeneration
+neuronal dysfunction	DISEASE	1	1.0	neuronal dysfunction
+neuronal injury	DISEASE	1	1.0	neuronal injury
+neuropathies	DISEASE	1	1.0	neuropathies
+neuropathological damages	DISEASE	1	1.0	neuropathological damages
+neuropsychiatric symptoms	DISEASE	1	1.0	neuropsychiatric symptoms
+neurosensorial hearing loss	DISEASE	1	1.0	neurosensorial hearing loss
+neurotensin type - 1 receptor antagonist	CHEMICAL	1	1.0	neurotensin type-1 receptor antagonist
+neurotoxic lesions	DISEASE	1	1.0	neurotoxic lesions
+neurovascular complications	DISEASE	1	1.0	neurovascular complications
+nh4cl	CHEMICAL	1	1.0	NH4CL
+niacin	CHEMICAL	1	1.0	niacin
+niacinamide	CHEMICAL	1	1.0	niacinamide
+nicardipine	CHEMICAL	1	1.0	nicardipine
+nicorandil	CHEMICAL	1	1.0	nicorandil
+nitrates	CHEMICAL	1	1.0	nitrates
+nitrogranulogen	CHEMICAL	1	1.0	nitrogranulogen
+nitrolingual	CHEMICAL	1	1.0	Nitrolingual
+nitrotyrosine	CHEMICAL	1	1.0	nitrotyrosine
+nociceptive muscle	DISEASE	1	1.0	nociceptive muscle
+nocturia	DISEASE	1	1.0	nocturia
+nocturnal leg cramps	DISEASE	1	1.0	nocturnal leg cramps
+nomifensine	CHEMICAL	1	1.0	nomifensine
+non - hodgkin lymphomas	DISEASE	1	1.0	non-Hodgkin lymphomas
+non - insulin - dependent diabetes mellitus	DISEASE	1	1.0	non-insulin-dependent diabetes mellitus
+nonsteroidal anti - inflammatory drugs	CHEMICAL	1	1.0	nonsteroidal anti-inflammatory drugs
+normetanephrine	CHEMICAL	1	1.0	normetanephrine
+nortriptyline	CHEMICAL	1	1.0	nortriptyline
+nt - probnp	CHEMICAL	1	1.0	NT-proBNP
+nucleoside	CHEMICAL	1	1.0	nucleoside
+obesity	DISEASE	1	1.0	obesity
+obsessive - compulsive - like behaviors	DISEASE	1	1.0	obsessive-compulsive-like behaviors
+obsessive - compulsive behavior	DISEASE	1	1.0	obsessive-compulsive behavior
+obsessive - compulsive symptoms	DISEASE	1	1.0	obsessive-compulsive symptoms
+obstructive ( p less than 0 . 05 ) and central apnoea	DISEASE	1	1.0	obstructive (P less than 0.05) and central apnoea
+obstructive lung disease	DISEASE	1	1.0	obstructive lung disease
+obstructive sleep apnea	DISEASE	1	1.0	obstructive sleep apnea
+occlusion of the left internal carotid artery	DISEASE	1	1.0	occlusion of the left internal carotid artery
+ocular and auditory toxicity	DISEASE	1	1.0	Ocular and auditory toxicity
+ocular hypotensive	DISEASE	1	1.0	ocular hypotensive
+oestrogens	CHEMICAL	1	1.0	oestrogens
+olfactory disorder	DISEASE	1	1.0	olfactory disorder
+oliguric renal failure	DISEASE	1	1.0	oliguric renal failure
+omd	DISEASE	1	1.0	OMD
+op compound	CHEMICAL	1	1.0	OP compound
+open - angle glaucoma	DISEASE	1	1.0	open-angle glaucoma
+open angle glaucoma	DISEASE	1	1.0	open angle glaucoma
+opioid addicts	DISEASE	1	1.0	opioid addicts
+opistothonus , sensory and motor dysfunction	DISEASE	1	1.0	opistothonus, sensory and motor dysfunction
+opportunistic infection	DISEASE	1	1.0	opportunistic infection
+opportunistic infections	DISEASE	1	1.0	opportunistic infections
+ops	CHEMICAL	1	1.0	OPs
+oral - contraceptive	CHEMICAL	1	1.0	oral-contraceptive
+oral dyskinesia	DISEASE	1	1.0	oral dyskinesia
+organic mental disorders	DISEASE	1	1.0	organic mental disorders
+organic psychotic	DISEASE	1	1.0	organic psychotic
+organophosphorous	CHEMICAL	1	1.0	organophosphorous
+organophosphorus ( op ) poisons	CHEMICAL	1	1.0	organophosphorus (OP) poisons
+orofacial diskinesia	DISEASE	1	1.0	orofacial diskinesia
+oromandibular dystonia	DISEASE	1	1.0	Oromandibular dystonia
+osteomyelitis	DISEASE	1	1.0	osteomyelitis
+osteopenia	DISEASE	1	1.0	osteopenia
+ovarian and breast carcinoma	DISEASE	1	1.0	ovarian and breast carcinoma
+overdosages	DISEASE	1	1.0	overdosages
+oxaloacetate	CHEMICAL	1	1.0	oxaloacetate
+oxazepam	CHEMICAL	1	1.0	oxazepam
+oxazolidine	CHEMICAL	1	1.0	oxazolidine
+p - chlorophenylalamine	CHEMICAL	1	1.0	p-chlorophenylalamine
+p - choloroaniline	CHEMICAL	1	1.0	p-choloroaniline
+p - coumaric acid	CHEMICAL	1	1.0	p-coumaric acid
+pah	CHEMICAL	1	1.0	PAH
+pain - intolerant	DISEASE	1	1.0	pain-intolerant
+pain and visual disturbance in the ipsilateral eye	DISEASE	1	1.0	pain and visual disturbance in the ipsilateral eye
+pain in the legs and / or back	DISEASE	1	1.0	pain in the legs and/or back
+painful muscle	DISEASE	1	1.0	painful muscle
+painful syndromes	DISEASE	1	1.0	painful syndromes
+pains	DISEASE	1	1.0	pains
+palsy	DISEASE	1	1.0	palsy
+pancytopenia	DISEASE	1	1.0	pancytopenia
+panic disorders	DISEASE	1	1.0	panic disorders
+papaverine hydrochloride	CHEMICAL	1	1.0	Papaverine hydrochloride
+papilledema	DISEASE	1	1.0	papilledema
+para - aminohippurate	CHEMICAL	1	1.0	para-aminohippurate
+parachlorophenylalanine	CHEMICAL	1	1.0	parachlorophenylalanine
+paraesthesia	DISEASE	1	1.0	paraesthesia
+paralyzed	DISEASE	1	1.0	paralyzed
+paranoid type schizophrenia	DISEASE	1	1.0	paranoid type schizophrenia
+parasomnias	DISEASE	1	1.0	parasomnias
+paresthesia	DISEASE	1	1.0	paresthesia
+paresthesias	DISEASE	1	1.0	paresthesias
+parkinson disability	DISEASE	1	1.0	Parkinson disability
+partial loss of quadriceps functions	DISEASE	1	1.0	partial loss of quadriceps functions
+pas	DISEASE	1	1.0	PAs
+patent foramen ovale	DISEASE	1	1.0	patent foramen ovale
+pathology at both the neuromuscular junction	DISEASE	1	1.0	pathology at both the neuromuscular junction
+pegylated interferon ( ifn ) alpha - 2b	CHEMICAL	1	1.0	pegylated interferon (IFN) alpha-2b
+pegylated interferon alpha 2a	CHEMICAL	1	1.0	pegylated interferon alpha 2a
+pelvic tumor	DISEASE	1	1.0	pelvic tumor
+penicillin - g	CHEMICAL	1	1.0	penicillin-G
+penicillin - g potassium	CHEMICAL	1	1.0	penicillin-G potassium
+penicillin g	CHEMICAL	1	1.0	penicillin G
+penile erection	DISEASE	1	1.0	penile erection
+pentamidine isethionate	CHEMICAL	1	1.0	Pentamidine isethionate
+pentetrazol	CHEMICAL	1	1.0	pentetrazol
+pentoxyifylline	CHEMICAL	1	1.0	pentoxyifylline
+pentylenetetrazole	CHEMICAL	1	1.0	pentylenetetrazole
+pentylenetetrezol	CHEMICAL	1	1.0	pentylenetetrezol
+peptic ulcer disease	DISEASE	1	1.0	peptic ulcer disease
+periodic acid	CHEMICAL	1	1.0	periodic acid
+peripheral nerve disease	DISEASE	1	1.0	peripheral nerve disease
+peripheral nerve toxicity	DISEASE	1	1.0	peripheral nerve toxicity
+peripheral nervous system damage	DISEASE	1	1.0	peripheral nervous system damage
+peripheral vascular disease	DISEASE	1	1.0	peripheral vascular disease
+periventricular leukomalacia	DISEASE	1	1.0	periventricular leukomalacia
+permanent disability	DISEASE	1	1.0	permanent disability
+petechiae	DISEASE	1	1.0	petechiae
+pharyngitis	DISEASE	1	1.0	pharyngitis
+phentermine	CHEMICAL	1	1.0	phentermine
+phenylacetic acid	CHEMICAL	1	1.0	phenylacetic acid
+phenylethylbarbiturate	CHEMICAL	1	1.0	phenylethylbarbiturate
+phenylhydrazine	CHEMICAL	1	1.0	phenylhydrazine
+phno	CHEMICAL	1	1.0	PHNO
+phonophobia	DISEASE	1	1.0	phonophobia
+phophorylcreatine	CHEMICAL	1	1.0	phophorylcreatine
+phosphorylcreatine	CHEMICAL	1	1.0	phosphorylcreatine
+picloxydine	CHEMICAL	1	1.0	Picloxydine
+pigmentary retinal deposits	DISEASE	1	1.0	pigmentary retinal deposits
+pimecrolimus	CHEMICAL	1	1.0	pimecrolimus
+pimozide	CHEMICAL	1	1.0	Pimozide
+piperacillin sodium	CHEMICAL	1	1.0	piperacillin sodium
+piracetam	CHEMICAL	1	1.0	Piracetam
+plasmacytoma	DISEASE	1	1.0	plasmacytoma
+platelet aggregations	DISEASE	1	1.0	platelet aggregations
+platypnea - orthodeoxia	DISEASE	1	1.0	platypnea-orthodeoxia
+platypnea - orthodeoxia - like syndrome	DISEASE	1	1.0	platypnea-orthodeoxia-like syndrome
+pleural and pericardial effusion	DISEASE	1	1.0	pleural and pericardial effusion
+pleural and pericardial effusions	DISEASE	1	1.0	pleural and pericardial effusions
+pollakisuria	DISEASE	1	1.0	pollakisuria
+polycystic ovary syndrome	DISEASE	1	1.0	polycystic ovary syndrome
+polyphagia	DISEASE	1	1.0	polyphagia
+polyphenol	CHEMICAL	1	1.0	polyphenol
+polyuric	DISEASE	1	1.0	polyuric
+posaconazole	CHEMICAL	1	1.0	posaconazole
+post - transplant lmphoproliferate disease	DISEASE	1	1.0	post-transplant lmphoproliferate disease
+postoperative emetic symptoms	DISEASE	1	1.0	postoperative emetic symptoms
+postrenal failure	DISEASE	1	1.0	Postrenal failure
+postsynaptic neuromuscular blockade	DISEASE	1	1.0	postsynaptic neuromuscular blockade
+posttransplant lymphoproliferative disorder	DISEASE	1	1.0	posttransplant lymphoproliferative disorder
+postural hypotension	DISEASE	1	1.0	postural hypotension
+potter ' s facies	DISEASE	1	1.0	Potter's facies
+potter - type iia polycystic kidney	DISEASE	1	1.0	Potter-type IIa polycystic kidney
+povidone - iodine	CHEMICAL	1	1.0	povidone-iodine
+pralidoxime - 2 - chloride	CHEMICAL	1	1.0	pralidoxime-2-chloride
+precancerous lesions	DISEASE	1	1.0	precancerous lesions
+predobutamine	CHEMICAL	1	1.0	predobutamine
+preeclampsia	DISEASE	1	1.0	preeclampsia
+premature atherosclerosis	DISEASE	1	1.0	premature atherosclerosis
+preneoplastic foci	DISEASE	1	1.0	preneoplastic foci
+primary cardiomyopathy	DISEASE	1	1.0	primary cardiomyopathy
+primary headaches	DISEASE	1	1.0	primary headaches
+primary open angle glaucoma	DISEASE	1	1.0	primary open angle glaucoma
+prinzmetal ' s angina	DISEASE	1	1.0	Prinzmetal's angina
+proanthocyanidins	CHEMICAL	1	1.0	proanthocyanidins
+procyclidine	CHEMICAL	1	1.0	procyclidine
+procyclindine	CHEMICAL	1	1.0	procyclindine
+progestagen	CHEMICAL	1	1.0	progestagen
+progestogens	CHEMICAL	1	1.0	progestogens
+progressive renal failure	DISEASE	1	1.0	progressive renal failure
+prolongation of qt interval	DISEASE	1	1.0	Prolongation of QT interval
+prolonged q - t syndrome	DISEASE	1	1.0	prolonged Q-T syndrome
+prolonged qt interval	DISEASE	1	1.0	prolonged QT interval
+prolonged qtc interval	DISEASE	1	1.0	prolonged QTc interval
+promethazine	CHEMICAL	1	1.0	promethazine
+propylene glycol	CHEMICAL	1	1.0	propylene glycol
+prostaglandin ( pg ) e2	CHEMICAL	1	1.0	prostaglandin (PG) E2
+prostaglandin d2 , e2 , or f2 alpha	CHEMICAL	1	1.0	prostaglandin D2, E2, or F2 alpha
+prostaglandin e	CHEMICAL	1	1.0	prostaglandin E
+prostanoids	CHEMICAL	1	1.0	Prostanoids
+prostatic adenocarcinoma	DISEASE	1	1.0	prostatic adenocarcinoma
+prostatitis	DISEASE	1	1.0	prostatitis
+proteinuric injury	DISEASE	1	1.0	proteinuric injury
+proteus mirabilis infection	DISEASE	1	1.0	Proteus mirabilis infection
+prothrombin complex concentrate	CHEMICAL	1	1.0	prothrombin complex concentrate
+proximal motor neuropathy	DISEASE	1	1.0	proximal motor neuropathy
+pseudocystic transformation	DISEASE	1	1.0	pseudocystic transformation
+psychogenic parasitosis	DISEASE	1	1.0	psychogenic parasitosis
+psychomotor agitation	DISEASE	1	1.0	psychomotor agitation
+psychotic	DISEASE	1	1.0	psychotic
+psychotic disorder	DISEASE	1	1.0	psychotic disorder
+psychotic syndromes belonging predominantly to the schizophrenia group	DISEASE	1	1.0	psychotic syndromes belonging predominantly to the schizophrenia group
+ptosis on the right upper lid	DISEASE	1	1.0	ptosis on the right upper lid
+pulmonary - renal syndrome	DISEASE	1	1.0	pulmonary-renal syndrome
+pulmonary emboli	DISEASE	1	1.0	pulmonary emboli
+pulmonary hypertension syndrome	DISEASE	1	1.0	pulmonary hypertension syndrome
+pulmonary interstitial infiltrates	DISEASE	1	1.0	pulmonary interstitial infiltrates
+pulmonary obstruction	DISEASE	1	1.0	pulmonary obstruction
+puromycin amino - nucleoside	CHEMICAL	1	1.0	puromycin amino-nucleoside
+putaminal hemorrhage	DISEASE	1	1.0	putaminal hemorrhage
+pyridoxal	CHEMICAL	1	1.0	pyridoxal
+pyridoxine hydrochloride	CHEMICAL	1	1.0	pyridoxine hydrochloride
+pyrrolidinone	CHEMICAL	1	1.0	pyrrolidinone
+pyruvate	CHEMICAL	1	1.0	pyruvate
+q - t prolongation	DISEASE	1	1.0	Q-T prolongation
+qt - interval prolongation	DISEASE	1	1.0	QT-interval prolongation
+qtc interval prolongation	DISEASE	1	1.0	QTc interval prolongation
+qtc prolongation	DISEASE	1	1.0	QTC prolongation
+quadriparesis	DISEASE	1	1.0	quadriparesis
+quadriplegic	DISEASE	1	1.0	quadriplegic
+quaternary ammonium	CHEMICAL	1	1.0	quaternary ammonium
+quincke ' s disease	DISEASE	1	1.0	Quincke's disease
+quinolones	CHEMICAL	1	1.0	quinolones
+r - ( alpha ) - methylhistamine	CHEMICAL	1	1.0	R-(alpha)-methylhistamine
+raclopride	CHEMICAL	1	1.0	raclopride
+radiation injury	DISEASE	1	1.0	radiation injury
+radiculopathy	DISEASE	1	1.0	radiculopathy
+radiolabeled metaiodobenzylguanidine	CHEMICAL	1	1.0	Radiolabeled metaiodobenzylguanidine
+raloxifene hydrochloride	CHEMICAL	1	1.0	raloxifene hydrochloride
+raynaud ' s phenomenon	DISEASE	1	1.0	Raynaud's phenomenon
+reduced cerebellar growth	DISEASE	1	1.0	reduced cerebellar growth
+reduced glutathione	CHEMICAL	1	1.0	reduced glutathione
+reduced the supine systolic and diastolic blood pressures	DISEASE	1	1.0	reduced the supine systolic and diastolic blood pressures
+reduces frontal lobe oxygenation	DISEASE	1	1.0	reduces frontal lobe oxygenation
+reduction in blood pressure	DISEASE	1	1.0	reduction in blood pressure
+reduction in renal function	DISEASE	1	1.0	reduction in renal function
+reduction in systolic bp	DISEASE	1	1.0	reduction in systolic BP
+reduction of food intake	DISEASE	1	1.0	reduction of food intake
+reductions in mean arterial blood pressure	DISEASE	1	1.0	reductions in mean arterial blood pressure
+reflex sympathetic dystrophy	DISEASE	1	1.0	reflex sympathetic dystrophy
+reflux esophagitis	DISEASE	1	1.0	reflux esophagitis
+refractory seizures	DISEASE	1	1.0	refractory seizures
+renal abnormalities	DISEASE	1	1.0	renal abnormalities
+renal abnormality	DISEASE	1	1.0	renal abnormality
+renal and / or hepatic dysfunction	DISEASE	1	1.0	renal and/or hepatic dysfunction
+renal and hepatic dysfunction	DISEASE	1	1.0	renal and hepatic dysfunction
+renal and hepatic failure	DISEASE	1	1.0	renal and hepatic failure
+renal and kidney disease	DISEASE	1	1.0	renal and kidney disease
+renal and liver dysfunction	DISEASE	1	1.0	renal and liver dysfunction
+renal calculi	DISEASE	1	1.0	renal calculi
+renal calculus	DISEASE	1	1.0	renal calculus
+renal cancer	DISEASE	1	1.0	renal cancer
+renal cell cancer	DISEASE	1	1.0	renal cell cancer
+renal cell carsinom	DISEASE	1	1.0	renal cell carsinom
+renal function significantly deteriorated	DISEASE	1	1.0	Renal function significantly deteriorated
+renal interstitial damage	DISEASE	1	1.0	renal interstitial damage
+renal or cardiovascular disorders	DISEASE	1	1.0	renal or cardiovascular disorders
+renal or hepatic toxicity	DISEASE	1	1.0	renal or hepatic toxicity
+renal tissue damage	DISEASE	1	1.0	renal tissue damage
+renal tubular dysfunction	DISEASE	1	1.0	renal tubular dysfunction
+renografin 76 %	CHEMICAL	1	1.0	Renografin 76%
+renovascular disease	DISEASE	1	1.0	renovascular disease
+repetitive behaviors	DISEASE	1	1.0	repetitive behaviors
+respiratory and cardiovascular depression	DISEASE	1	1.0	respiratory and cardiovascular depression
+respiratory distress	DISEASE	1	1.0	respiratory distress
+respiratory dysfunction	DISEASE	1	1.0	respiratory dysfunction
+respiratory syncytial virus infection	DISEASE	1	1.0	respiratory syncytial virus infection
+restricted right eye movement	DISEASE	1	1.0	restricted right eye movement
+retention of urine	DISEASE	1	1.0	retention of urine
+reticulocytosis	DISEASE	1	1.0	reticulocytosis
+retinal detachment	DISEASE	1	1.0	retinal detachment
+retinal vasculitis	DISEASE	1	1.0	retinal vasculitis
+retrograde amnesia	DISEASE	1	1.0	retrograde amnesia
+reye	DISEASE	1	1.0	Reye
+rheumatic fever	DISEASE	1	1.0	rheumatic fever
+rheumatic heart disease	DISEASE	1	1.0	rheumatic heart disease
+rheumatologic disease	DISEASE	1	1.0	rheumatologic disease
+rheumatologic disorders	DISEASE	1	1.0	rheumatologic disorders
+riboflavin	CHEMICAL	1	1.0	riboflavin
+ribonucleic acid	CHEMICAL	1	1.0	ribonucleic acid
+right bundle branch block	DISEASE	1	1.0	right bundle branch block
+right heart failure	DISEASE	1	1.0	right heart failure
+rise in resting blood pressure	DISEASE	1	1.0	rise in resting blood pressure
+rosacea	DISEASE	1	1.0	rosacea
+rosen ' s t5 or t10 protocol	CHEMICAL	1	1.0	Rosen's T5 or T10 protocol
+rosuvastatin	CHEMICAL	1	1.0	rosuvastatin
+rotation	DISEASE	1	1.0	rotation
+rotational behavior	DISEASE	1	1.0	rotational behavior
+rudimentary left uterine cornu	DISEASE	1	1.0	rudimentary left uterine cornu
+rupture	DISEASE	1	1.0	rupture
+ruptured aneurysms	DISEASE	1	1.0	ruptured aneurysms
+s - ( - ) - et - 126	CHEMICAL	1	1.0	S-(-)-ET-126
+sagittal and left transverse sinus thrombosis	DISEASE	1	1.0	sagittal and left transverse sinus thrombosis
+salicylate	CHEMICAL	1	1.0	salicylate
+sarcoma	DISEASE	1	1.0	sarcoma
+sarin	CHEMICAL	1	1.0	sarin
+saxitoxin	CHEMICAL	1	1.0	saxitoxin
+scotoma	DISEASE	1	1.0	scotoma
+scotomata	DISEASE	1	1.0	scotomata
+seasonal allergic rhinitis	DISEASE	1	1.0	seasonal allergic rhinitis
+segmental necrotizing glomerulonephritis	DISEASE	1	1.0	segmental necrotizing glomerulonephritis
+seizure disorder	DISEASE	1	1.0	seizure disorder
+selenium	CHEMICAL	1	1.0	selenium
+sensory loss	DISEASE	1	1.0	sensory loss
+septal rupture	DISEASE	1	1.0	septal rupture
+septicaemia	DISEASE	1	1.0	septicaemia
+septicemia	DISEASE	1	1.0	septicemia
+serositis	DISEASE	1	1.0	serositis
+serotonin 5 - ht2	CHEMICAL	1	1.0	serotonin 5-HT2
+serotonin reuptake inhibitors	CHEMICAL	1	1.0	serotonin reuptake inhibitors
+sestamibi	CHEMICAL	1	1.0	Sestamibi
+sexual dysfunctions	DISEASE	1	1.0	Sexual dysfunctions
+sexually dysfunctional	DISEASE	1	1.0	sexually dysfunctional
+shortness of breath	DISEASE	1	1.0	shortness of breath
+silver	CHEMICAL	1	1.0	silver
+simvastatin 10 mg - ezetimibe 40 mg	CHEMICAL	1	1.0	simvastatin 10 mg-ezetimibe 40 mg
+simvastatin hydroxy acid	CHEMICAL	1	1.0	simvastatin hydroxy acid
+sinuatrial disease	DISEASE	1	1.0	sinuatrial disease
+sinus bradycardia	DISEASE	1	1.0	sinus bradycardia
+sinus node dysfunction	DISEASE	1	1.0	Sinus node dysfunction
+sinus tachycardias	DISEASE	1	1.0	sinus tachycardias
+sirolmus	CHEMICAL	1	1.0	sirolmus
+skin cancers	DISEASE	1	1.0	skin cancers
+skin eruptions	DISEASE	1	1.0	skin eruptions
+skin rash	DISEASE	1	1.0	skin rash
+skin rashes	DISEASE	1	1.0	Skin rashes
+sleep apnea	DISEASE	1	1.0	sleep apnea
+sleep disturbances	DISEASE	1	1.0	sleep disturbances
+sleeping difficulties	DISEASE	1	1.0	sleeping difficulties
+sn lesion	DISEASE	1	1.0	SN lesion
+sodium acetylsalicylate	CHEMICAL	1	1.0	sodium acetylsalicylate
+sodium deoxycholate	CHEMICAL	1	1.0	sodium deoxycholate
+sodium pentothal	CHEMICAL	1	1.0	sodium pentothal
+sodium thiopenthal	CHEMICAL	1	1.0	Sodium thiopenthal
+sodium warfarin	CHEMICAL	1	1.0	sodium warfarin
+soman	CHEMICAL	1	1.0	soman
+somatic rigidity	DISEASE	1	1.0	somatic rigidity
+splenomegaly	DISEASE	1	1.0	splenomegaly
+spondyloarthropathy	DISEASE	1	1.0	spondyloarthropathy
+spontaneous recurrent seizures	DISEASE	1	1.0	Spontaneous recurrent seizures
+sporotrichosis	DISEASE	1	1.0	sporotrichosis
+squamous carcinoma	DISEASE	1	1.0	squamous carcinoma
+squamous cell carcinoma	DISEASE	1	1.0	squamous cell carcinoma
+squamous cell papilloma	DISEASE	1	1.0	squamous cell papilloma
+sr48692	CHEMICAL	1	1.0	SR48692
+stable angina	DISEASE	1	1.0	stable angina
+staphylococcus aureus bacteremia	DISEASE	1	1.0	Staphylococcus aureus bacteremia
+steinert ' s disease	DISEASE	1	1.0	Steinert's disease
+stereotypies	DISEASE	1	1.0	stereotypies
+steroid glaucoma	DISEASE	1	1.0	steroid glaucoma
+stevens - johnson syndromes	DISEASE	1	1.0	Stevens-Johnson syndromes
+stillbirth	DISEASE	1	1.0	stillbirth
+stomatitis	DISEASE	1	1.0	stomatitis
+streptococcal endophthalmitis	DISEASE	1	1.0	streptococcal endophthalmitis
+stress fractures	DISEASE	1	1.0	stress fractures
+structural and functional impairment of mitochondria	DISEASE	1	1.0	Structural and functional impairment of mitochondria
+structural damage to the frontal lobe	DISEASE	1	1.0	structural damage to the frontal lobe
+structural lesions of the brain	DISEASE	1	1.0	structural lesions of the brain
+strychnine	CHEMICAL	1	1.0	strychnine
+stuporous	DISEASE	1	1.0	stuporous
+stx	CHEMICAL	1	1.0	STX
+subarachnoid and cerebral hemorrhage	DISEASE	1	1.0	Subarachnoid and cerebral hemorrhage
+subendocardial infarction	DISEASE	1	1.0	subendocardial infarction
+submucosal hemorrhage	DISEASE	1	1.0	submucosal hemorrhage
+subpial necrosis	DISEASE	1	1.0	subpial necrosis
+substantia nigra lesion	DISEASE	1	1.0	substantia nigra lesion
+sudden cardiac death	DISEASE	1	1.0	sudden cardiac death
+sudden deterioration of renal function	DISEASE	1	1.0	sudden deterioration of renal function
+sugar dependency	DISEASE	1	1.0	sugar dependency
+sulfonylurea	CHEMICAL	1	1.0	sulfonylurea
+sulfonylureas	CHEMICAL	1	1.0	sulfonylureas
+sunburn	DISEASE	1	1.0	sunburn
+sunitinib	CHEMICAL	1	1.0	sunitinib
+suppression of bone turnover	DISEASE	1	1.0	suppression of bone turnover
+suppression of motility	DISEASE	1	1.0	suppression of motility
+supraventricular tachyarrhythmia	DISEASE	1	1.0	supraventricular tachyarrhythmia
+supraventricular tachyarrhythmias	DISEASE	1	1.0	supraventricular tachyarrhythmias
+suxamethonium chloride	CHEMICAL	1	1.0	Suxamethonium chloride
+syndrome of obstructive sleep apnea	DISEASE	1	1.0	syndrome of obstructive sleep apnea
+systemic lupus erythematodes	DISEASE	1	1.0	systemic lupus erythematodes
+systemic mastocytosis	DISEASE	1	1.0	systemic mastocytosis
+systolic dysfunction	DISEASE	1	1.0	systolic dysfunction
+t - butyl bicyclo - orthobenzoate	CHEMICAL	1	1.0	t-butyl bicyclo-orthobenzoate
+t - cell leukaemia or lymphoma	DISEASE	1	1.0	T-cell leukaemia or lymphoma
+t - cell lymphoblastic leukaemia and lymphoma	DISEASE	1	1.0	T-cell lymphoblastic leukaemia and lymphoma
+tachyarrhythmia	DISEASE	1	1.0	tachyarrhythmia
+talipes equinovarus	DISEASE	1	1.0	talipes equinovarus
+tardive dsykinesia	DISEASE	1	1.0	tardive dsykinesia
+tariquidar	CHEMICAL	1	1.0	tariquidar
+tc99m - sestamibi	CHEMICAL	1	1.0	Tc99m-Sestamibi
+tdfs	DISEASE	1	1.0	TDFS
+technetium - 99m sestamibi	CHEMICAL	1	1.0	technetium-99m sestamibi
+telangiectasis	DISEASE	1	1.0	telangiectasis
+temporomandibular disorders	DISEASE	1	1.0	temporomandibular disorders
+tender joints	DISEASE	1	1.0	tender joints
+tenderness	DISEASE	1	1.0	tenderness
+tenofovir disoproxil fumarate	CHEMICAL	1	1.0	tenofovir disoproxil fumarate
+testosterone heptylate	CHEMICAL	1	1.0	testosterone heptylate
+testosterone propionate	CHEMICAL	1	1.0	testosterone propionate
+tetanus	DISEASE	1	1.0	tetanus
+tetrahydropyranyladriamycinol	CHEMICAL	1	1.0	tetrahydropyranyladriamycinol
+tetraparetic	DISEASE	1	1.0	tetraparetic
+thalamic lesions	DISEASE	1	1.0	thalamic lesions
+thalassemic	DISEASE	1	1.0	thalassemic
+thermal hyperalgesia	DISEASE	1	1.0	thermal hyperalgesia
+thiamine pyrophosphate	CHEMICAL	1	1.0	thiamine pyrophosphate
+thienodiazepine	CHEMICAL	1	1.0	thienodiazepine
+thiobarbituric acid	CHEMICAL	1	1.0	thiobarbituric acid
+thiobarbituric acid reactive substances	CHEMICAL	1	1.0	thiobarbituric acid reactive substances
+thiol	CHEMICAL	1	1.0	thiol
+thioridazine	CHEMICAL	1	1.0	thioridazine
+thiosemicarbazide	CHEMICAL	1	1.0	thiosemicarbazide
+thiosulphate	CHEMICAL	1	1.0	thiosulphate
+thiotepa	CHEMICAL	1	1.0	thiotepa
+thorazine	CHEMICAL	1	1.0	Thorazine
+thromboemboli	DISEASE	1	1.0	Thromboemboli
+thromboembolic disease	DISEASE	1	1.0	thromboembolic disease
+thromboembolic episodes	DISEASE	1	1.0	thromboembolic episodes
+thrombosis of both the ica and the venous sinus	DISEASE	1	1.0	thrombosis of both the ICA and the venous sinus
+thrombotic cardiovascular	DISEASE	1	1.0	thrombotic cardiovascular
+thrombotic thrombocytopenic purpura	DISEASE	1	1.0	thrombotic thrombocytopenic purpura
+thyroid disease	DISEASE	1	1.0	thyroid disease
+thyroid disorders	DISEASE	1	1.0	Thyroid disorders
+thyroid function abnormalities	DISEASE	1	1.0	thyroid function abnormalities
+tic disorders	DISEASE	1	1.0	Tic disorders
+tingling or burning sensations	DISEASE	1	1.0	tingling or burning sensations
+tiredness	DISEASE	1	1.0	tiredness
+tissue damage	DISEASE	1	1.0	tissue damage
+tissue injury	DISEASE	1	1.0	tissue injury
+tobanum	CHEMICAL	1	1.0	Tobanum
+tobramicyn	CHEMICAL	1	1.0	tobramicyn
+tocainide	CHEMICAL	1	1.0	tocainide
+tocopherols	CHEMICAL	1	1.0	tocopherols
+tongue swelling	DISEASE	1	1.0	tongue swelling
+tonic - clonic convulsions	DISEASE	1	1.0	tonic-clonic convulsions
+tonic - clonic seizure	DISEASE	1	1.0	tonic-clonic seizure
+tooth wear	DISEASE	1	1.0	tooth wear
+toxic neurodegenerative cascade	DISEASE	1	1.0	toxic neurodegenerative cascade
+toxic neuropathy	DISEASE	1	1.0	toxic neuropathy
+toxic optic neuropathy	DISEASE	1	1.0	toxic optic neuropathy
+toxic to the central nervous system	DISEASE	1	1.0	toxic to the central nervous system
+trans - 3 , 4 - dichloro - n - methyl - n [ 2 - ( 1 - pyrrolidinyl ) cyclohexyl ] benzeneactemide	CHEMICAL	1	1.0	trans-3,4-dichloro-N-methyl-N[2-(1-pyrrolidinyl) cyclohexyl]benzeneactemide
+transient hemiparesis	DISEASE	1	1.0	transient hemiparesis
+transplant glomerulopathy	DISEASE	1	1.0	transplant glomerulopathy
+transplantation - associated microangiopathy	DISEASE	1	1.0	Transplantation-associated microangiopathy
+transverse limb deficiency	DISEASE	1	1.0	transverse limb deficiency
+traumatic	DISEASE	1	1.0	traumatic
+treatment - resistant depression	DISEASE	1	1.0	treatment-resistant depression
+tri - iodo - thyronine	CHEMICAL	1	1.0	tri-iodo-thyronine
+tri - ortho - tolyl phosphate	CHEMICAL	1	1.0	Tri-ortho-tolyl phosphate
+triacylglycerol	CHEMICAL	1	1.0	triacylglycerol
+triamcinolone diacetate	CHEMICAL	1	1.0	triamcinolone diacetate
+triazolo	CHEMICAL	1	1.0	triazolo
+tricaine	CHEMICAL	1	1.0	tricaine
+trichotillomania	DISEASE	1	1.0	trichotillomania
+tricuspid valve regurgitation	DISEASE	1	1.0	Tricuspid valve regurgitation
+trigeminal neuralgia	DISEASE	1	1.0	trigeminal neuralgia
+triphenyl tetrazolium chloride	CHEMICAL	1	1.0	triphenyl tetrazolium chloride
+ttc	CHEMICAL	1	1.0	TTC
+tuberculous	DISEASE	1	1.0	tuberculous
+tubular dysfunction	DISEASE	1	1.0	tubular dysfunction
+tubular lesions	DISEASE	1	1.0	tubular lesions
+tubulointerstitial inflammation	DISEASE	1	1.0	tubulointerstitial inflammation
+tubulointerstitial injury	DISEASE	1	1.0	tubulointerstitial injury
+tubulopathies	DISEASE	1	1.0	tubulopathies
+twitch	DISEASE	1	1.0	twitch
+type ii diabetes mellitus	DISEASE	1	1.0	type II diabetes mellitus
+tyr - d - ala - gly - nme - phe - gly - ol	CHEMICAL	1	1.0	Tyr-D-Ala-Gly-NMe-Phe-Gly-ol
+undifferentiated carcinoma	DISEASE	1	1.0	undifferentiated carcinoma
+unfractionated heparin	CHEMICAL	1	1.0	Unfractionated heparin
+unfractionated heparin sodium	CHEMICAL	1	1.0	Unfractionated heparin sodium
+unstable angina	DISEASE	1	1.0	unstable angina
+upper - airway obstruction	DISEASE	1	1.0	upper-airway obstruction
+upper respiratory tract infection	DISEASE	1	1.0	upper respiratory tract infection
+urea nitrogen	CHEMICAL	1	1.0	urea nitrogen
+ureteric cancer	DISEASE	1	1.0	ureteric cancer
+uric acid salts	CHEMICAL	1	1.0	uric acid salts
+uridine	CHEMICAL	1	1.0	uridine
+uridine diphosphate	CHEMICAL	1	1.0	uridine diphosphate
+urinary abnormalities	DISEASE	1	1.0	urinary abnormalities
+urinary bladder cancer	DISEASE	1	1.0	Urinary bladder cancer
+urinary bladder retention	DISEASE	1	1.0	urinary bladder retention
+urinary tract infection	DISEASE	1	1.0	urinary tract infection
+urtication	DISEASE	1	1.0	urtication
+vacuolar degeneration	DISEASE	1	1.0	vacuolar degeneration
+vacuolar degeneration of myocardial cells	DISEASE	1	1.0	vacuolar degeneration of myocardial cells
+valve regurgitation	DISEASE	1	1.0	valve regurgitation
+valvular abnormalities	DISEASE	1	1.0	valvular abnormalities
+valvular disease	DISEASE	1	1.0	valvular disease
+valvular heart abnormalities	DISEASE	1	1.0	Valvular heart abnormalities
+valvular heart abnormality	DISEASE	1	1.0	valvular heart abnormality
+valvular regurgitation	DISEASE	1	1.0	valvular regurgitation
+valvulopathy	DISEASE	1	1.0	valvulopathy
+vascular dysfunction	DISEASE	1	1.0	vascular dysfunction
+vascular dysfunctions	DISEASE	1	1.0	vascular dysfunctions
+vascular events	DISEASE	1	1.0	vascular events
+vecuronium	CHEMICAL	1	1.0	vecuronium
+vecuronium bromide	CHEMICAL	1	1.0	vecuronium bromide
+veno - occlusive liver disease	DISEASE	1	1.0	Veno-occlusive liver disease
+venous congestion	DISEASE	1	1.0	venous congestion
+venous sinus thrombosis	DISEASE	1	1.0	venous sinus thrombosis
+venous thrombosis	DISEASE	1	1.0	venous thrombosis
+ventricular dilation	DISEASE	1	1.0	ventricular dilation
+ventricular dysrhythmias	DISEASE	1	1.0	ventricular dysrhythmias
+ventricular ectopy	DISEASE	1	1.0	ventricular ectopy
+ventricular septal ( vsd ) and midline ( md ) defects	DISEASE	1	1.0	ventricular septal (VSD) and midline (MD) defects
+ventricular septal and midline defects	DISEASE	1	1.0	ventricular septal and midline defects
+ventricular septal defects	DISEASE	1	1.0	ventricular septal defects
+ventricular septal rupture	DISEASE	1	1.0	ventricular septal rupture
+ventricular tachycardia and fibrillation	DISEASE	1	1.0	ventricular tachycardia and fibrillation
+ventricular tachycardias	DISEASE	1	1.0	ventricular tachycardias
+veratridine	CHEMICAL	1	1.0	veratridine
+vertigo	DISEASE	1	1.0	vertigo
+vessel rupture	DISEASE	1	1.0	vessel rupture
+vfd	DISEASE	1	1.0	VFD
+vinca alkaloid	CHEMICAL	1	1.0	vinca alkaloid
+vincristin	CHEMICAL	1	1.0	vincristin
+violent behavior	DISEASE	1	1.0	violent behavior
+viral hepatitis	DISEASE	1	1.0	viral hepatitis
+viral infection	DISEASE	1	1.0	viral infection
+viramidine	CHEMICAL	1	1.0	Viramidine
+viremia	DISEASE	1	1.0	viremia
+visual and auditory neurotoxicity	DISEASE	1	1.0	Visual and auditory neurotoxicity
+visual field defects	DISEASE	1	1.0	visual field defects
+visual halos or blurring	DISEASE	1	1.0	visual halos or blurring
+visual or auditory toxicity	DISEASE	1	1.0	visual or auditory toxicity
+visual toxicity	DISEASE	1	1.0	Visual toxicity
+vitamin b6	CHEMICAL	1	1.0	vitamin B6
+voltarol	CHEMICAL	1	1.0	Voltarol
+weakness of extremities	DISEASE	1	1.0	weakness of extremities
+weakness of the central nervous system	DISEASE	1	1.0	weakness of the central nervous system
+wheezing	DISEASE	1	1.0	wheezing
+white matter edema	DISEASE	1	1.0	white matter edema
+withdrawal - emergent rabbit syndrome	DISEASE	1	1.0	Withdrawal-emergent rabbit syndrome
+withdrawal symptoms	DISEASE	1	1.0	withdrawal symptoms
+woven osteoid	DISEASE	1	1.0	woven osteoid
+wpw syndrome	DISEASE	1	1.0	WPW syndrome
+writhing	DISEASE	1	1.0	writhing
+xenon	CHEMICAL	1	1.0	xenon
+xerostomia	DISEASE	1	1.0	xerostomia
+ximelagatran	CHEMICAL	1	1.0	Ximelagatran
+zinc	CHEMICAL	1	1.0	zinc
+zopiclone	CHEMICAL	1	1.0	zopiclone

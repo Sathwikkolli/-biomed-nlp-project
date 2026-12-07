@@ -1,0 +1,12 @@
+system,error,category,count
+Dictionary,FN,missed,547
+Dictionary,FN,partially_found,118
+Dictionary,FP,boundary+type,8
+Dictionary,FP,boundary_error,130
+Dictionary,FP,spurious,77
+SciSpaCy,FN,missed,302
+SciSpaCy,FN,partially_found,251
+SciSpaCy,FP,boundary+type,12
+SciSpaCy,FP,boundary_error,185
+SciSpaCy,FP,spurious,139
+SciSpaCy,FP,type_error,6
