@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw downloads (re-created by src/download_data.py)
+data/raw/
+
+# Slurm logs
+*.log
+slurm-*.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
