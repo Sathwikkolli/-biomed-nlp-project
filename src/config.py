@@ -93,3 +93,30 @@ PUBMED_JSONL = PROCESSED_DIR / "pubmed_structured_sample.jsonl"
 # Abstract length bounds (in words, excluding the conclusion) used for filtering
 PUBMED_MIN_WORDS = 150
 PUBMED_MAX_WORDS = 450
+
+# ---------------------------------------------------------------------------
+# Summarization settings (Dec 10-12)
+# ---------------------------------------------------------------------------
+# Extractive (TextRank): add top-ranked sentences until this many words are
+# selected. 60 words is close to the average reference length (~43 words) plus
+# a margin, and similar to the abstractive output length, so ROUGE is compared
+# at comparable summary lengths.
+TEXTRANK_WORD_BUDGET = 60
+TEXTRANK_DAMPING = 0.85          # PageRank damping factor
+TEXTRANK_MIN_SIM = 0.05          # drop graph edges with cosine similarity below this
+
+# Abstractive model: DistilBART fine-tuned on CNN/DailyMail (used as-is, no fine-tuning)
+ABSTRACTIVE_MODEL = "sshleifer/distilbart-cnn-12-6"
+ABS_MIN_TOKENS = 30
+ABS_MAX_TOKENS = 96
+ABS_NUM_BEAMS = 4
+ABS_BATCH_SIZE = 4
+
+SUMMARY_SYSTEMS = {"TextRank": "summaries_textrank.jsonl",
+                   "DistilBART": "summaries_distilbart.jsonl"}
+
+# Manual evaluation
+N_MANUAL_EVAL = 12               # assignment: at least 10 documents
+MANUAL_EVAL_CSV = RESULTS_DIR / "manual_eval" / "manual_eval_sheet.csv"
+MANUAL_EVAL_PACKET = RESULTS_DIR / "manual_eval" / "manual_eval_packet.md"
+MANUAL_EVAL_CSV.parent.mkdir(parents=True, exist_ok=True)
