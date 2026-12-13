@@ -1,0 +1,4 @@
+metric,mean diff (DistilBART - TextRank),DistilBART better on (docs),Wilcoxon W,p-value
+ROUGE-1,0.0057,24,620.0,0.8708
+ROUGE-2,-0.014,23,498.0,0.2547
+ROUGE-L,-0.0023,26,603.0,0.7449
